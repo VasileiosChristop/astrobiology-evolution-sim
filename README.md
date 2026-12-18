@@ -45,7 +45,7 @@ For viable worlds, a population of organisms evolves over hundreds of generation
 ```bash
 pip install numpy pandas scikit-learn
 python astrobio_evolution.py
-
+```
 ## Project Structure
 * `astrobio_evolution.py` — Main pipeline (ML training, cross-validation, physical filters, genetic algorithm).
 * `extremophiles.csv` — Curated prototype dataset of 112 extremophile/microbial species.
