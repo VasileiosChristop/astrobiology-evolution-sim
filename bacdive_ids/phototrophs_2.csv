@@ -1,0 +1,12 @@
+"The number of entries per field is limited to 10 for this overview. If you want the whole information you can use the API or the ""Download selection"" menu on the Webpage."
+"When using BacDive for research please cite our paper https://doi.org/10.1093/nar/gkae959"
+
+ID,designation_header,strain_number_header,is_type_strain_header,species,"Nutrition type"
+2421,MD-66,"DSM 9485, JCM 39377",1,"Chloroflexus aggregans",photoheterotroph
+133098,isl-2,"DSM 29225, JCM 30533, VKM B-2978",1,"Chloroflexus islandicus",photoheterotroph
+140725,JA912,"KCTC 15475, LMG 28748",1,"Rhodobacter azollae",photoorganoheterotroph
+1801,RS,"DSM 16996, VKM B-2361",1,"Rhodoblastus sphagnicola",photoheterotroph
+1825,TUT3520,"DSM 9987, ATCC 49414, NBRC 104267",1,"Rhodoplanes tepidamans",photolithotroph
+158529,JA924,"LMG 29031, KCTC 15485",1,"Rhodovulum aestuarii",photoheterotroph
+2416,HLO8,"DSM 13941, NBRC 100045, JCM 11240",1,"Roseiflexus castenholzii",photoheterotroph
+60,,"DSM 8511, RB 3",1,"Roseococcus thiosulfatophilus",photoheterotroph

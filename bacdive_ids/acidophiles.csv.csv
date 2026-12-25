@@ -1,0 +1,143 @@
+"The number of entries per field is limited to 10 for this overview. If you want the whole information you can use the API or the ""Download selection"" menu on the Webpage."
+"When using BacDive for research please cite our paper https://doi.org/10.1093/nar/gkae959"
+
+ID,designation_header,strain_number_header,is_type_strain_header,species,pH,"pH type","pH test result"
+164491,HSLZ-75,"CICC 6269, JCM 33270",1,"Acetilactobacillus jinshanensis",3-5,growth,positive
+166226,G45-3,"CGMCC 1.16069, KCTC 62275",1,"Acidibrevibacterium fodinaquatile",2.5-5,growth,positive
+6149,V6,"DSM 14174, JCM 32253",1,"Acidihalobacter aeolianus",1.5-3,growth,positive
+24820,V8,"DSM 14175, JCM 32254",1,"Acidihalobacter ferrooxydans",1-3,growth,positive
+166169,MS2-2,"MCCC 1K02682, NBRC 112978",1,"Acidimangrovimonas sediminis",3.6-7.5,growth,positive
+26,Lhet2,"DSM 2389, ATCC 33463, NCIMB 11690, NBRC 14242, IFO 14242, IAM 14719, JCM 21277",1,"Acidiphilium cryptum",1.9-5.9,growth,positive
+82,TPB606,"DSM 21000, VKM B-2487",1,"Acidisoma sibiricum",3.7-7.6,growth,positive
+81,WM1,"DSM 19999, VKM B-2488",1,"Acidisoma tundrae",3.0-7.5,growth,positive
+159192,CJ-2,"DSM 105150, KCTC 4683",1,"Acidithiobacillus sulfuriphilus",1.8-7.0,growth,positive
+133532,"AL46, VTCC-D9-1","DSM 108313, NBRC 104303, VTCC D9-1",1,"Acidocella aluminiidurans",03-07,growth,positive
+158255,Ok2G,"DSM 104037, NBRC 112502",1,"Acidocella aquatica",3-6.2,growth,positive
+132014,OB1,"DSM 45618, ATCC BAA-2771",1,"Actinocrinis puniceicyclus",3.5-6.5,growth,positive
+6668,,"DSM 18527, JCM 14202, NRIC 0689, CIP 109571",1,"Agrilactobacillus composti",3.5-9,growth,positive
+414,TA-67,"DSM 14558, IAM 14935, NRIC 0496, NBRC 100859, CIP 107723, JCM 21417, NRIC 6496",1,"Alicyclobacillus acidiphilus",2.5-5.5,growth,positive
+133505,ZJ-6,"CGMCC 1.7072, NBRC 104953",1,"Alicyclobacillus aeris",2.0-6.0,growth,positive
+435,TC-34,"DSM 22381, CGMCC 1.6357, JCM 15090",1,"Alicyclobacillus ferrooxydans",02-06,growth,positive
+425,CsHg2,"DSM 16176",1,"Alicyclobacillus vulcanalis",2.0-6.0,growth,positive
+11401,"R-12870, B-1599","DSM 18919, CIP 108308, KCTC 13001, LMG 22483, Logan B-1599",1,"Aneurinibacillus terranovensis",3.5-6.0,growth,positive
+166255,G8,"DSM 107922, LMG 30898",1,"Apibacter muscae",3-9,growth,positive
+158413,Hlig3,"DSM 104126, NRRL B-65473, JCM 33323",1,"Apilactobacillus micheneri",2-6,growth,positive
+158411,HV_6,"DSM 104127, NRRL B-65474, JCM 33324",1,"Apilactobacillus quenuiae",2-7,growth,positive
+158412,HV_12,"DSM 104128, NRRL B-65472, JCM 33325",1,"Apilactobacillus timberlakei",2-6,growth,positive
+132622,Ac_12_G8,"DSM 26556, LMG 29166",1,"Arenimicrobium luteum",3.5-9.5,growth,positive
+133653,AA08,"BCC 12978, TISTR 1524, NBRC 100057, NRIC 0535, LMG 23083, CIP 109097, JCM 16128",1,"Asaia krungthepensis",3.0-3.5,growth,positive
+34,S60-1,"DSM 15972, CCM 7132, IFO (now NBRC) 16457, JCM 10715, KCTC 12914, MTCC 4042, NRIC 0323, NBRC 16457, IFO 16457, CIP 107278",1,"Asaia siamensis",3,growth,positive
+,,,,,3.5,growth,positive
+23706,CBMB205,"DSM 28326, KACC 17006, KACC 13105, NCCB 100236",0,"Bacillus velezensis",02-10,growth,positive
+1672,"BF-2819, Hilger","DSM 19635, CECT 7311, LMG 2819",1,"Beijerinckia doebereinerae",3-10,growth,positive
+140310,RP115,"DSM 100238, CCM 8605, LMG 28779",1,"Bifidobacterium apri",3.5-7.5,growth,positive
+141014,Tam10B,"LMG 30126, CCUG 70655, CCUG 70655 A",1,"Bifidobacterium vansinderenii",3.5-6.0,growth,positive
+1882,OgA9a,"DSM 13338, NBRC 102586, CCUG 46362, CIP 107373, LMG 18954",1,"Brucella grignonensis",3.0-9.0,growth,positive
+1884,SCII24,"DSM 13340, NBRC 102585, CCUG 47104, LMG 18957, UCCCB44",1,"Brucella tritici",3.0-9.0,growth,positive
+2090,IC-154,"DSM 15908, ANMR 0165, JCM 11604, MCC-UPLB 1331",1,"Caldisphaera lagunensis",2.3-5.4,growth,positive
+17835,S-G2-2,"DSM 18577, ATCC BAA-1368",1,"Celerinatantimonas diazotrophica",3.5-8.0,growth,positive
+2833,"JW/4JL B3","DSM 17425, ATCC BAA-1220",1,"Clostridium aciditolerans",3.8-8.9,growth,positive
+6579,"203, Lb 203","DSM 19674, CECT 7310, JCM 16180, NBRC 107149, LMG 25239, KACC 16343, CIP 109926",1,"Companilactobacillus bobalius",3.3-8,growth,positive
+132362,TMW1.2011,"DSM 29801, CECT 8802",1,"Companilactobacillus insicii",3.9-8.0,growth,positive
+159832,SYF10-1a,"KACC 18726, NBRC 112011",1,"Companilactobacillus nuruki",3.0-9.0,growth,positive
+141129,S5,"JCM 30642, VKM B-2941",1,"Cuniculiplasma divulgatum",0.5-4.0,growth,positive
+7324,B55,"DSM 21577, JCM 14609, NBRC 101786, VTCC D6-11, CIP 109639",1,"Curtobacterium ammoniigenes",3.5-8.0,growth,positive
+158353,3408-1,"DSM 105356, VKM B-3183",1,"Desulfothermobacter acidiphilus",2.9-6.5,growth,positive
+132457,TR1,"DSM 29984, JCM 30680",1,"Desulfurella amilsii",3-7,growth,positive
+140692,S-27,"NBRC 109595, InaCC B312",1,"Dictyobacter aurantiacus",3.5-8.6,growth,positive
+166465,"4 G-K06","LMG 30268, GDMCC 1.1188",1,"Dyella monticola",3.5-7.5,growth,positive
+166464,4MSK11,"KCTC 62280, GDMCC 1.1185",1,"Dyella psychrodurans",3.5-7.5,growth,positive
+140755,4G-K17,"CGMCC 1.15447, LMG 29212",1,"Edaphobacter acidisoli",3-7,growth,positive
+159869,4MSH08,"GDMCC 1.1317, KCTC 62475",1,"Edaphobacter bradus",3.0-6.5,growth,positive
+132350,DHF9,"DSM 29920, CGMCC 1.12997",1,"Edaphobacter dinghuensis",3.5-5.5,growth,positive
+159870,HZ411,"GDMCC 1.1193, LMG 30085",1,"Edaphobacter flagellatus",3.5-6.5,growth,positive
+133844,"M1MS02, MIMS02","LMG 26838, CECT 8088, CIP 110365",1,"Endobacter medicaginis",3.5-7,growth,positive
+17689,YUAN-3,"DSM 18485, CGMCC 1.5033, JCM 12961",1,"Ethanoligenens harbinense",3.5-9,growth,positive
+140766,,"JCM 31185, VTT E-94560",1,"Furfurilactobacillus curtus",3.5-8.5,growth,positive
+134017,T6203-4-1a,"JCM 19092, NCIMB 14860, LMG 27801",1,"Gluconacetobacter aggeris",3.0-6.8,growth,positive
+133744,"K8617-1- 1b","JCM 17772, NCIMB 14759, LMG 27724, BCRC 80741",1,"Gluconacetobacter asukensis",3-6.8,growth,positive
+134019,T61213-20-1a,"JCM 19094, NCIMB 14859, LMG 27800",1,"Gluconacetobacter takamatsuzukensis",3.0-6.8,growth,positive
+133743,K5929-2-1b,"JCM 17774, NCIMB 14760, LMG 27725, BCRC 80742",1,"Gluconacetobacter tumulicola",3-6.8,growth,positive
+134018,T611xx-1-4a,"JCM 19097, NCIMB 14861, LMG 27802",1,"Gluconacetobacter tumulisoli",3.0-6.8,growth,positive
+134355,,"BCC 14458, NBRC 3271",1,"Gluconobacter japonicus",3.0-5.5,growth,positive
+138,TPB6028,"DSM 22516, LMG 25274, VKM B-2571",1,"Granulicella aggregans",3.0-7.5,growth,positive
+22898,MP5ACTX2,"DSM 23128, ATCC BAA-1858",1,"Granulicella arctica",3.5-6.5,growth,positive
+22899,MP5ACTX8,"DSM 23137, ATCC BAA-1857",1,"Granulicella mallensis",3.5-6.5,growth,positive
+139,OB1010,"DSM 22464, LMG 25275",1,"Granulicella paludicola",3.0-7.5,growth,positive
+137,TPB6011,"DSM 21001, VKM B-2509",1,"Granulicella pectinivorans",3.0-7.5,growth,positive
+136,"T4, TPO-1014","DSM 18704, ATCC BAA-1396, TPO 1014",1,"Granulicella rosea",3.0-7.5,growth,positive
+22900,S6CTX5A,"DSM 23136, LMG 26174",1,"Granulicella sapmiensis",3.5-7,growth,positive
+158483,AF10,"DSM 104461, VKM B-3276",1,"Granulicella sibirica",3.5-7,growth,positive
+22901,MP5ACTX9,"DSM 23138, ATCC BAA-1859",1,"Granulicella tundricola",3.5-6.5,growth,positive
+6089,"c2, ParkerX, X, X (X44)","DSM 15147, NCIMB 8539, CIP 104769, ATCC 23641",1,"Halothiobacillus neapolitanus",3-8.5,growth,positive
+1207,105-2,"DSM 14745, ATCC BAA-366, CIP 109006, NRRL B-23453",1,"Heyndrickxia acidicola",3.5-7.0,growth,positive
+4188,EP5-r,"DSM 24586, OCM 986",1,"Hippea alviniae",3.5-5.5,growth,positive
+4187,Mar08-272r,"DSM 24585, OCM 985",1,"Hippea jasoniae",3.5-5,growth,positive
+4189,,"DSM 13165, ATCC 700957, Kol 8",1,"Ignicoccus islandicus",3.8-6.5,growth,positive
+159749,WE7,"CGMCC 1.15338, JCM 31140",1,"Komagataeibacter cocois",3-6.5,growth,positive
+45,G5-1,"DSM 24098, JCM 25156, LMG 26206, NRIC 0798, BCRC 80743",1,"Komagataeibacter kakiaceti",3.5-8,growth,positive
+133472,,"LMG 24251, CGMCC 1.7012, Ola 51",1,"Kosakonia oryzae",3.5-10,growth,positive
+58,YO-3,"DSM 14400, IFO 16664, JCM 11301, NBRC 16664, NRIC 0488, CCUG 48823, CCM 7137, NCIMB 14242",1,"Kozakia baliensis",3,growth,positive
+24130,R-42633,"DSM 28071, CCUG 62266, LMG 26767, KCTC 21027, JCM 19617",1,"Lacticaseibacillus porcinae",3.9-5.4,growth,positive
+133069,"L1, 111144-L1, L1(historical number)","DSM 101872, KCTC 21086",1,"Lactobacillus colini",3.5-10.0,growth,positive
+158390,Bb203,"DSM 102188, ACCC 19955",1,"Lactobacillus panisapium",3.5-9,growth,positive
+6636,C-5-1,"DSM 17758, AS 1.5017, LMG 22739, NBRC 106101, KACC 12410, CIP 108991, CGMCC 1.5017, JCM 14153",1,"Lapidilactobacillus concavus",3.8-8.1,growth,positive
+133683,ZXM100,"DSM 117340, LMG 24861, CGMCC 1.10234",1,"Lentibacter algarum",02-09,growth,positive
+159711,BS-W1,"BCRC 80970, NBRC 112377",1,"Levilactobacillus bambusae",3,growth,positive
+166128,RmlP026,"VKM B-3277, KCTC 72077",1,"Lichenibacterium minus",3.5-8,growth,positive
+6642,L-1062,"DSM 18080, JCM 18665, LMG 23555",1,"Loigolactobacillus backii",3.5-8.0,growth,positive
+24134,IWT246,"DSM 26942, JCM 18838, KCTC 21046",1,"Loigolactobacillus iwatensis",3.5-7.0,growth,positive
+132485,UM1,"DSM 28473, KCTC 42936, MCC 2572",1,"Lysobacter tolerans",3-10,growth,positive
+166412,ZY170218,"CGMCC 1.13620, KCTC 15731",1,"Mannheimia pernigra",3-11,growth,positive
+166251,ANRC-JHZ47,"MCCC 1K03604, KCTC 72113",1,"Marinomonas flavescens",3.5-10,growth,positive
+4151,SB1,"DSM 16681, JCM 14635",1,"Megalodesulfovibrio paquesii",3.5-9.5,growth,positive
+23347,DKE6,"DSM 24874, JCM 17596",1,"Metallibacterium scheffleri",2-6.5,growth,positive
+132151,MG30,"DSM 24973, VKM B-2745",1,"Methylomonas paludis",3.8-7.3,growth,positive
+1673,BW863,"DSM 19998, NCIMB 14408",1,"Methylovirgula ligni",3.1-6.5,growth,positive
+8031,"MS 426","DSM 45558, CGMCC 4.3550, JCM 15670, NBRC 107745",1,"Micromonospora sediminimaris",3.5-10,growth,positive
+133596,Gh-48,"NCIMB 14471, KCTC 22379",1,"Mucilaginibacter gossypiicola",02-08,growth,positive
+141094,BUT-5,"CCTCC AB 2013276, KACC 17166",1,"Neoroseomonas eburnea",3.0-10.0,growth,positive
+10802,43401,"DSM 17684, AS 4.1905, CGMCC 4.1905, IFM 10633, JCM 12861, NBRC 101359, CIP 109010",1,"Nocardia jiangxiensis",3.5-9.5,growth,positive
+140931,Teta.03,"LMG 27385, KCTC 32255",1,"Novosphingobium colocasiae",3-9,growth,positive
+132351,277,"DSM 25168, LMG 26948",1,"Occallatibacter riparius",3.5-8.5,growth,positive
+132353,A2-1c,"DSM 25170, LMG 26946",1,"Occallatibacter savannae",3.5-6.5,growth,positive
+133086,"SM 30","DSM 102969, NBRC 111955",1,"Oharaeibacter diazotrophicus",3-8,growth,positive
+132417,PX4,"DSM 28747, VKM B-2904",1,"Paludisphaera borealis",3.5-6.5,growth,positive
+159698,Q4.6,"CGMCC 1.15703, KCTC 52466",1,"Pannonibacter carbonis",3.5-10.5,growth,positive
+133586,SA33,"NBRC 101816, VTCC D6-6",1,"Paraburkholderia acidipaludis",03-08,growth,positive
+158708,BN5,"KACC 19419, JCM 32303",1,"Paraburkholderia aromaticivorans",3-7,growth,positive
+133562,SA41,"NBRC 101817",1,"Paraburkholderia heleia",3.5-9,growth,positive
+1991,OX-01,"DSM 22550, LMG 26376, NBRC 105797, CIP 110291",1,"Paraburkholderia oxyphila",3.5-8,growth,positive
+166291,7MH5,"GDMCC 1.1450, KACC 19962",1,"Paraburkholderia pallida",3.5-9,growth,positive
+166290,"4 M-K11","GDMCC 1.1284, CGMCC 1.15450, KACC 19961, LMG 29217",1,"Paraburkholderia silviterrae",3.5-8.5,growth,positive
+17147,TY,"DSM 24661, JCM 17499",1,"Pectinatus brassicae",3.8-8.5,growth,positive
+6860,2L24P13,"DSM 22752, JCM 18047, LMG 25373",1,"Periweissella beninensis",3.9-8,growth,positive
+6858,215,"DSM 19935, LMG 24286",1,"Periweissella ghanensis",3.9,growth,positive
+133569,Asr22-19,"NBRC 101262, CIP 109100",1,"Persicobacter psychrovividus",03-11,growth,positive
+17239,Mj283,"DSM 24669, CECT 7576, CAIM 1393",1,"Photobacterium swingsii",03-06,growth,positive
+7480,,"DSM 23821, CCUG 58142, KCTC 22691, CAU 59",1,"Pseudoclavibacter chungangensis",03-11,growth,positive
+166132,TBZ2,"KCTC 52410, LMG 29674",1,"Pseudomonas khazarica",3-10,growth,positive
+141170,4GSH07,"CGMCC 1.15448, LMG 29214",1,"Puia dinghuensis",3.0-6.0,growth,positive
+14408,UG-2,"DSM 19429, LMG 24205",1,"Pullulanibacillus uraniitolerans",03-06,growth,positive
+132578,"Souchothèque de Bretagne BG1337","DSM 101590, NCB 100",1,"Pyrococcus kukulkanii",3.5-8.5,growth,positive
+158656,HS-3,"JCM 32116, InaCC Ar80",1,"Saccharolobus caldissimus",1.5-6,growth,positive
+133949,YTM-1,"JCM 18087, CECT 8012",1,"Salinisphaera japonica",3.8-9.5,growth,positive
+132354,DHOF10,"DSM 103429, CGMCC 1.13007, KCTC 42631",1,"Silvibacterium dinghuense",3.5-8,growth,positive
+11944,S26,"DSM 23044, VKM B-2599",1,"Singulisphaera rosea",3.2-7.1,growth,positive
+134347,SY1,"KCTC 22131, CGMCC 1.6855, JCM 14866",1,"Sphingobacterium siyangense",03-10,growth,positive
+134322,SB-B34,"DSM 108659, NBRC 103184, KCTC 19280, JCM 16224",1,"Streptacidiphilus melanogenes",03-08,growth,positive
+14879,"TH49, T49","DSM 45098, CGMCC 4.2012, CIP 109342, JCM 13271, KCTC 19220, BCRC 16837, HKI 0406, STH00406",1,"Streptacidiphilus oryzae",3-6.5,growth,positive
+134321,AM16,"DSM 108660, NBRC 103186, KCTC 19279, JCM 16225",1,"Streptacidiphilus rugosus",03-08,growth,positive
+132441,,"DSM 46743, CECT 8840, SG 20",1,"Streptosporangium saharense",3-12,growth,positive
+18037,Kr1,"DSM 17362, VKM B-2339",1,"Sulfobacillus thermotolerans",1.2-2.4,growth,positive
+140590,HS-1,"InaCC Ar79, JCM 31740",1,"Sulfodiicoccus acidiphilus",1.4-5.5,growth,positive
+158817,KD-1,"JCM 32117, InaCC Ar81",1,"Sulfurisphaera javensis",2.5-6.0,growth,positive
+166266,ZS-4,"KCTC 72399, MCCC 1K03630",1,"Thalassotalea mangrovi",3-10,growth,positive
+18062,761-119,"DSM 16487, VKM B-2363",1,"Thermoanaerobacterium aciditolerans",3.2-7.1,growth,positive
+140262,3127-1,"DSM 102892, VKM B-3043",1,"Thermodesulfobium acidiphilum",3.7-6.5,growth,positive
+166501,A3-2,"NBRC 113122, CGMCC 1.13887",1,"Thermogemmatispora argillosa",3.5-9.5,growth,positive
+166502,A1-2,"NBRC 113123, CGMCC 1.13886",1,"Thermogemmatispora aurantia",3.5-9,growth,positive
+158304,,"DSM 104462, SBC 68, VKM B-3208",1,"Tunturiibacter lichenicola",3.4-7.0,growth,positive
+23077,,"DSM 25784, JCM 18191, SG 25, LMG 30913",1,"Weissella oryzae",3.9-9,growth,positive
+132678,DY30321,"DSM 103478, KCTC 15549, MCCC 1A01532",1,"Wukongibacter baidiensis",2.0-10.0,growth,positive
+11946,A10,"DSM 19928, VKM B-2478",1,"Zavarzinella formosa",3.8-7.2,growth,positive

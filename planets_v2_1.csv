@@ -1,0 +1,11 @@
+name,temperature_K,pH,pressure_atm,oxygen,gravity_g,medium,water_activity,salinity_pct,light,chemical_energy,surface_radiation,env_variability
+Earth_Surface,288,7.0,1.0,1.0,1.0,land,0.98,0.1,1.0,0.2,0.1,0.35
+Earth_Ocean,288,8.1,1.0,1.0,1.0,ocean,0.98,3.5,0.8,0.2,0.05,0.15
+Venus_Clouds_55km,315,1.0,1.0,0.0,0.9,atmosphere,0.004,0.0,0.6,0.3,0.4,0.5
+Venus_Surface,737,0.5,92.0,0.0,0.9,land,0.0,0.0,0.02,0.5,0.05,0.05
+Mars_Surface,210,7.5,0.006,0.001,0.38,land,0.0,20.0,0.43,0.1,0.8,0.9
+Enceladus_Ocean,273,9.0,50.0,0.0,0.01,ocean,0.98,1.5,0.0,0.6,0.2,0.05
+Europa_Ocean,270,7.0,400.0,0.02,0.13,ocean,0.95,5.0,0.0,0.5,0.2,0.05
+Titan_Surface,94,7.0,1.45,0.0,0.14,land,0.0,0.0,0.001,0.4,0.1,0.25
+TRAPPIST-1e,251,7.0,1.0,0.0,0.93,land,0.5,3.5,0.4,0.2,0.7,0.5
+Enceladus_Hydrothermal_Vent,335,9.5,50.0,0.0,0.01,ocean,0.98,1.5,0.0,0.9,0.2,0.45

@@ -1,0 +1,95 @@
+"The number of entries per field is limited to 10 for this overview. If you want the whole information you can use the API or the ""Download selection"" menu on the Webpage."
+"When using BacDive for research please cite our paper https://doi.org/10.1093/nar/gkae959"
+
+ID,designation_header,strain_number_header,is_type_strain_header,species,Temperature,"Temperature type"
+13261,N4-6,"DSM 45041, JCM 13279, NRRL B-24428, NCIMB 14386, CIP 109182",1,"Amycolatopsis halotolerans",10-37,optimum
+13262,N7-3,"DSM 45042, JCM 13280, NRRL B-24427, NCIMB 14306, CIP 109183, HKI 0452, STH00452",1,"Amycolatopsis jejuensis",10-30,optimum
+166203,SM1702,"MCCC 1K03471, KCTC 62796",1,"Arcobacter antarcticus",10-15,optimum
+134133,"APA1-, APA-1","ACAM 1056, CIP 108533",1,"Bizionia algoritergicola",13,optimum
+134126,IC164,"ACAM 107, CIP 108536, ACAM 1057",1,"Bizionia gelidisalsuginis",12.5,optimum
+134125,ADA-4,"ACAM 1058, CIP 108535",1,"Bizionia myxarmorum",14,optimum
+134127,HFD,"ACAM 1059, CIP 108534",1,"Bizionia saleffrena",12.5,optimum
+2832,AP15,"DSM 17394, JCM 13289",1,"Clostridium schirmacherense",05-10,optimum
+158534,NB097-1,"MCCC 1A11668, KCTC 52554",1,"Colwellia beringensis",10-13,optimum
+133405,MTCD1,"ATCC TSD-5, JCM 30270",1,"Colwellia marinimaniae",6,optimum
+133697,Y223G,"JCM 11831, ATCC BAA-637",1,"Colwellia piezophila",10,optimum
+140951,ZD5-4,"JCM 30076, CGMCC 1.12813",1,"Conyzicola nivalis",14,optimum
+158651,Hh31,"NBRC 107882, CGMCC 1.11213",1,"Cryobacterium aureum",8-14,optimum
+24187,Hh34,"DSM 28143, CGMCC 1.11211, NBRC 107883",1,"Cryobacterium levicorallinum",11,optimum
+166224,Hh39,"NBRC 107884, CGMCC 1.11212",1,"Cryobacterium melibiosiphilum",10-15,optimum
+134316,ME-04-04-52,"LMG 24283, NRRL B-41948",1,"Deinococcus alpinitundrae",10,optimum
+134315,ME-04-01-32,"LMG 24022, NRRL B-41947",1,"Deinococcus altitudinis",10,optimum
+134314,PO-04-19-125,"LMG 24282, NRRL B-41949",1,"Deinococcus claudionis",10,optimum
+3869,AA-63,"DSM 12784, CIP 109039, NRRL B-41042",1,"Deinococcus marmoris",9-16,optimum
+134313,PO-04-20-132,"LMG 24019, NRRL B-41950",1,"Deinococcus radiomollis",10,optimum
+3984,PSv29,"DSM 12344",1,"Desulfofaba gelida",7,optimum
+3988,ASv26,"DSM 12341",1,"Desulfofrigus oceanense",10,optimum
+4030,LSv54,"DSM 12343",1,"Desulfotalea psychrophila",10,optimum
+4238,112,"DSM 16958, JCM 12927",1,"Desulfuromonas svalbardensis",14,optimum
+4210,102,"DSM 16956, JCM 12926",1,"Desulfuromusa ferrireducens",14-17,optimum
+3782,BZ26,"DSM 22270, CGMCC 1.8951, KCTC 23640, CIP 110129",1,"Dyadobacter psychrophilus",10-15,optimum
+5344,,"DSM 17122, CCUG 48100, CIP 108559, LMG 12317",1,"Enterococcus hermanniensis",13.5,optimum
+140760,A2-1,"CCTCC AB 2017157, KCTC 52644",1,"Flavobacterium ardleyense",10,optimum
+167772,AR-3-4,"KEMB 9005-740, KACC 21171, NBRC 113787",1,"Flavobacterium cellulosilyticum",10.0-15.0,optimum
+140564,R-10-9,"JCM 31673, KACC 18997, KEMB 9005-447",1,"Flavobacterium olei",10-25,optimum
+168505,RB1R5,"NBRC 113060, CGMCC 1.23024",1,"Flavobacterium psychrotolerans",14-18,optimum
+5561,AT1048,"DSM 19741, CIP 109332, IMSNU 14050, JCM 12385, KCTC 12224",1,"Flavobacterium segetis",14.3-18.9,optimum
+133685,Sr25,"CGMCC 1.9230, NBRC 106480",1,"Flavobacterium urumqiense",14.5,optimum
+133684,Sr22,"CGMCC 1.9227, NBRC 106479",1,"Flavobacterium xueshanense",14,optimum
+134131,IC158,"ACAM 1054, CIP 108531",1,"Gelidibacter gilvus",13.5,optimum
+134132,IC162,"ACAM 1053, CIP 108532",1,"Gelidibacter salicanalis",11.5,optimum
+134128,IC154,"ACAM 1061, CIP 108528, KCTC 62006",1,"Gillisia hiemivivida",11.5,optimum
+134130,IC157,"ACAM 1062, CIP 108530",1,"Gillisia illustrilutea",9,optimum
+134200,UST050418-085,"JCM 13546, NRRL B-41416, CIP 109442, JCM 13564",1,"Gillisia myxillae",12-20,optimum
+134129,IC148,"ACAM 1060, CIP 108529",1,"Gillisia sandarakina",9,optimum
+451,"ICO29, C12ST5","DSM 14239, ACAM 615, CIP 105819",1,"Glaciecola pallidula",10-15,optimum
+11376,Cr9-30,"DSM 23240, LMG 25547, UCCCB32",1,"Glaciimonas immobilis",10,optimum
+164247,GS1,"BCRC 81091, JCM 32375",1,"Glaciimonas soli",10-15,optimum
+140764,B1789,"JCM 30595, CGMCC 1.14966",1,"Hymenobacter frigidus",10-15,optimum
+133140,B1909,"JCM 30596, CGMCC 1.12990",1,"Hymenobacter glacieicola",10,optimum
+17955,1a22,"DSM 21438, JCM 15503",1,"Ideonella azotifigens",06-08,optimum
+13664,4SM3,"DSM 14425, DSM 16279, CECT 5088, CCUG 49434, CIP 108401",1,"Jannaschia rubra",14.5,optimum
+140489,RS-2-3,"NBRC 110990, InaCC A704",1,"Kocuria pelophila",7,optimum
+11081,,"DSM 19601, JCM 14968, BC 631, NBRC 105864",1,"Kribbella catacumbae",10-30,optimum
+11082,,"DSM 19602, JCM 14969, BC 633, NBRC 105865",1,"Kribbella sancticallisti",10-37,optimum
+134121,DJ3,"ACAM 1055, CIP 108538",1,"Lacinutrix copepodicola",12.5,optimum
+6661,"R-19065, R-16065","DSM 19394, CCUG 50162, CCM 7240, LMG 22200, NBRC 107156, CIP 108702, BCRC 80774, JCM 15949",1,"Levilactobacillus acidifarinae",7.5,optimum
+6660,R-18615,"DSM 19395, CCM 7241, LMG 22198, CCUG 50163, NBRC 107157, CIP 108703, BCRC 80776, JCM 15957",1,"Levilactobacillus zymae",7.5,optimum
+17473,BZ92r,"DSM 22344, CGMCC 1.8985, CIP 110133",1,"Luteimonas terricola",10-15,optimum
+5614,CL-AP4,"DSM 21422, JCM 15445, KCCM 90069",1,"Maribacter antarcticus",10,optimum
+8213,,"DSM 23760, JCM 14759, KCCM 42845, KCTC 10814, ArB 0140",1,"Moritella dasanensis",9,optimum
+164093,MEB193,"MCC 2863, JCM 31570, KCTC 52390",1,"Nitrincola tapanii",10-37,optimum
+140373,,"DSM 46764, JCM 30085, CFH S0067",1,"Nocardia heshunensis",4-37,optimum
+11115,JC2055,"DSM 16411, IMSNU 14028, JCM 12124, KCTC 9920, IAM 15306, CIP 108507, CGMCC 4.6875",1,"Nocardioides ganghwensis",10-40,optimum
+11295,L+SNo03319806,"DSM 19503, LMG 24225",1,"Oceaniserpentilla haliotis",02-08,optimum
+134087,20CM,"LMG 22078, CECT 5836, CIP 108571",1,"Paenibacillus antarcticus",12.5,optimum
+7597,AG31,"DSM 15454, CIP 108593, LMG 21914, IAM 15315, JCM 13568",1,"Paeniglutamicibacter psychrophenolicus",13,optimum
+166228,JBTF-M29,"KACC 19867, NBRC 113548",1,"Palleronia caenipelagi",7.0-8.0,optimum
+14105,WB3.3-3,"DSM 19033, CIP 109468",1,"Pedobacter hartonius",14,optimum
+141159,K-4-11-1,"KEMB 9005-574, KACC 19174, JCM 31916",1,"Pedobacter kyonggii",10-28,optimum
+133008,V5RD,"DSM 103236, CGMCC 1.15644",1,"Pedobacter psychrotolerans",10,optimum
+17232,SL13,"DSM 21158, JCM 12947, KCTC 12384, CIP 108964",1,"Photobacterium frigidiphilum",14,optimum
+133221,SH-1,"KACC 18594, JCM 31230",1,"Piscinibacter defluvii",7,optimum
+12701,"A 37-1-2","DSM 18437, LMG 23753",1,"Pseudoalteromonas arctica",10-15,optimum
+13161,M8,"DSM 21282, CECT 7231, LMG 24016",1,"Pseudomonas guineae",13,optimum
+13393,"H9, CMGCC 4.1877","DSM 44958, CGMCC 4.1877, JCM 12462, CIP 109186, CGMCC 4.11877",1,"Pseudonocardia ammonioxydans",10-40,optimum
+13736,F423,"DSM 16392, IAM 15084, KCTC 12308, NBRC 100514, JCM 21545",1,"Pseudovibrio ascidiaceicola",10-30,optimum
+168046,I-STPP5b,"LMG 30301, CIP 111410, CCM 8799",1,"Psychrobacter pygoscelis",4.0-30.0,optimum
+140472,M1A1,"CIP 111183, CCM 8710, LMG 29766",1,"Psychromonas aquatilis",5-22,optimum
+134244,K41G,"JCM 11830, ATCC BAA-638",1,"Psychromonas hadalis",6,optimum
+159705,SAORIC-165,"NBRC 110691, KCTC 52460",1,"Rubritalea profundi",10,optimum
+14076,c941,"DSM 17171, JCM 13041, CIP 109339",1,"Shewanella abyssi",10,optimum
+14081,HAW-EB5,"DSM 18400, CIP 109519, CCUG 54554, NCIMB 14239",1,"Shewanella atlantica",10,optimum
+14080,HAW-EB2,"DSM 18399, CCUG 54553, NCIMB 14238, CIP 109520",1,"Shewanella canadensis",10,optimum
+14078,"A22-B3, HAW-EB4","DSM 17350, CIP 109778, NCIMB 14093",1,"Shewanella halifaxensis",10,optimum
+164190,M2,"KCCM 43257, JCM 32090",1,"Shewanella psychromarinicola",10-15,optimum
+134206,WP2,"JCM 13876, CGMCC 1.6159",1,"Shewanella psychrophila",10-15,optimum
+14074,"A010-1, HAW-EB3","DSM 17055, CIP 109531, NCIMB 14036, CIP 108924",1,"Shewanella sediminis",10,optimum
+14077,c959,"DSM 17177, JCM 11835, KCTC 22442, CIP 109387, CIP 109341",1,"Shewanella surugensis",13,optimum
+158730,K11-0400,"DSM 114118, NBRC 113073, TBRC 7755",1,"Streptomyces boninensis",14-38,optimum
+134124,P7,"ACAM 1064, CIP 108527",1,"Subsaxibacter broadyi",9,optimum
+134123,Y4-5,"ACAM 1063, CIP 108526",1,"Subsaximicrobium saxinquilinus",9,optimum
+11931,SVAL-E,"DSM 13458, ATCC 700955",1,"Thiomicrorhabdus arctica",11.5-13.2,optimum
+,,,,,12.35,optimum
+11932,SVAL-D,"DSM 13453, ATCC 700954",1,"Thiomicrorhabdus psychrophila",14.6-15.4,optimum
+17313,,"DSM 18531, CIP 108656, LMG 22741, CCUG 56969, LGP 13",1,"Vibrio gigantis",4,optimum

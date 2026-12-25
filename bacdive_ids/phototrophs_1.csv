@@ -1,0 +1,12 @@
+"The number of entries per field is limited to 10 for this overview. If you want the whole information you can use the API or the ""Download selection"" menu on the Webpage."
+"When using BacDive for research please cite our paper https://doi.org/10.1093/nar/gkae959"
+
+ID,designation_header,strain_number_header,is_type_strain_header,species,"Nutrition type"
+2396,4930,"DSM 1677",1,"Chlorobaculum limnaeum",phototroph
+2397,,"DSM 263, KCTC 25984, NCIB 8327",1,"Chlorobaculum parvum",phototroph
+2395,TLS,"DSM 12025, ATCC 49652",1,"Chlorobaculum tepidum",phototroph
+2398,6230,"DSM 249, VKM B-3634, NBRC 106566",1,"Chlorobaculum thiosulfatiphilum",phototroph
+2401,6030,"DSM 260",1,"Prosthecochloris vibrioformis",phototroph
+1801,RS,"DSM 16996, VKM B-2361",1,"Rhodoblastus sphagnicola",photoautotroph
+158529,JA924,"LMG 29031, KCTC 15485",1,"Rhodovulum aestuarii",photolithoautotroph
+140546,JA878,"KCTC 15531, JCM 31245",1,"Thiorhodococcus alkaliphilus",photolithoautotroph

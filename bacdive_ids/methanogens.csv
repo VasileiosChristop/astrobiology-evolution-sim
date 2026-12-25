@@ -1,0 +1,370 @@
+"The number of entries per field is limited to 10 for this overview. If you want the whole information you can use the API or the ""Download selection"" menu on the Webpage."
+"When using BacDive for research please cite our paper https://doi.org/10.1093/nar/gkae959"
+
+ID,designation_header,strain_number_header,is_type_strain_header,species,domain,genus
+168532,1Y-1,"ATCC 43619",1,"Halomethanococcus doii",Archaea,Halomethanococcus
+6948,H2-LR,"DSM 15219, ATCC BAA-828, NBRC 105225",1,"Methanobacterium aarhusense",Archaea,Methanobacterium
+132210,E09F.3,"DSM 29428, JCM 30569",1,"Methanobacterium aggregans",Archaea,Methanobacterium
+6903,WeN4,"DSM 3387, ATCC 43379, NBRC 105226, OCM 11",1,"Methanobacterium alcaliphilum",Archaea,Methanobacterium
+6900,WeN1,"DSM 3457, ATCC 43376, OCM 8",0,"Methanobacterium alcaliphilum",Archaea,Methanobacterium
+6901,WeN2,"DSM 3458, ATCC 43377, OCM 9",0,"Methanobacterium alcaliphilum",Archaea,Methanobacterium
+6902,WeN3,"DSM 3459, ATCC 43378, OCM 10",0,"Methanobacterium alcaliphilum",Archaea,Methanobacterium
+169508,CAN,"DSM 102889, JCM 31304",1,"Methanobacterium alkalithermotolerans",Archaea,Methanobacterium
+6950,M2,"DSM 19844, VKM B-2371",1,"Methanobacterium arcticum",Archaea,Methanobacterium
+177843,CWC-01,"NBRC 113991, BCRC AR10053",1,"Methanobacterium aridiramus",Archaea,Methanobacterium
+6947,8-2,"DSM 15999, CGMCC 1.5011",1,"Methanobacterium beijingense",Archaea,Methanobacterium
+6905,M.o.H.,"DSM 863, ATCC 33272, OCM 110",1,"Methanobacterium bryantii",Archaea,Methanobacterium
+6904,M.o.H.G.,"DSM 862",0,"Methanobacterium bryantii",Archaea,Methanobacterium
+6906,,"DSM 7079, OCM 211, MCM B606",0,"Methanobacterium bryantii",Archaea,Methanobacterium
+6907,BKYH,"DSM 9575",0,"Methanobacterium bryantii",Archaea,Methanobacterium
+6908,GMH2,"DSM 10112",0,"Methanobacterium bryantii",Archaea,Methanobacterium
+6909,RiH2,"DSM 10113",0,"Methanobacterium bryantii",Archaea,Methanobacterium
+6910,PiH2,"DSM 10114",0,"Methanobacterium bryantii",Archaea,Methanobacterium
+6911,,"DSM 10115, MAH MaH2, MAH 2",0,"Methanobacterium bryantii",Archaea,Methanobacterium
+6912,H2Cal3,"DSM 10116",0,"Methanobacterium bryantii",Archaea,Methanobacterium
+6913,"SelH 2","DSM 10130",0,"Methanobacterium bryantii",Archaea,Methanobacterium
+6914,PBH2,"DSM 11050",0,"Methanobacterium bryantii",Archaea,Methanobacterium
+6915,CBH2,"DSM 11059",0,"Methanobacterium bryantii",Archaea,Methanobacterium
+6916,MaliH2,"DSM 11060",0,"Methanobacterium bryantii",Archaea,Methanobacterium
+6917,TAH2,"DSM 11061",0,"Methanobacterium bryantii",Archaea,Methanobacterium
+6918,LuiH2,"DSM 11062",0,"Methanobacterium bryantii",Archaea,Methanobacterium
+6919,H2Sol2,"DSM 11063",0,"Methanobacterium bryantii",Archaea,Methanobacterium
+6920,IAH2,"DSM 11064",0,"Methanobacterium bryantii",Archaea,Methanobacterium
+6921,,"DSM 11065, PAH 2",0,"Methanobacterium bryantii",Archaea,Methanobacterium
+6922,PDH2,"DSM 11066",0,"Methanobacterium bryantii",Archaea,Methanobacterium
+175224,CaP3V-M-L2A,"DSM 113354, JCM 39179, JCM 39174",1,"Methanobacterium cahuitense",Archaea,Methanobacterium
+6946,C,"DSM 7095, NBRC 105227",1,"Methanobacterium congolense",Archaea,Methanobacterium
+6942,GP9,"DSM 5982, NBRC 105228, NRC 5912",1,"Methanobacterium espanolae",Archaea,Methanobacterium
+6951,Mic6c05,"DSM 21974, NBRC 105197",1,"Methanobacterium ferruginis",Archaea,Methanobacterium
+6954,"GH, AS.1.5092","DSM 25939, AS 1.5092, JCM 15416, CGMCC 1.5092",1,"Methanobacterium flexile",Archaea,Methanobacterium
+6924,MF,"DSM 1535, ATCC 33274, JCM 10132, OCM 55, VKM B-1957, NBRC 100475, NBIMCC 876",1,"Methanobacterium formicicum",Archaea,Methanobacterium
+6923,,"DSM 1312",0,"Methanobacterium formicicum",Archaea,Methanobacterium
+6925,JF-1,"DSM 2639, OCM 105",0,"Methanobacterium formicicum",Archaea,Methanobacterium
+6926,Z-281,"DSM 3722",0,"Methanobacterium formicicum",Archaea,Methanobacterium
+6927,MS1,"DSM 3636",0,"Methanobacterium formicicum",Archaea,Methanobacterium
+6928,PP1,"DSM 3637",0,"Methanobacterium formicicum",Archaea,Methanobacterium
+6929,T1N,"DSM 6298",0,"Methanobacterium formicicum",Archaea,Methanobacterium
+6930,RF,"DSM 6299",0,"Methanobacterium formicicum",Archaea,Methanobacterium
+6931,FCam,"DSM 10111",0,"Methanobacterium formicicum",Archaea,Methanobacterium
+6932,TiaH2,"DSM 11049",0,"Methanobacterium formicicum",Archaea,Methanobacterium
+6933,"FSol 1","DSM 11051",0,"Methanobacterium formicicum",Archaea,Methanobacterium
+168848,"Ivanov, OCM 140","DSM 2611, VKM B-1634",1,"Methanobacterium ivanovii",Archaea,Methanobacterium
+6953,169,"DSM 22026, JCM 15797, NBRC 107744",1,"Methanobacterium kanagiense",Archaea,Methanobacterium
+6956,17A1,"DSM 24406, JCM 17760",1,"Methanobacterium lacus",Archaea,Methanobacterium
+140044,AL21,"DSM 25616",0,"Methanobacterium lacus",Archaea,Methanobacterium
+6955,TS-2,"DSM 25945, AS 1.5093, JCM 15415, CGMCC 1.5093",1,"Methanobacterium movens",Archaea,Methanobacterium
+24154,MC-20,"DSM 26032, JCM 18470",1,"Methanobacterium movilense",Archaea,Methanobacterium
+179342,ACI-7,"DSM 118696, ATCC TSD-487",1,"Methanobacterium nebraskense",Archaea,Methanobacterium
+6945,FPi,"DSM 11106, NBRC 105229",1,"Methanobacterium oryzae",Archaea,Methanobacterium
+24155,SWAN1,"DSM 25820, JCM 18151",1,"Methanobacterium paludis",Archaea,Methanobacterium
+6935,F,"DSM 3108, NBRC 105230",1,"Methanobacterium palustre",Archaea,Methanobacterium
+6952,Mic5c12,"DSM 22353, NBRC 105198",1,"Methanobacterium petrolearium",Archaea,Methanobacterium
+6936,FR-2,"DSM 2257",0,"Methanobacterium sp.",Archaea,Methanobacterium
+6937,"CB 12","DSM 3664, ATCC 43574, OCM 36",0,"Methanobacterium sp.",Archaea,Methanobacterium
+6938,C8,"DSM 3821",0,"Methanobacterium sp.",Archaea,Methanobacterium
+6939,ZZ1,"DSM 4239",0,"Methanobacterium sp.",Archaea,Methanobacterium
+160945,,"JCM 10400",0,"Methanobacterium sp.",Archaea,Methanobacterium
+160946,,"JCM 10403",0,"Methanobacterium sp.",Archaea,Methanobacterium
+160947,,"JCM 10405",0,"Methanobacterium sp.",Archaea,Methanobacterium
+164181,,"JCM 32063",0,"Methanobacterium sp.",Archaea,Methanobacterium
+174503,Mb1,"DSM 28100",0,"Methanobacterium sp.",Archaea,Methanobacterium
+176350,VTT,"JCM 39284, VKM B-3566",1,"Methanobacterium spitsbergense",Archaea,Methanobacterium
+6943,A8p,"DSM 11074, ATCC 700657, NBRC 105231",1,"Methanobacterium subterraneum",Archaea,Methanobacterium
+6944,C2BIS,"DSM 11075",0,"Methanobacterium subterraneum",Archaea,Methanobacterium
+6940,,"DSM 3266, ATCC 43168",1,"Methanobacterium thermaggregans",Archaea,Methanobacterium
+169123,"OCM 176, P2St","DSM 2956, ATCC 35997",1,"Methanobacterium uliginosum",Archaea,Methanobacterium
+6949,MK4,"DSM 19849, VKM B-2440",1,"Methanobacterium veterum",Archaea,Methanobacterium
+169131,"ATM, MCM B 613, OCM 804","DSM 15163",1,"Methanobotrus acididurans",Archaea,Methanobotrus
+24156,"JH-1, JH1","DSM 25824, JCM 18376, KCTC 4102",1,"Methanobrevibacter boviskoreani",Archaea,Methanobrevibacter
+6970,RFM-2,"DSM 11111, JCM 39452",1,"Methanobrevibacter curvatus",Archaea,Methanobrevibacter
+6971,RFM-1,"DSM 11139, JCM 39453",1,"Methanobrevibacter cuticularis",Archaea,Methanobrevibacter
+6972,RFM-3,"DSM 11501, JCM 39454",1,"Methanobrevibacter filiformis",Archaea,Methanobrevibacter
+6973,HO,"DSM 11977, OCM 813",1,"Methanobrevibacter gottschalkii",Archaea,Methanobrevibacter
+6968,PG,"DSM 11978",0,"Methanobrevibacter gottschalkii",Archaea,Methanobrevibacter
+176782,WWM1085,"DSM 116060, CECT 30992",1,"Methanobrevibacter intestini",Archaea,Methanobrevibacter
+6978,ZA-10,"DSM 16643, OCM 820, JCM 39457",1,"Methanobrevibacter millerae",Archaea,Methanobrevibacter
+6977,1H5-1P,"DSM 16632, OCM 841, JCM 39458",1,"Methanobrevibacter olleyae",Archaea,Methanobrevibacter
+6969,Milano,"DSM 7256, JCM 30027",1,"Methanobrevibacter oralis",Archaea,Methanobrevibacter
+6962,M1,"DSM 1093, ATCC 35063, JCM 13430, OCM 146",1,"Methanobrevibacter ruminantium",Archaea,Methanobrevibacter
+6963,PS,"DSM 861, ATCC 35061, JCM 30028, OCM 144",1,"Methanobrevibacter smithii",Archaea,Methanobrevibacter
+6964,F1,"DSM 2374",0,"Methanobrevibacter smithii",Archaea,Methanobrevibacter
+6965,ALI,"DSM 2375",0,"Methanobrevibacter smithii",Archaea,Methanobrevibacter
+6966,B181,"DSM 11975",0,"Methanobrevibacter smithii",Archaea,Methanobrevibacter
+6974,CW,"DSM 11995, OCM 817, JCM 39455",1,"Methanobrevibacter thaueri",Archaea,Methanobrevibacter
+6975,GS,"DSM 11979, OCM 815, JCM 39456",1,"Methanobrevibacter woesei",Archaea,Methanobrevibacter
+131457,AMF2,"DSM 24457, UNIQEM U859",1,"Methanocalculus alkaliphilus",Archaea,Methanocalculus
+18144,K1F9705b,"DSM 14539, OCM 772",1,"Methanocalculus chunghsingensis",Archaea,Methanocalculus
+18145,K1F9705c,"DSM 14646",0,"Methanocalculus chunghsingensis",Archaea,Methanocalculus
+18146,01F9702c,"DSM 14888, OCM 255",0,"Methanocalculus chunghsingensis",Archaea,Methanocalculus
+24809,01F9704a,"DSM 27849, OCM 747",0,"Methanocalculus chunghsingensis",Archaea,Methanocalculus
+18143,,"DSM 14092, OCM 470, SEBR 4845",1,"Methanocalculus halotolerans",Archaea,Methanocalculus
+24810,Z-7105,"DSM 25006, VKM B-2765",1,"Methanocalculus natronophilus",Archaea,Methanocalculus
+18142,MHT-1,"DSM 12632, JCM 10627, ATCC BAA-129",1,"Methanocalculus pumilus",Archaea,Methanocalculus
+175199,AMF-Bu2,"DSM 27074",0,"Methanocalculus sp.",Archaea,Methanocalculus
+175200,AMF5,"DSM 27120, UNIQEM 942",0,"Methanocalculus sp.",Archaea,Methanocalculus
+18148,P2F9704a,"DSM 14663, CCRC 16182, OCM 671",1,"Methanocalculus taiwanensis",Archaea,Methanocalculus
+18147,P2F9705,"DSM 14648, OCM 672",0,"Methanocalculus taiwanensis",Archaea,Methanocalculus
+180236,28A,"DSM 120179, JCM 39640",1,"Methanocaldococcus abyssi",Archaea,Methanocaldococcus
+130394,JH146,"DSM 27223, KACC 18232",1,"Methanocaldococcus bathoardescens",Archaea,Methanocaldococcus
+6984,AG86,"DSM 4213, JCM 15782",1,"Methanocaldococcus fervens",Archaea,Methanocaldococcus
+6985,SL43,"DSM 15027, JCM 11886",1,"Methanocaldococcus indicus",Archaea,Methanocaldococcus
+6982,ME,"DSM 11812, JCM 15783",1,"Methanocaldococcus infernus",Archaea,Methanocaldococcus
+6981,JAL-1,"DSM 2661, ATCC 43067, JCM 10045, NBRC 100440, CIP 104961",1,"Methanocaldococcus jannaschii",Archaea,Methanocaldococcus
+170862,"SG 7","DSM 109608, JCM 39049",1,"Methanocaldococcus lauensis",Archaea,Methanocaldococcus
+6986,KIN24-T80,"DSM 22612, JCM 16315",1,"Methanocaldococcus villosus",Archaea,Methanocaldococcus
+6983,M7,"DSM 12094",1,"Methanocaldococcus vulcanius",Archaea,Methanocaldococcus
+17668,MRE50,"DSM 22066, NBRC 105507",1,"Methanocella arvoryzae",Archaea,Methanocella
+17669,HZ254,"DSM 24694, CGMCC 1.5162, JCM 17849",1,"Methanocella conradii",Archaea,Methanocella
+17667,SANAE,"DSM 17711, JCM 13418, NBRC 101707",1,"Methanocella paludicola",Archaea,Methanocella
+177842,"SCC 4, FWC-SCC4","BCRC AR10058, NBRC 114595",1,"Methanochimaera problematica",Archaea,Methanochimaera
+7061,AK-5,"DSM 17273, NBRC 107632, OCM 775",1,"Methanococcoides alaskense",Archaea,Methanococcoides
+7060,ACE-M,"DSM 6242, NBRC 107633",1,"Methanococcoides burtonii",Archaea,Methanococcoides
+181292,FTZ1,"CCAM 1318, JCM 39395",1,"Methanococcoides mangrovi",Archaea,Methanococcoides
+7058,TMA-10,"DSM 2657, ATCC 33938, OCM 158",1,"Methanococcoides methylutens",Archaea,Methanococcoides
+24161,MM1,"DSM 16625",0,"Methanococcoides methylutens",Archaea,Methanococcoides
+170230,LMO-1,"JCM 39195, MCCC 4K00106",1,"Methanococcoides orientis",Archaea,Methanococcoides
+7059,"HCM 6","DSM 7059, OCM 152",0,"Methanococcoides sp.",Archaea,Methanococcoides
+130395,AM1,"DSM 26764",0,"Methanococcoides sp.",Archaea,Methanococcoides
+163746,,"NBRC 110458, JCM 30226",0,"Methanococcoides sp.",Archaea,Methanococcoides
+24162,,"DSM 26966, JCM 19278, SLH 33",1,"Methanococcoides vulcani",Archaea,Methanococcoides
+7001,Nankai-3,"DSM 17508, OCM 812",1,"Methanococcus aeolicus",Archaea,Methanococcus
+7000,PL-15/H,"DSM 17251, OCM 836",0,"Methanococcus aeolicus",Archaea,Methanococcus
+181293,CF,"CCAM 2191, JCM 39555",1,"Methanococcus mangrovi",Archaea,Methanococcus
+6989,JJ,"DSM 2067, ATCC 43000, JCM 10722, NBRC 101831",1,"Methanococcus maripaludis",Archaea,Methanococcus
+6990,"Delta RC","DSM 2771, ATCC 35294",0,"Methanococcus maripaludis",Archaea,Methanococcus
+6991,"LL, S2","DSM 14266, JCM 13030, NBRC 101832",0,"Methanococcus maripaludis",Archaea,Methanococcus
+160836,,"OCM 209, NBRC 102114, JCM 10011",0,"Methanococcus maripaludis",Archaea,Methanococcus
+160837,,"OCM 363, JCM 10012",0,"Methanococcus maripaludis",Archaea,Methanococcus
+160838,,"OCM 364, JCM 10013",0,"Methanococcus maripaludis",Archaea,Methanococcus
+6993,SB,"DSM 1224, ATCC 35089, JCM 13029, OCM 148",1,"Methanococcus vannielii",Archaea,Methanococcus
+6994,PS,"DSM 1537, ATCC 33273, OCM 70",1,"Methanococcus voltae",Archaea,Methanococcus
+6995,PS-3,"DSM 4254",0,"Methanococcus voltae",Archaea,Methanococcus
+6996,PS-6,"DSM 4310",0,"Methanococcus voltae",Archaea,Methanococcus
+6997,PS-7,"DSM 4311",0,"Methanococcus voltae",Archaea,Methanococcus
+6998,,"DSM 7078, MCM B603",0,"Methanococcus voltae",Archaea,Methanococcus
+6999,P2F9701a,"DSM 14649, OCM 745",0,"Methanococcus voltae",Archaea,Methanococcus
+161888,,"OCM 197, JCM 16865",0,"Methanococcus voltae",Archaea,Methanococcus
+7008,MSt,"DSM 3027, OCM 21",1,"Methanocorpusculum aggregans",Archaea,Methanocorpusculum
+7006,XII,"DSM 3823, ATCC 43721, OCM 63",0,"Methanocorpusculum aggregans",Archaea,Methanocorpusculum
+7004,SZSXXZ,"DSM 4179, OCM 127",1,"Methanocorpusculum bavaricum",Archaea,Methanocorpusculum
+7005,Z,"DSM 4855, ATCC 43576, OCM 1",1,"Methanocorpusculum labreanum",Archaea,Methanocorpusculum
+7007,,"DSM 4274, OCM 128, China Z",1,"Methanocorpusculum sinense",Archaea,Methanocorpusculum
+7016,MS2,"DSM 3045, ATCC 43281, OCM 15",1,"Methanoculleus bourgensis",Archaea,Methanoculleus
+7015,RC/ER,"DSM 2772, ATCC 35293, OCM 52",0,"Methanoculleus bourgensis",Archaea,Methanoculleus
+7017,LX1,"DSM 4307, ATCC 43575, OCM 24",0,"Methanoculleus bourgensis",Archaea,Methanoculleus
+7018,"CB 1","DSM 6216",0,"Methanoculleus bourgensis",Archaea,Methanoculleus
+7019,EBac,"DSM 8220",0,"Methanoculleus bourgensis",Archaea,Methanoculleus
+181290,7TT,"JCM 39547, VKM B-3409",1,"Methanoculleus bovis",Archaea,Methanoculleus
+176342,Wushi-06,"NBRC 114596, BCRC AR10059",1,"Methanoculleus caldifontis",Archaea,Methanoculleus
+7029,MG62,"DSM 13459, JCM 10825, NBRC 101202",1,"Methanoculleus chikugoensis",Archaea,Methanoculleus
+158019,L21-II-0,"DSM 100195",0,"Methanoculleus chikugoensis",Archaea,Methanoculleus
+176343,Afa-1,"NBRC 113995, BCRC AR10054",1,"Methanoculleus formosensis",Archaea,Methanoculleus
+176344,"FWC-SCC1, SCC 1","BCRC AR10056, NBRC 113993",1,"Methanoculleus frigidifontis",Archaea,Methanoculleus
+24159,T10,"DSM 21626, JCM 15517",1,"Methanoculleus horonobensis",Archaea,Methanoculleus
+132893,HC,"DSM 25996, CGMCC 1.5146, JCM 16311",1,"Methanoculleus hydrogenitrophicus",Archaea,Methanoculleus
+7020,"JR 1, JR1","DSM 1498, ATCC 35101, OCM 56",1,"Methanoculleus marisnigri",Archaea,Methanoculleus
+7021,AN8,"DSM 4552, OCM 51",0,"Methanoculleus marisnigri",Archaea,Methanoculleus
+176345,"FWC-SCC3, SCC 3","BCRC AR10057, NBRC 113994",1,"Methanoculleus methanifontis",Archaea,Methanoculleus
+176346,YWC-01,"NBRC 114597, BCRC AR10060",1,"Methanoculleus nereidis",Archaea,Methanoculleus
+176347,CWC-02,"BCRC AR10055, NBRC 113992",1,"Methanoculleus oceani",Archaea,Methanoculleus
+7028,INSLUZ,"DSM 4273",1,"Methanoculleus palmolei",Archaea,Methanoculleus
+7031,ZC-2,"DSM 18860, CGMCC 1.5087",1,"Methanoculleus receptaculi",Archaea,Methanoculleus
+131352,S3Fa,"DSM 29354, BCRC AR10044",1,"Methanoculleus sediminis",Archaea,Methanoculleus
+7027,MO,"DSM 8221",0,"Methanoculleus sp.",Archaea,Methanoculleus
+7030,Nankai-1,"DSM 15122, OCM 780, SMCC 780W",1,"Methanoculleus submarinus",Archaea,Methanoculleus
+132944,CYW4,"DSM 104444, BCRC AR10043, NBRC 110782",1,"Methanoculleus taiwanensis",Archaea,Methanoculleus
+7022,CR-1,"DSM 2373, ATCC 33837, OCM 174, VKM B-1841",1,"Methanoculleus thermophilus",Archaea,Methanoculleus
+7023,UCLA,"DSM 2624, ATCC 43577, OCM 6",0,"Methanoculleus thermophilus",Archaea,Methanoculleus
+7024,Ratisbona,"DSM 2640",0,"Methanoculleus thermophilus",Archaea,Methanoculleus
+7025,FR-4,"DSM 2832, OCM 200",0,"Methanoculleus thermophilus",Archaea,Methanoculleus
+7026,TCI,"DSM 3915, OCM 71",0,"Methanoculleus thermophilus",Archaea,Methanoculleus
+132665,MobH,"DSM 21220, NBRC 104160",1,"Methanoeremita antiquus",Archaea,Methanoeremita
+158497,HHB,"DSM 105918, JCM 32161",1,"Methanofervidicoccus abyssi",Archaea,Methanofervidicoccus
+7012,N2F9704,"DSM 14661, CCRC 16166, OCM 746",1,"Methanofollis aquaemaris",Archaea,Methanofollis
+161569,HASU,"DSM 21041, NBRC 104120, JCM 15103",1,"Methanofollis ethanolicus",Archaea,Methanofollis
+160432,FWC-SCC2,"DSM 107935, NBRC 113164, BCRC AR10052",1,"Methanofollis fontis",Archaea,Methanofollis
+7013,"ML15, N2M9704","DSM 15483, OCM 789",1,"Methanofollis formosanus",Archaea,Methanofollis
+7010,,"DSM 4140",1,"Methanofollis liminatans",Archaea,Methanofollis
+7011,BM1,"DSM 10196",0,"Methanofollis liminatans",Archaea,Methanofollis
+175423,CaP3V-MF-L2A,"DSM 113321, JCM 39176",1,"Methanofollis propanolicus",Archaea,Methanofollis
+158335,YCM2,"DSM 22293",0,"Methanofollis sp.",Archaea,Methanofollis
+7038,"AK 7","DSM 17338, OCM 787",1,"Methanogenium boonei",Archaea,Methanogenium
+7032,JR1,"DSM 1497, ATCC 35093, JCM 10550, OCM 155",1,"Methanogenium cariaci",Archaea,Methanogenium
+7037,Ace-2,"DSM 16458, OCM 469, SMCC 459W",1,"Methanogenium frigidum",Archaea,Methanogenium
+7036,AK-1,"DSM 15558, OCM 752",1,"Methanogenium marinum",Archaea,Methanogenium
+7033,CV,"DSM 3596, OCM 72",1,"Methanogenium organophilum",Archaea,Methanogenium
+7034,AN9,"DSM 4553, ATCC 43568, OCM 50",0,"Methanogenium sp.",Archaea,Methanogenium
+7035,8508,"DSM 4555, OCM 60",0,"Methanogenium sp.",Archaea,Methanogenium
+7009,,"DSM 2702, OCM 159",1,"Methanogenium tationis",Archaea,Methanogenium
+7062,Z-7303,"DSM 3721, NBRC 107634, OCM 161",1,"Methanohalobium evestigatum",Archaea,Methanohalobium
+7063,Z-7408,"DSM 5814",0,"Methanohalobium sp.",Archaea,Methanohalobium
+7075,283,"DSM 10369",0,"Methanohalophilus euhalobius",Archaea,Methanohalophilus
+7064,Z-7982,"DSM 3094, NBRC 107635, OCM 160",1,"Methanohalophilus halophilus",Archaea,Methanohalophilus
+24163,GTA13,"DSM 28452, NBRC 110099",1,"Methanohalophilus levihalophilus",Archaea,Methanohalophilus
+7068,SLP,"DSM 5219, ATCC 35705, OCM 68",1,"Methanohalophilus mahii",Archaea,Methanohalophilus
+7078,,"DSM 5435, OCM 99, WAL 1",1,"Methanohalophilus oregonensis",Archaea,Methanohalophilus
+7074,FDF-1,"DSM 7471, OCM 59",1,"Methanohalophilus portucalensis",Archaea,Methanohalophilus
+7069,SF1,"DSM 3243, OCM 13",0,"Methanohalophilus portucalensis",Archaea,Methanohalophilus
+7070,Z-7404,"DSM 5699",0,"Methanohalophilus portucalensis",Archaea,Methanohalophilus
+7071,Z-7302,"DSM 5701",0,"Methanohalophilus portucalensis",Archaea,Methanohalophilus
+7072,Z-7401,"DSM 5702",0,"Methanohalophilus portucalensis",Archaea,Methanohalophilus
+7073,Z-7405,"DSM 5703",0,"Methanohalophilus portucalensis",Archaea,Methanohalophilus
+160492,"SLHTYRO, SLHTYROT","DSM 108854, UBOCC M-3308, JCM 32768",1,"Methanohalophilus profundi",Archaea,Methanohalophilus
+7065,Z-7301,"DSM 5700",0,"Methanohalophilus sp.",Archaea,Methanohalophilus
+7066,SD-1,"DSM 7472, OCM 134",0,"Methanohalophilus sp.",Archaea,Methanohalophilus
+7067,Cas-1,"DSM 7473, OCM 135",0,"Methanohalophilus sp.",Archaea,Methanohalophilus
+174510,ST-TMA-D4,"DSM 101850",0,"Methanohalophilus sp.",Archaea,Methanohalophilus
+7039,G-2000,"DSM 2545, ATCC 33997, OCM 124",1,"Methanolacinia paynteri",Archaea,Methanolacinia
+7043,,"DSM 11571, OCM 486, SEBR 4847",1,"Methanolacinia petrolearia",Archaea,Methanolacinia
+175465,Ag5,"DSM 115569",1,"Methanolapillus africanus",Archaea,Methanolapillus
+175535,Ac7,"DSM 114425, JCM 39380",1,"Methanolapillus millepedarum",Archaea,Methanolapillus
+175536,Am2,"DSM 114424, JCM 39382",1,"Methanolapillus ohkumae",Archaea,Methanolapillus
+17854,TNR,"DSM 23604, NBRC 105659",1,"Methanolinea mesophila",Archaea,Methanolinea
+17853,NOBi-1,"DSM 16494, JCM 12467, NBRC 102358., NBRC 102358",1,"Methanolinea tarda",Archaea,Methanolinea
+7080,,"DSM 7082, MCM B706, OCM 438",1,"Methanolobus bombayensis",Archaea,Methanolobus
+24164,St545Mb,"DSM 19953, BCRC AR10030, JCM 15159",1,"Methanolobus chelungpuianus",Archaea,Methanolobus
+160371,SY-01,"DSM 107642, NBRC 113166, BCRC AR10051",1,"Methanolobus halotolerans",Archaea,Methanolobus
+176351,FTZ2,"CCAM 1276, JCM 39396",1,"Methanolobus mangrovi",Archaea,Methanolobus
+7081,MobM,"DSM 21213, NBRC 104158",1,"Methanolobus profundi",Archaea,Methanolobus
+158352,YSF-03,"DSM 104044, BCRC AR10049, NBRC 112514",1,"Methanolobus psychrotolerans",Archaea,Methanolobus
+176352,FTZ6,"JCM 39397, CCAM 1277",1,"Methanolobus sediminis",Archaea,Methanolobus
+140020,"Hig 11, HigM","DSM 21221, NBRC 104159",0,"Methanolobus sp.",Archaea,Methanolobus
+163745,,"NBRC 110459, JCM 30225",0,"Methanolobus sp.",Archaea,Methanolobus
+175268,AME1,"DSM 27087, UNIQEM U857",0,"Methanolobus sp.",Archaea,Methanolobus
+175269,DM-TB,"DSM 100371, NBRC 110920",0,"Methanolobus sp.",Archaea,Methanolobus
+7079,GS-16,"DSM 9005, OCM 58",1,"Methanolobus taylorii",Archaea,Methanolobus
+7076,,"DSM 2278, ATCC 35996, OCM 150, Tindari 3",1,"Methanolobus tindarius",Archaea,Methanolobus
+7077,PL-12/M,"DSM 3029, OCM 157",1,"Methanolobus vulcani",Archaea,Methanolobus
+7082,SD-1,"DSM 21339, ATCC BAA-1601",1,"Methanolobus zinderi",Archaea,Methanolobus
+18149,B10,"DSM 25720, CSUR P135, JCM 31472",1,"Methanomassiliicoccus luminyensis",Archaea,Methanomassiliicoccus
+175460,Mx-05,"DSM 104143, JCM 31474",1,"Methanomethylophilus alvi",Archaea,Methanomethylophilus
+7053,,"DSM 15978, NBRC 107637, DMS 1",1,"Methanomethylovorans hollandica",Archaea,Methanomethylovorans
+7054,L2FAW,"DSM 17232, ATCC BAA-1173, NBRC 107638",1,"Methanomethylovorans thermophila",Archaea,Methanomethylovorans
+24160,EK1,"DSM 27305, JCM 19217, KCTC 4119, NBRC 109636",1,"Methanomethylovorans uponensis",Archaea,Methanomethylovorans
+7040,"1, BP","DSM 1539, ATCC 35094, JCM 10551",1,"Methanomicrobium mobile",Archaea,Methanomicrobium
+180434,Ec1,"DSM 116169, JCM 39518",1,"Methanomonile shimae",Archaea,Methanomonile
+158342,AMET1,"DSM 28684, NBRC 110805, UNIQEM U982",1,"Methanonatronarchaeum thermophilum",Archaea,Methanonatronarchaeum
+176349,CWC-04,"BCRC AR10050, NBRC 113165",1,"Methanooceanicella nereidis",Archaea,Methanooceanicella
+7041,MC1,"DSM 3599, OCM 102",1,"Methanoplanus endosymbiosus",Archaea,Methanoplanus
+7042,M3,"DSM 2279, ATCC 35062, OCM 101",1,"Methanoplanus limicola",Archaea,Methanoplanus
+7044,AV19,"DSM 6324, JCM 9639, NBRC 100938",1,"Methanopyrus kandleri",Archaea,Methanopyrus
+161561,,"JCM 15049",0,"Methanopyrus kandleri",Archaea,Methanopyrus
+175009,Ag1,"DSM 115764",0,"Methanorbis furvi",Archaea,Methanorbis
+174477,Cs1,"DSM 115765",0,"Methanorbis rubei",Archaea,Methanorbis
+17856,6A8,"DSM 21154, JCM 14090",1,"Methanoregula boonei",Archaea,Methanoregula
+17857,SMSP,"DSM 22288, NBRC 105244",1,"Methanoregula formicica",Archaea,Methanoregula
+7052,03d30q,"DSM 24271, NBRC 105920",0,"Methanosaeta pelagica",Archaea,Methanosaeta
+131458,AME2,"DSM 24634, NBRC 110091",1,"Methanosalsum natronophilum",Archaea,Methanosalsum
+7055,WeN5,"DSM 4017, NBRC 107636, OCM 62",1,"Methanosalsum zhilinae",Archaea,Methanosalsum
+7056,Z-7936,"DSM 9543",0,"Methanosalsum zhilinae",Archaea,Methanosalsum
+7086,C2A,"DSM 2834, ATCC 35395, JCM 12185, OCM 95",1,"Methanosarcina acetivorans",Archaea,Methanosarcina
+177873,Z-7115,"VKM B-3565, JCM 39438",1,"Methanosarcina baikalica",Archaea,Methanosarcina
+7128,GS1-A,"DSM 14042, JCM 11281",1,"Methanosarcina baltica",Archaea,Methanosarcina
+7087,MS,"DSM 800, ATCC 43569, JCM 10043, OCM 38, VKM B-1635, NBRC 100474",1,"Methanosarcina barkeri",Archaea,Methanosarcina
+7090,,"DSM 1311, OCM 27",0,"Methanosarcina barkeri",Archaea,Methanosarcina
+7091,227,"DSM 1538, ATCC 43241, OCM 35",0,"Methanosarcina barkeri",Archaea,Methanosarcina
+7093,,"DSM 2948, OCM 86",0,"Methanosarcina barkeri",Archaea,Methanosarcina
+7094,Wiesmoor,"DSM 8687, OCM 89",0,"Methanosarcina barkeri",Archaea,Methanosarcina
+132429,E03.2,"DSM 100822, JCM 30921",1,"Methanosarcina flavescens",Archaea,Methanosarcina
+7131,HB-1,"DSM 21571, JCM 15518, NBRC 102577",1,"Methanosarcina horonobensis",Archaea,Methanosarcina
+7130,ZS,"DSM 13486, VKM B-2268",1,"Methanosarcina lacustris",Archaea,Methanosarcina
+7129,Z-7289,"DSM 10334",0,"Methanosarcina lacustris",Archaea,Methanosarcina
+7096,S-6,"DSM 108209, DSM 2053, ATCC 43572, OCM 26",1,"Methanosarcina mazei",Archaea,Methanosarcina
+7097,Z-558,"DSM 2244, OCM 92",0,"Methanosarcina mazei",Archaea,Methanosarcina
+7098,MC3,"DSM 2907, OCM 192",0,"Methanosarcina mazei",Archaea,Methanosarcina
+7099,C16,"DSM 3318, ATCC 43340, OCM 98",0,"Methanosarcina mazei",Archaea,Methanosarcina
+7100,G1,"DSM 3338, OCM 87",0,"Methanosarcina mazei",Archaea,Methanosarcina
+7101,Gö1,"DSM 3647, ATCC BAA-159, JCM 11833, OCM 88",0,"Methanosarcina mazei",Archaea,Methanosarcina
+7102,,"DSM 4556, ATCC 43573, OCM 34",0,"Methanosarcina mazei",Archaea,Methanosarcina
+7103,T18,"DSM 6300",0,"Methanosarcina mazei",Archaea,Methanosarcina
+7104,Equi,"DSM 7058, OCM 61",0,"Methanosarcina mazei",Archaea,Methanosarcina
+7105,Gö1,"DSM 7222",0,"Methanosarcina mazei",Archaea,Methanosarcina
+7106,TMA,"DSM 9195, JCM 9314, NBRC 101201",0,"Methanosarcina mazei",Archaea,Methanosarcina
+7107,SarPi,"DSM 10132",0,"Methanosarcina mazei",Archaea,Methanosarcina
+24166,O1M9701,"DSM 27785, OCM 748",0,"Methanosarcina mazei",Archaea,Methanosarcina
+164152,,"VKM B-2370, JCM 31898",0,"Methanosarcina mazei",Archaea,Methanosarcina
+181291,Mfa9,"CCAM 2190, JCM 39554",1,"Methanosarcina sediminis",Archaea,Methanosarcina
+7083,T4/M,"DSM 3028, OCM 156",1,"Methanosarcina siciliae",Archaea,Methanosarcina
+7084,HI350,"DSM 6564, OCM 210",0,"Methanosarcina siciliae",Archaea,Methanosarcina
+7085,C2J,"DSM 11916, OCM 653",0,"Methanosarcina siciliae",Archaea,Methanosarcina
+24170,SMA-21,"DSM 26065, JCM 18468",1,"Methanosarcina soligelidi",Archaea,Methanosarcina
+7089,3,"DSM 805, ATCC 29786, OCM 84",0,"Methanosarcina sp.",Archaea,Methanosarcina
+7092,FR-1,"DSM 2256, OCM 93",0,"Methanosarcina sp.",Archaea,Methanosarcina
+7095,Sar,"DSM 10131",0,"Methanosarcina sp.",Archaea,Methanosarcina
+7108,WH1,"DSM 4659",0,"Methanosarcina sp.",Archaea,Methanosarcina
+7109,MTP4,"DSM 6636",0,"Methanosarcina sp.",Archaea,Methanosarcina
+7110,Kolksee,"DSM 8688, OCM 94",0,"Methanosarcina sp.",Archaea,Methanosarcina
+7111,"Naples 100","DSM 8689",0,"Methanosarcina sp.",Archaea,Methanosarcina
+7112,SO-2P,"DSM 11429",0,"Methanosarcina sp.",Archaea,Methanosarcina
+7113,HG-1P,"DSM 11430",0,"Methanosarcina sp.",Archaea,Methanosarcina
+7114,LVG-4P,"DSM 11431",0,"Methanosarcina sp.",Archaea,Methanosarcina
+7115,R1-1P,"DSM 11432",0,"Methanosarcina sp.",Archaea,Methanosarcina
+7116,KN-6P,"DSM 11433",0,"Methanosarcina sp.",Archaea,Methanosarcina
+7117,V-1P,"DSM 11434",0,"Methanosarcina sp.",Archaea,Methanosarcina
+7118,"Ms 97","DSM 11855",0,"Methanosarcina sp.",Archaea,Methanosarcina
+7119,Pr2,"DSM 15128",0,"Methanosarcina sp.",Archaea,Methanosarcina
+7120,DS-1,"DSM 15192",0,"Methanosarcina sp.",Archaea,Methanosarcina
+7127,Cali,"DSM 13159",0,"Methanosarcina sp.",Archaea,Methanosarcina
+24169,0179703a,"DSM 27722, OCM 788",0,"Methanosarcina sp.",Archaea,Methanosarcina
+130396,AK-6,"DSM 17370, OCM 805",0,"Methanosarcina sp.",Archaea,Methanosarcina
+174512,Pr1,"DSM 29842, VKM B-2807",0,"Methanosarcina sp.",Archaea,Methanosarcina
+24168,MC-15,"DSM 26047, JCM 18469",1,"Methanosarcina spelaei",Archaea,Methanosarcina
+24167,HC-2,"DSM 22503, JCM 15540, NBRC 102578",1,"Methanosarcina subterranea",Archaea,Methanosarcina
+7121,TM-1,"DSM 1825, ATCC 43570, OCM 12, VKM B-1830",1,"Methanosarcina thermophila",Archaea,Methanosarcina
+7122,MST-A1,"DSM 2905, OCM 96",0,"Methanosarcina thermophila",Archaea,Methanosarcina
+7123,CHTI-55,"DSM 2906, ATCC 43170, OCM 90",0,"Methanosarcina thermophila",Archaea,Methanosarcina
+7124,MP,"DSM 2980, OCM 91",0,"Methanosarcina thermophila",Archaea,Methanosarcina
+7125,,"DSM 7081, MCM B705",0,"Methanosarcina thermophila",Archaea,Methanosarcina
+7126,Z-761,"DSM 1232, ATCC 35090, OCM 85",1,"Methanosarcina vacuolata",Archaea,Methanosarcina
+6979,1R-7,"DSM 4103, OCM 183",1,"Methanosphaera cuniculi",Archaea,Methanosphaera
+6980,MCB-3,"DSM 3091, ATCC 43021, JCM 11832, OCM 149",1,"Methanosphaera stadtmanae",Archaea,Methanosphaera
+17855,E1-9c,"DSM 19958, ATCC BAA-1556, ATCC BAA-1565",1,"Methanosphaerula palustris",Archaea,Methanosphaerula
+7132,"JF-1, JF1","DSM 864, ATCC 27890, JCM 10133, OCM 16, NBRC 100397",1,"Methanospirillum hungatei",Archaea,Methanospirillum
+7133,GP1,"DSM 1101",0,"Methanospirillum hungatei",Archaea,Methanospirillum
+7134,SK,"DSM 3595",0,"Methanospirillum hungatei",Archaea,Methanospirillum
+7135,S3,"DSM 13809",0,"Methanospirillum hungatei",Archaea,Methanospirillum
+7136,Ki8-1,"DSM 22751, JCM 16384, NBRC 104920",1,"Methanospirillum lacunae",Archaea,Methanospirillum
+168897,X-18,"JCM 19216, CGMCC 1.5186",1,"Methanospirillum psychrodurum",Archaea,Methanospirillum
+175525,J.3.6.1-F2.7.3,"DSM 107957, NBRC 114537",1,"Methanospirillum purgamenti",Archaea,Methanospirillum
+24171,"ps, Pt1","DSM 26304, VKM B-2808",1,"Methanospirillum stamsii",Archaea,Methanospirillum
+6899,Tm2,"DSM 24598, ACCC 00699, JCM 17393",1,"Methanothermobacter crinale",Archaea,Methanothermobacter
+6896,ADZ,"DSM 7466, ATCC 51443, VKM B-1962",1,"Methanothermobacter defluvii",Archaea,Methanothermobacter
+6898,Marburg,"DSM 2133, NBRC 100331, OCM 82, JCM 14651",1,"Methanothermobacter marburgensis",Archaea,Methanothermobacter
+130393,,"DSM 24414, CAT CaT2, CAT 2",0,"Methanothermobacter sp.",Archaea,Methanothermobacter
+161023,,"JCM 10697",0,"Methanothermobacter sp.",Archaea,Methanothermobacter
+23082,RMAS,"DSM 23052, JCM 16532, NBRC 106236",1,"Methanothermobacter tenebrarum",Archaea,Methanothermobacter
+6882,"Delta H, DeltaH","DSM 1053, ATCC 29096, JCM 10044, NBRC 100330, VKM B-1908, OCM 143",1,"Methanothermobacter thermautotrophicus",Archaea,Methanothermobacter
+6883,JW501,"DSM 2036",0,"Methanothermobacter thermautotrophicus",Archaea,Methanothermobacter
+6884,YTB,"DSM 1850",0,"Methanothermobacter thermautotrophicus",Archaea,Methanothermobacter
+6885,JW510,"DSM 1910",0,"Methanothermobacter thermautotrophicus",Archaea,Methanothermobacter
+6886,FTF,"DSM 3012",0,"Methanothermobacter thermautotrophicus",Archaea,Methanothermobacter
+6887,AC60,"DSM 3267, ATCC 43169",0,"Methanothermobacter thermautotrophicus",Archaea,Methanothermobacter
+6888,Z-245,"DSM 3720",0,"Methanothermobacter thermautotrophicus",Archaea,Methanothermobacter
+6889,Hveragerdi,"DSM 3590",0,"Methanothermobacter thermautotrophicus",Archaea,Methanothermobacter
+6890,,"DSM 3848",0,"Methanothermobacter thermautotrophicus",Archaea,Methanothermobacter
+6891,SF-4,"DSM 6457",0,"Methanothermobacter thermautotrophicus",Archaea,Methanothermobacter
+6892,HMT-1,"DSM 7077, MCM B 601",0,"Methanothermobacter thermautotrophicus",Archaea,Methanothermobacter
+6893,ZH3,"DSM 9446",0,"Methanothermobacter thermautotrophicus",Archaea,Methanothermobacter
+6897,IDZ,"DSM 7268, ATCC 51444, VKM B-1963",1,"Methanothermobacter thermoflexus",Archaea,Methanothermobacter
+6895,M,"DSM 6529, VKM B-1786",1,"Methanothermobacter thermophilus",Archaea,Methanothermobacter
+6894,,"DSM 2970, ATCC 43096, NBRC 100332, VKM B-1829, OCM 154, JCM 14652",1,"Methanothermobacter wolfei",Archaea,Methanothermobacter
+180247,Ax23,"DSM 118471, JCM 39656",1,"Methanothermococcus jasoni",Archaea,Methanothermococcus
+7003,IH1,"DSM 14208, JCM 11175",1,"Methanothermococcus okinawensis",Archaea,Methanothermococcus
+175524,BW11,"DSM 100453",0,"Methanothermococcus sp.",Archaea,Methanothermococcus
+7002,SN-1,"DSM 2095, ATCC 35097, JCM 10549, OCM 138",1,"Methanothermococcus thermolithotrophicus",Archaea,Methanothermococcus
+6992,ST22,"DSM 8766",0,"Methanothermococcus thermolithotrophicus",Archaea,Methanothermococcus
+7137,"V24 S","DSM 2088, ATCC 43054, JCM 10308",1,"Methanothermus fervidus",Archaea,Methanothermus
+7138,H9,"DSM 3537",0,"Methanothermus fervidus",Archaea,Methanothermus
+7139,KF1-St,"DSM 3538",0,"Methanothermus fervidus",Archaea,Methanothermus
+7140,KF1-Fl,"DSM 3496, JCM 10723, OCM 173",1,"Methanothermus sociabilis",Archaea,Methanothermus
+131756,8Ac,"DSM 17206, CGMCC 1.5026, NBRC 104789",1,"Methanothrix harundinacea",Archaea,Methanothrix
+7045,Opfikon,"DSM 2139",1,"Methanothrix soehngenii",Archaea,Methanothrix
+7046,FE,"DSM 3013",0,"Methanothrix soehngenii",Archaea,Methanothrix
+7047,MTKO,"DSM 6752",0,"Methanothrix soehngenii",Archaea,Methanothrix
+23083,GP6,"DSM 3671, JCM 10134, NBRC 103675, OCM 69, NRC 2989, ATCC 35969",0,"Methanothrix soehngenii",Archaea,Methanothrix
+7049,Z-517,"DSM 4774, VKM B-1831",1,"Methanothrix thermoacetophila",Archaea,Methanothrix
+7048,CALS-1,"DSM 3870",0,"Methanothrix thermoacetophila",Archaea,Methanothrix
+7050,PT,"DSM 6194, NBRC 101360, JCM 14653",0,"Methanothrix thermoacetophila",Archaea,Methanothrix
+6988,Mc-S-70,"DSM 16983, ATCC BAA-687, JCM 11930",1,"Methanotorris formicicus",Archaea,Methanotorris
+6987,,"DSM 5666, JCM 11834, Kol 5",1,"Methanotorris igneus",Archaea,Methanotorris
+175451,CYW5,"DSM 100756",1,"Methanovulcanius yangii",Archaea,Methanovulcanius

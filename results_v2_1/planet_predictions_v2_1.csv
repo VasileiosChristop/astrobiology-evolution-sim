@@ -1,0 +1,11 @@
+planet,chemo_aerobic,chemo_anaerobic,heterotroph_aerobic,heterotroph_anaerobic,methanogen,photosynthetic,producer_raw_chemo_aerobic,producer_gated_chemo_aerobic,producer_raw_chemo_anaerobic,producer_gated_chemo_anaerobic,producer_raw_methanogen,producer_gated_methanogen,producer_raw_photosynthetic,producer_gated_photosynthetic,primary_productivity
+Earth_Surface,0.2667,0,0.73,0,0.003333,0,0.9067,0.3593,0,0,0.01333,0.0002541,0.08,0.6404,0.6584
+Earth_Ocean,0.1667,0,0.78,0.003333,0,0.05,0.62,0.09171,0,0,0,0,0.38,0.9083,0.7312
+Venus_Clouds_55km,0.03,0.3467,0.01333,0.42,0.1867,0.003333,0.05667,0,0.4767,0.4051,0.4333,0.3683,0.03333,0.2266,0.194
+Venus_Surface,0.05333,0.8567,0.006667,0.06667,0.01667,0,0.08,0,0.8167,0.8931,0.09667,0.1057,0.006667,0.001167,0.1249
+Mars_Surface,0.003333,0,0,0.47,0.52,0.006667,0.02667,0.0003625,0.08333,0.01222,0.5367,0.07867,0.3533,0.9087,0.393
+Enceladus_Ocean,0,0,0.006667,0.7733,0.05333,0.1667,0.02,0,0.2233,0.2991,0.5233,0.7009,0.2333,0,0.15
+Europa_Ocean,0,0,0,0.99,0,0.01,0.02667,0.04742,0.32,0.6097,0.18,0.3429,0.4733,0,0.125
+Titan_Surface,0.003333,0.07,0.02333,0.5333,0.32,0.05,0.02667,0,0.1767,0.2526,0.52,0.7435,0.2767,0.003956,0.09961
+TRAPPIST-1e,0,0.006667,0,0.9733,0.006667,0.01333,0.01,0,0.35,0.08268,0.1767,0.04173,0.4633,0.8756,0.3565
+Enceladus_Hydrothermal_Vent,0,0.21,0,0.7867,0.003333,0,0.003333,0,0.6233,0.7057,0.26,0.2943,0.1133,0,0.225

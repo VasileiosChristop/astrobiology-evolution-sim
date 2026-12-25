@@ -1,0 +1,385 @@
+"The number of entries per field is limited to 10 for this overview. If you want the whole information you can use the API or the ""Download selection"" menu on the Webpage."
+"When using BacDive for research please cite our paper https://doi.org/10.1093/nar/gkae959"
+
+ID,designation_header,strain_number_header,is_type_strain_header,species,phylum,family
+170914,TAU-A01009,"TAU-MAC 0815",1,"Aegeococcus anagnostidisii",Cyanobacteriota,Aegeococcaceae
+170928,"A-109-1, KL12",,1,"Albertania alaskaensis",Cyanobacteriota,Oculatellaceae
+441,B11,"DSM 19476, KCTC 22051",1,"Alishewanella aestuarii",Pseudomonadota,Chromatiaceae
+443,BL06,"DSM 24290, JCM 15597, KCTC 22400, CGMCC 1.10668",0,"Alishewanella agri",Pseudomonadota,Chromatiaceae
+167752,LNK-7.1,"KCTC 52279, LMG 29592",1,"Alishewanella alkalitolerans",Pseudomonadota,Chromatiaceae
+440,,"DSM 16032, ATCC BAA-284, CCUG 30811, CIP 106648",1,"Alishewanella fetalis",Pseudomonadota,Chromatiaceae
+442,MS1,"DSM 24035, JCM 15561, KCTC 22429, CGMCC 1.10666",1,"Alishewanella jeotgali",Pseudomonadota,Chromatiaceae
+176078,16-MA,"JCM 34596, KACC 22238",1,"Alishewanella maricola",Pseudomonadota,Chromatiaceae
+167614,KMK6,"BCRC 17848, NCIM 5295",1,"Alishewanella solinquinati",Pseudomonadota,Chromatiaceae
+22907,RCRI4,"DSM 27060, JCM 17275, KCTC 23723, LMG 26473",1,"Alishewanella tabrizica",Pseudomonadota,Chromatiaceae
+179530,"PJ S15","DSM 109265",1,"Aliterella chasmolithica",Cyanobacteriota,Chroococcidiopsidaceae
+131413,"AX1YC10, AX1YPE","DSM 21881, KCTC 15448",1,"Allochromatium humboldtianum",Pseudomonadota,Chromatiaceae
+2423,"MSV ""glubokoe""","DSM 1376",1,"Allochromatium minutissimum",Pseudomonadota,Chromatiaceae
+23845,BH-2,"DSM 15591",0,"Allochromatium palmeri",Pseudomonadota,Chromatiaceae
+2437,JA144,"DSM 19781, JCM 14796",1,"Allochromatium phaeobacterium",Pseudomonadota,Chromatiaceae
+2438,JA136,"DSM 18713, JCM 14262",1,"Allochromatium renukae",Pseudomonadota,Chromatiaceae
+2483,1313,"DSM 199, Pfennig 1313",0,"Allochromatium sp.",Pseudomonadota,Chromatiaceae
+2491,9312,"DSM 214",0,"Allochromatium sp.",Pseudomonadota,Chromatiaceae
+159590,NZ,"DSM 26924",1,"Allochromatium tepidum",Pseudomonadota,Chromatiaceae
+2424,"D, Roelofsoen D","DSM 180, ATCC 17899",1,"Allochromatium vinosum",Pseudomonadota,Chromatiaceae
+2426,2811,"DSM 183, Pfennig 2811",0,"Allochromatium vinosum",Pseudomonadota,Chromatiaceae
+2427,6412,"DSM 185, Pfennig 6412",0,"Allochromatium vinosum",Pseudomonadota,Chromatiaceae
+2428,6712,"DSM 186, Pfennig 6712",0,"Allochromatium vinosum",Pseudomonadota,Chromatiaceae
+2429,"8211, Trüper 8211","DSM 189",0,"Allochromatium vinosum",Pseudomonadota,Chromatiaceae
+2431,9511,"DSM 196",0,"Allochromatium vinosum",Pseudomonadota,Chromatiaceae
+2432,"de Boer","DSM 1686",0,"Allochromatium vinosum",Pseudomonadota,Chromatiaceae
+2433,N-9,"DSM 1713",0,"Allochromatium vinosum",Pseudomonadota,Chromatiaceae
+179311,"9011, Trüper 9011","DSM 195",0,"Allochromatium vinosum",Pseudomonadota,Chromatiaceae
+2436,,"DSM 173, ATCC 14959",1,"Allochromatium warmingii",Pseudomonadota,Chromatiaceae
+2434,"5811, 1113","DSM 174",0,"Allochromatium warmingii",Pseudomonadota,Chromatiaceae
+131407,,"DSM 101043, CCY 1406",0,"Anabaena sp.",Cyanobacteriota,Aphanizomenaceae
+140098,,"DSM 101297, CCY 0501",0,"Anabaena sp.",Cyanobacteriota,Aphanizomenaceae
+140099,,"DSM 101298, CCY 0502",0,"Anabaena sp.",Cyanobacteriota,Aphanizomenaceae
+140100,,"DSM 101377, CCY 1405",0,"Anabaena sp.",Cyanobacteriota,Aphanizomenaceae
+140147,,"DSM 101449, CCY 9904",0,"Aphanizomenon sp.",Cyanobacteriota,Aphanizomenaceae
+140170,,"DSM 101312, CCY 0618",0,"Aphanothece stagnina",Cyanobacteriota,Microcystaceae
+140184,,"DSM 101393, CCY 9406",0,"Baaleninema simplex",Cyanobacteriota,Oscillatoriaceae
+140200,,"DSM 101198, CCY 0005",0,"Blennothrix cantharidosma",Cyanobacteriota,Microcoleaceae
+164869,No.7,"DSM 110881, JCM 39101",1,"Caldichromatium japonicum",Pseudomonadota,Chromatiaceae
+140111,,"DSM 101206, CCY 0013",0,"Calothrix sp.",Cyanobacteriota,Calotrichaceae
+140113,,"DSM 101299, CCY 0503",0,"Calothrix sp.",Cyanobacteriota,Calotrichaceae
+140114,,"DSM 101321, CCY 0630",0,"Calothrix sp.",Cyanobacteriota,Calotrichaceae
+140115,,"DSM 101322, CCY 0631",0,"Calothrix sp.",Cyanobacteriota,Calotrichaceae
+170929,L30,"CBFS A-108-1",1,"Cephalothrix alaskaensis",Cyanobacteriota,Aerosakkonemataceae
+2396,4930,"DSM 1677",1,"Chlorobaculum limnaeum",Chlorobiota,Chlorobiaceae
+2397,,"DSM 263, KCTC 25984, NCIB 8327",1,"Chlorobaculum parvum",Chlorobiota,Chlorobiaceae
+2399,2230,"DSM 254",0,"Chlorobaculum sp.",Chlorobiota,Chlorobiaceae
+2400,6430,"DSM 257",0,"Chlorobaculum sp.",Chlorobiota,Chlorobiaceae
+2395,TLS,"DSM 12025, ATCC 49652",1,"Chlorobaculum tepidum",Chlorobiota,Chlorobiaceae
+2398,6230,"DSM 249, VKM B-3634, NBRC 106566",1,"Chlorobaculum thiosulfatiphilum",Chlorobiota,Chlorobiaceae
+167799,"UdG 6026 (proposed neotype strain)","DSM 1377",1,"Chlorobium chlorovibrioides",Chlorobiota,Chlorobiaceae
+2414,KoFoX,"DSM 13031",1,"Chlorobium ferrooxidans",Chlorobiota,Chlorobiaceae
+2403,6330,"DSM 245, NBRC 103803",1,"Chlorobium limicola",Chlorobiota,Chlorobiaceae
+2404,1830,"DSM 248",0,"Chlorobium limicola",Chlorobiota,Chlorobiaceae
+2405,9330,"DSM 258, Pfennig 9330",0,"Chlorobium limicola",Chlorobiota,Chlorobiaceae
+2406,"2530, my 2610","DSM 273, CIP 108454",1,"Chlorobium luteolum",Chlorobiota,Chlorobiaceae
+2407,6132,"DSM 262",0,"Chlorobium luteolum",Chlorobiota,Chlorobiaceae
+167869,"SMG 266, Blankvann, 2430","DSM 266",1,"Chlorobium phaeobacteroides",Chlorobiota,Chlorobiaceae
+2411,2631,"DSM 269",1,"Chlorobium phaeovibrioides",Chlorobiota,Chlorobiaceae
+2408,2630,"DSM 261",0,"Chlorobium phaeovibrioides",Chlorobiota,Chlorobiaceae
+2409,1930,"DSM 265, Pfennig 1930, Imhoff 2350",0,"Chlorobium phaeovibrioides",Chlorobiota,Chlorobiaceae
+2410,2431,"DSM 267",0,"Chlorobium phaeovibrioides",Chlorobiota,Chlorobiaceae
+2412,,"DSM 270",0,"Chlorobium phaeovibrioides",Chlorobiota,Chlorobiaceae
+179635,"B1 (<I>Zenitani</I>)","DSM 1678",0,"Chlorobium phaeovibrioides",Chlorobiota,Chlorobiaceae
+168002,GB-78,"ATCC 35110",1,"Chloroherpeton thalassium",Chlorobiota,Chlorobiaceae
+168800,"SMG 169, 1111, Ostrau","DSM 169",1,"Chromatium okenii",Pseudomonadota,Chromatiaceae
+166617,"SMG 171, Gottingen, 2111","DSM 171",1,"Chromatium weissei",Pseudomonadota,Chromatiaceae
+158328,1966/27,"DSM 107010, ATCC 29381, PCC 7433, SAG 39.79",0,"Chroococcidiopsis cubana",Cyanobacteriota,Chroococcidiopsidaceae
+140185,,"DSM 101203, CCY 0010",0,"Chroococcus sp.",Cyanobacteriota,Chroococcaceae
+140186,,"DSM 101368, CCY 1214",0,"Chroococcus sp.",Cyanobacteriota,Chroococcaceae
+140187,,"DSM 101369, CCY 1215",0,"Chroococcus sp.",Cyanobacteriota,Chroococcaceae
+140188,,"DSM 101374, CCY 1220",0,"Chroococcus sp.",Cyanobacteriota,Chroococcaceae
+177016,WW7,"DSM 104226, DSM 106952, SAG 2209",1,"Coleofasciculus chthonoplastes",Cyanobacteriota,Coleofasciculaceae
+175467,WW3,"DSM 104222",0,"Coleofasciculus chthonoplastes",Cyanobacteriota,Coleofasciculaceae
+175468,WW6,"DSM 104225",0,"Coleofasciculus chthonoplastes",Cyanobacteriota,Coleofasciculaceae
+175469,WW11,"DSM 104230",0,"Coleofasciculus chthonoplastes",Cyanobacteriota,Coleofasciculaceae
+175470,EBD,"DSM 104233",0,"Coleofasciculus chthonoplastes",Cyanobacteriota,Coleofasciculaceae
+175471,NCR,"DSM 104235",0,"Coleofasciculus chthonoplastes",Cyanobacteriota,Coleofasciculaceae
+175472,TOW,"DSM 104236",0,"Coleofasciculus chthonoplastes",Cyanobacteriota,Coleofasciculaceae
+175473,SPW,"DSM 104237",0,"Coleofasciculus chthonoplastes",Cyanobacteriota,Coleofasciculaceae
+175474,GNL1,"DSM 104238",0,"Coleofasciculus chthonoplastes",Cyanobacteriota,Coleofasciculaceae
+175475,GNP5,"DSM 104239",0,"Coleofasciculus chthonoplastes",Cyanobacteriota,Coleofasciculaceae
+175476,DO3,"DSM 104240",0,"Coleofasciculus chthonoplastes",Cyanobacteriota,Coleofasciculaceae
+175477,SOL,"DSM 104241, SAG 2210, CCY 9603",0,"Coleofasciculus chthonoplastes",Cyanobacteriota,Coleofasciculaceae
+175478,SA18,"DSM 104244",0,"Coleofasciculus chthonoplastes",Cyanobacteriota,Coleofasciculaceae
+175479,VOE,"DSM 104245",0,"Coleofasciculus chthonoplastes",Cyanobacteriota,Coleofasciculaceae
+175480,MAF,"DSM 104249",0,"Coleofasciculus chthonoplastes",Cyanobacteriota,Coleofasciculaceae
+175481,NDN,"DSM 104251",0,"Coleofasciculus chthonoplastes",Cyanobacteriota,Coleofasciculaceae
+175482,SAH,"DSM 104254",0,"Coleofasciculus chthonoplastes",Cyanobacteriota,Coleofasciculaceae
+180199,WW5,"DSM 104224",0,"Coleofasciculus chthonoplastes",Cyanobacteriota,Coleofasciculaceae
+180200,"Bretagne (BRE)","DSM 104253",0,"Coleofasciculus chthonoplastes",Cyanobacteriota,Coleofasciculaceae
+140223,CHI,"DSM 104232",0,"Coleofasciculus chtonoplastes",Cyanobacteria,"Cyanobacteria, not assigned to family"
+140224,EDA,"DSM 104234",0,"Coleofasciculus chtonoplastes",Cyanobacteria,"Cyanobacteria, not assigned to family"
+140225,STO,"DSM 104242, SAG 38.98, CCY 9606",0,"Coleofasciculus chtonoplastes",Cyanobacteria,"Cyanobacteria, not assigned to family"
+140226,LZW,"DSM 104248",0,"Coleofasciculus chtonoplastes",Cyanobacteria,"Cyanobacteria, not assigned to family"
+140227,ASK1,"DSM 104255, SAG 2208",0,"Coleofasciculus sp.",Cyanobacteriota,Coleofasciculaceae
+175349,,"DSM 101195, CCY 0002",0,"Coleofasciculus sp.",Cyanobacteriota,Coleofasciculaceae
+175350,WIS,"DSM 101416, CCY 9608",0,"Coleofasciculus sp.",Cyanobacteriota,Coleofasciculaceae
+175351,WW1,"DSM 104220",0,"Coleofasciculus sp.",Cyanobacteriota,Coleofasciculaceae
+175352,WW2,"DSM 104221",0,"Coleofasciculus sp.",Cyanobacteriota,Coleofasciculaceae
+175353,WW9,"DSM 104228",0,"Coleofasciculus sp.",Cyanobacteriota,Coleofasciculaceae
+175354,WW10,"DSM 104229",0,"Coleofasciculus sp.",Cyanobacteriota,Coleofasciculaceae
+175355,WW12,"DSM 104231",0,"Coleofasciculus sp.",Cyanobacteriota,Coleofasciculaceae
+175356,ASK5,"DSM 104256",0,"Coleofasciculus sp.",Cyanobacteriota,Coleofasciculaceae
+140189,,"DSM 101356, ATCC 49662, CCY 1101, PCC 9333, SAG 22.89",0,"Crinalium epipsammum",Cyanobacteriota,Gomontiellaceae
+169255,"Hg-6-6, IBASU-A-693","DSM 112878, SAG 2581",1,"Crinalium magnum",Cyanobacteriota,Gomontiellaceae
+140216,,"DSM 104200, CCY 15132",0,"Cyanobacteria sp.",Cyanobacteria,"Cyanobacteria, not assigned to family"
+158455,,"DSM 104197, CCY 15129",0,"Cyanobacteria sp.",Cyanobacteria,"Cyanobacteria, not assigned to family"
+158456,,"DSM 104198, CCY 15130",0,"Cyanobacteria sp.",Cyanobacteria,"Cyanobacteria, not assigned to family"
+158457,,"DSM 104199, CCY 15131",0,"Cyanobacteria sp.",Cyanobacteria,"Cyanobacteria, not assigned to family"
+140118,,"DSM 101315, CCY 0621",0,"Cyanobium gracile",Cyanobacteriota,Synechococcaceae
+140123,,"DSM 101448, CCY 9903",0,"Cyanobium gracile",Cyanobacteriota,Synechococcaceae
+140222,,"DSM 101383, CCY 1411",0,"Cyanobium gracile",Cyanobacteriota,Synechococcaceae
+140172,,"DSM 104176, CCY 15108",0,"Cyanobium rubescens",Cyanobacteriota,Synechococcaceae
+140173,,"DSM 104181, CCY 15113",0,"Cyanobium rubescens",Cyanobacteriota,Synechococcaceae
+140174,,"DSM 104182, CCY 15114",0,"Cyanobium rubescens",Cyanobacteriota,Synechococcaceae
+140175,,"DSM 104183, CCY 15115",0,"Cyanobium rubescens",Cyanobacteriota,Synechococcaceae
+140176,,"DSM 104185, CCY 15117",0,"Cyanobium rubescens",Cyanobacteriota,Synechococcaceae
+158215,,"DSM 104188, CCY 15120",0,"Cyanobium rubescens",Cyanobacteriota,Synechococcaceae
+158216,,"DSM 104189, CCY 15121",0,"Cyanobium rubescens",Cyanobacteriota,Synechococcaceae
+158217,,"DSM 104191, CCY 15123",0,"Cyanobium rubescens",Cyanobacteriota,Synechococcaceae
+176622,"PJ S45","DSM 109255, SAG 2592",1,"Cyanocohniella crotaloides",Cyanobacteriota,Nodulariaceae
+140190,,"DSM 101205, CCY 0012",0,"Cyanocohniella crotaloides",Cyanobacteriota,Nodulariaceae
+140101,,"DSM 101421, CCY 9613",0,"Cyanocohniella rudolphia",Cyanobacteria,Nostocaceae
+169472,SY-1-2-Y,"DSM 113757",0,"Cyanocohniella rudolphia",Cyanobacteria,Nostocaceae
+170912,TAU-A01006,"TAU-MAC 1315",1,"Cymatolege spiroidea",Cyanobacteriota,Cymatolegaceae
+175397,"Nostoc sp. 65.1, Nostoc sp. TUKL-65.1","DSM 114158",0,"Desmonostoc muscorum",Cyanobacteriota,Nostocaceae
+158327,,"DSM 106972, PCC 7102, SAG 35.79, ATCC 27901",0,"Dulcicalothrix desertica",Cyanobacteriota,Calotrichaceae
+175360,MV11,"DSM 101311, CCY 0604",0,"Fischerella sp.",Cyanobacteriota,Hapalosiphonaceae
+170927,"A-114-1, L31",,1,"Gibliniella alaskaensis",Cyanobacteriota,Nodosilineaceae
+179832,"PJ S16","DSM 109259",1,"Gloeocapsopsis diffluens",Cyanobacteriota,Chroococcidiopsidaceae
+174640,,"DSM 112007, AAB 1",1,"Gloeocapsopsis dulcis",Cyanobacteriota,Chroococcidiopsidaceae
+159666,"01 029 clonal","DSM 107014, SAG 52.96",0,"Gomphosphaeria aponina",Cyanobacteriota,Gomphosphaeriaceae
+2440,"SL 3201, 6410","DSM 11080, ATCC 700202",1,"Halochromatium glycolicum",Pseudomonadota,Chromatiaceae
+2441,JA134,"DSM 18859, ATCC BAA-1363, JCM 14151, CIP 109733",1,"Halochromatium roseum",Pseudomonadota,Chromatiaceae
+2439,6310,"DSM 4395, SG 3201",1,"Halochromatium salexigens",Pseudomonadota,Chromatiaceae
+140220,,"DSM 104163, CCY 1595",0,"Halomicronema sp.",Cyanobacteriota,Nodosilineaceae
+140221,,"DSM 104170, CCY 15102",0,"Halomicronema sp.",Cyanobacteriota,Nodosilineaceae
+140417,,"DSM 101367, CCY 1213",0,"Halospirulina sp.",Cyanobacteriota,Spirulinaceae
+140418,,"DSM 101375, CCY 1221",0,"Halospirulina sp.",Cyanobacteriota,Spirulinaceae
+2473,JA132,"DSM 18805, ATCC BAA-1362, JCM 14149, MTCC 8120",1,"Imhoffiella bheemlica",Pseudomonadota,Chromatiaceae
+162311,,"MTCC 12304, KCTC 15575, JCM 18851",1,"Imhoffiella purpurea",Pseudomonadota,Chromatiaceae
+169049,"8111, SMG 176, Sta. Cruz, Trüper 8111","DSM 176, ATCC 25588",1,"Isochromatium buderi",Pseudomonadota,Chromatiaceae
+179309,"8813, Trüper 8813","DSM 177, ATCC 25583",0,"Isochromatium buderi",Pseudomonadota,Chromatiaceae
+177592,,"UHCC 152, PCC 9237",1,"Kaarinaea lacus",Cyanobacteriota,Nodulariaceae
+140169,,"DSM 101194, CCY 0001",0,"Kamptonema formosum",Cyanobacteriota,Microcoleaceae
+132052,"Sivash, Syvash","DSM 25653, VKM B-2538, INMI RO-1, Gorlenko V.M. INMI, Sivash",1,"Lamprobacter modestohalophilus",Pseudomonadota,Chromatiaceae
+168286,"Schleinsee, BN 4450, Strain ThScb 12, ThSch 12","DSM 4197, ATCC 49210",1,"Lamprocystis purpurea",Pseudomonadota,Chromatiaceae
+169055,"Bergkamen, SMG 229, 3012","DSM 229",1,"Lamprocystis roseopersicina",Pseudomonadota,Chromatiaceae
+170918,"US 227662","BLCC-M83, ULC 598",1,"Leptochromothrix engenei",Cyanobacteriota,Microcoleaceae
+170917,"US 227661","BLCC-M82, ULC 597",1,"Leptochromothrix valpauliae",Cyanobacteriota,Microcoleaceae
+170930,V20,"CBFS A-111-1",1,"Leptodesmis alaskaensis",Cyanobacteriota,Leptolyngbyaceae
+140204,,"DSM 104158, CCY 1590",0,"Leptolyngbya sp.",Cyanobacteriota,Leptolyngbyaceae
+140205,,"DSM 104159, CCY 1591",0,"Leptolyngbya sp.",Cyanobacteriota,Leptolyngbyaceae
+140206,,"DSM 104160, CCY 1592",0,"Leptolyngbya sp.",Cyanobacteriota,Leptolyngbyaceae
+140207,,"DSM 104161, CCY 1593",0,"Leptolyngbya sp.",Cyanobacteriota,Leptolyngbyaceae
+140208,,"DSM 104162, CCY 1594",0,"Leptolyngbya sp.",Cyanobacteriota,Leptolyngbyaceae
+140209,,"DSM 104164, CCY 1596",0,"Leptolyngbya sp.",Cyanobacteriota,Leptolyngbyaceae
+140210,,"DSM 104166, CCY 1598",0,"Leptolyngbya sp.",Cyanobacteriota,Leptolyngbyaceae
+140211,,"DSM 104167, CCY 1599",0,"Leptolyngbya sp.",Cyanobacteriota,Leptolyngbyaceae
+140212,,"DSM 104168, CCY 15100",0,"Leptolyngbya sp.",Cyanobacteriota,Leptolyngbyaceae
+140213,,"DSM 104169, CCY 15101",0,"Leptolyngbya sp.",Cyanobacteriota,Leptolyngbyaceae
+140214,,"DSM 104173, CCY 15105",0,"Leptolyngbya sp.",Cyanobacteriota,Leptolyngbyaceae
+140215,,"DSM 104174, CCY 15106",0,"Leptolyngbya sp.",Cyanobacteriota,Leptolyngbyaceae
+175361,"Leptolyngbya sp. TUKL- 49.3, Leptolyngbya sp. 49.3","DSM 114157",0,"Leptolyngbya sp.",Cyanobacteriota,Leptolyngbyaceae
+140201,,"DSM 101360, CCY 1206",0,"Lyngbya aestuarii",Cyanobacteriota,Microcoleaceae
+140203,"""Oscillatoria limosa"" 23, Oscillatoria sp. strain 23 Oldenburg","DSM 101424, CCY 9616, PCC 8106",0,"Lyngbya aestuarii",Cyanobacteriota,Microcoleaceae
+140202,,"DSM 101363, CCY 1209",0,"Lyngbya sp.",Cyanobacteriota,Microcoleaceae
+2452,JA124,"DSM 18632, ATCC BAA-1316, JCM 13911, CIP 109646",1,"Marichromatium bheemlicum",Pseudomonadota,Chromatiaceae
+2445,"8611, Trüper 8611","DSM 203",1,"Marichromatium gracile",Pseudomonadota,Chromatiaceae
+2446,"8911, Trüper 8911","DSM 204",0,"Marichromatium gracile",Pseudomonadota,Chromatiaceae
+2447,"Nea 1.3","DSM 726",0,"Marichromatium gracile",Pseudomonadota,Chromatiaceae
+2448,HOL-1,"DSM 1712",0,"Marichromatium gracile",Pseudomonadota,Chromatiaceae
+157656,SW26,"DSM 21765",0,"Marichromatium gracile",Pseudomonadota,Chromatiaceae
+179310,"5812, 1311","DSM 175",0,"Marichromatium gracile",Pseudomonadota,Chromatiaceae
+132752,"4Vi, JA 120","DSM 17936",1,"Marichromatium imhoffii",Proteobacteria,Chromatiaceae
+2451,JA100,"DSM 15907, ATCC BAA-741, JCM 12653",1,"Marichromatium indicum",Pseudomonadota,Chromatiaceae
+2449,"984, BN 5500","DSM 1591",1,"Marichromatium purpuratum",Pseudomonadota,Chromatiaceae
+2450,NA-1,"DSM 1711",0,"Marichromatium purpuratum",Pseudomonadota,Chromatiaceae
+23846,JA349,"DSM 21808",0,"Marichromatium sp.",Pseudomonadota,Chromatiaceae
+23847,JA350,"DSM 21809",0,"Marichromatium sp.",Pseudomonadota,Chromatiaceae
+161374,,"JCM 13533",0,"Marichromatium sp.",Pseudomonadota,Chromatiaceae
+180203,,"DSM 118062, SAG 48.79, CCAP 1448/3",0,"Merismopedia glauca",Cyanobacteriota,Merismopediaceae
+140182,,"DSM 101358, CCY 1115",0,"Microcoleus anatoxicus",Cyanobacteriota,Microcoleaceae
+170923,IPMA8,"ACOI 3416",1,"Microcoleus asticus",Cyanobacteriota,Microcoleaceae
+175061,DAI,"DSM 104243",0,"Microcoleus sp.",Cyanobacteriota,Microcoleaceae
+179793,JSK/493,"DSM 115668",0,"Microcoleus sp.",Cyanobacteriota,Microcoleaceae
+180187,"EAWAG 256, B 97.119","DSM 109567",0,"Microcoleus vaginatus",Cyanobacteriota,Microcoleaceae
+175364,"Bu 97.43, EAWAG 127a","DSM 110047, DSM 110062",0,"Microcystis aeruginosa",Cyanobacteriota,Microcystaceae
+175365,"EAWAG 167, Bu 97.68","DSM 110048",0,"Microcystis aeruginosa",Cyanobacteriota,Microcystaceae
+175366,"EAWAG 127a, Bu 97.43","DSM 110047, DSM 110062",0,"Microcystis aeruginosa",Cyanobacteriota,Microcystaceae
+131406,,"DSM 101042, CCY 0817",0,"Microcystis wesenbergii",Cyanobacteriota,Microcystaceae
+158949,SVC5A,"DSM 109598",0,"Myxacorys almedinensis",Cyanobacteriota,Leptolyngbyaceae
+163787,,"JCM 30413",1,"Nitrosococcus halophilus",Pseudomonadota,Chromatiaceae
+163789,,"ATCC 19707, JCM 30415",1,"Nitrosococcus oceani",Pseudomonadota,Chromatiaceae
+163788,,"JCM 30414",1,"Nitrosococcus wardiae",Pseudomonadota,Chromatiaceae
+163790,,"JCM 30416",1,"Nitrosococcus watsonii",Pseudomonadota,Chromatiaceae
+170931,L32,"CBFS A-113-1",1,"Nodosilinea alaskaensis",Cyanobacteriota,Nodosilineaceae
+140179,,"DSM 101207, CCY 0014",0,"Nodularia sp.",Cyanobacteriota,Nodulariaceae
+180114,"PJ S47","DSM 109257",0,"Nodularia sp.",Cyanobacteriota,Nodulariaceae
+140382,,"DSM 101379, CCY 1407",0,"Nodularia spumigena",Cyanobacteriota,Nodulariaceae
+175148,"Nostoc sp. C1.8","DSM 114168",0,"Nostoc entophytum",Cyanobacteriota,Nostocaceae
+140217,,"DSM 101380, CCY 1408",0,"Nostoc punctiforme",Cyanobacteriota,Nostocaceae
+140218,,"DSM 101381, CCY 1409",0,"Nostoc punctiforme",Cyanobacteriota,Nostocaceae
+140219,,"DSM 101384, CCY 1412",0,"Nostoc punctiforme",Cyanobacteriota,Nostocaceae
+175362,"Nostoc sp. 73.1","DSM 114167",0,"Nostoc punctiforme",Cyanobacteriota,Nostocaceae
+175363,"Nostoc sp. 40.5","DSM 114169",0,"Nostoc punctiforme",Cyanobacteriota,Nostocaceae
+140191,,"DSM 101300, CCY 0504",0,"Nostoc sp.",Cyanobacteriota,Nostocaceae
+140192,,"DSM 101301, CCY 0505",0,"Nostoc sp.",Cyanobacteriota,Nostocaceae
+140193,,"DSM 101302, CCY 0506",0,"Nostoc sp.",Cyanobacteriota,Nostocaceae
+140194,,"DSM 101303, CCY 0507",0,"Nostoc sp.",Cyanobacteriota,Nostocaceae
+140195,,"DSM 101400, CCY 9413",0,"Nostoc sp.",Cyanobacteriota,Nostocaceae
+140196,,"DSM 101404, CCY 9417",0,"Nostoc sp.",Cyanobacteriota,Nostocaceae
+158218,,"DSM 107007, ATCC 27893, PCC 7120, SAG 25.82",0,"Nostoc sp.",Cyanobacteriota,Nostocaceae
+175357,"Nostoc sp. 62.1, Nostoc sp. TUKL-62","DSM 114159",0,"Nostoc sp.",Cyanobacteriota,Nostocaceae
+175358,"Nostoc sp. B1.3, Nostoc _1.3, Nostoc sp. TUKL- 1.3 (JGI strain nomenclature)","DSM 114160",0,"Nostoc sp.",Cyanobacteriota,Nostocaceae
+175359,"Nostoc sp. 74.5, Nostoc sp. TUKL- 74.5","DSM 114161",0,"Nostoc sp.",Cyanobacteriota,Nostocaceae
+180116,"PJ S25","DSM 109268",0,"Nostoc sp.",Cyanobacteriota,Nostocaceae
+180117,"PJ S23","DSM 109269",0,"Nostoc sp.",Cyanobacteriota,Nostocaceae
+140112,,"DSM 101232, CCY 0202",0,"Nunduva britannica",Cyanobacteriota,Rivulariaceae
+174687,"PJ S28","DSM 109267, SAG 2593",1,"Oculatella crustiformans",Cyanobacteriota,Oculatellaceae
+170916,"US 227666","BLCC-M88, ULC 599",1,"Ophiophycus aerugineus",Cyanobacteriota,Microcoleaceae
+140180,,"DSM 101364, CCY 1210",0,"Oscillatoria sp.",Cyanobacteriota,Oscillatoriaceae
+140119,,"DSM 101362, CCY 1208",0,"Parasynechococcus sp.",Cyanobacteriota,Prochlorococcaceae
+169088,"BU 1","DSM 5477",1,"Pelodictyon phaeoclathratiforme",Chlorobiota,Chlorobiaceae
+168594,"RP 6","DSM 728",1,"Pelodictyon phaeum",Chlorobiota,Chlorobiaceae
+140181,,"DSM 101365, CCY 1211",0,"Perforafilum tunnellii",Cyanobacteriota,Oscillatoriaceae
+140183,,"DSM 101373, CCY 1219",0,"Perforafilum tunnellii",Cyanobacteriota,Oscillatoriaceae
+162432,,"MTCC 11824, JCM 19219",1,"Phaeobacterium nitratireducens",Pseudomonadota,Chromatiaceae
+133546,JA418,"KCTC 5717, NBRC 105221",1,"Phaeochromatium fluminis",Pseudomonadota,Chromatiaceae
+140148,,"DSM 101283, CCY 0391",0,"Phormidium mucicola",Cyanobacteriota,Oscillatoriaceae
+140039,,"DSM 101366, CCY 1212",0,"Planktothricoides raciborskii",Cyanobacteriota,Oscillatoriaceae
+160801,"EAWAG 29, B 97.5, Bu 97.5","DSM 109804",0,"Planktothrix rubescens",Cyanobacteriota,Microcoleaceae
+168813,,"SAG 10.89, CCAP 1490/1",1,"Prochlorothrix hollandica",Cyanobacteriota,Prochlorotrichaceae
+168935,"SMG 271, SK-413","DSM 271",1,"Prosthecochloris aestuarii",Chlorobiota,Chlorobiaceae
+2402,5030,"DSM 1685, KCTC 25985",0,"Prosthecochloris ethylica",Chlorobiota,Chlorobiaceae
+2401,6030,"DSM 260",1,"Prosthecochloris vibrioformis",Chlorobiota,Chlorobiaceae
+140150,,"DSM 101433, CCY 9701",0,"Pseudanabaena catenata",Cyanobacteriota,Pseudanabaenaceae
+140151,,"DSM 101434, CCY 9702",0,"Pseudanabaena catenata",Cyanobacteriota,Pseudanabaenaceae
+140152,,"DSM 101435, CCY 9703",0,"Pseudanabaena catenata",Cyanobacteriota,Pseudanabaenaceae
+140153,,"DSM 101436, CCY 9704",0,"Pseudanabaena catenata",Cyanobacteriota,Pseudanabaenaceae
+140154,,"DSM 101437, CCY 9705",0,"Pseudanabaena catenata",Cyanobacteriota,Pseudanabaenaceae
+140155,,"DSM 101438, CCY 9706",0,"Pseudanabaena catenata",Cyanobacteriota,Pseudanabaenaceae
+140158,,"DSM 101441, CCY 9712",0,"Pseudanabaena catenata",Cyanobacteriota,Pseudanabaenaceae
+140159,,"DSM 101442, CCY 9714",0,"Pseudanabaena catenata",Cyanobacteriota,Pseudanabaenaceae
+140160,,"DSM 101444, CCY 9716",0,"Pseudanabaena catenata",Cyanobacteriota,Pseudanabaenaceae
+140149,,"DSM 101313, CCY 0619",0,"Pseudanabaena gygaxiana",Cyanobacteria,Pseudanabaenaceae
+140156,,"DSM 101439, CCY 9709",0,"Pseudanabaena sp.",Cyanobacteriota,Pseudanabaenaceae
+140157,,"DSM 101440, CCY 9710",0,"Pseudanabaena sp.",Cyanobacteriota,Pseudanabaenaceae
+180190,"PJ 15.01, PJ103","DSM 112640",1,"Pseudocyanosarcina phycocyania",Cyanobacteriota,"Chroococcidiopsidales, not assigned to family"
+170932,"A-115-1, KT1",,1,"Pseudophormidium americanum",Cyanobacteriota,Microcoleaceae
+140197,,"DSM 101275, CCY 0369",0,"Raphidiopsis raciborskii",Cyanobacteriota,Aphanizomenaceae
+2453,8315-5,"DSM 5261",1,"Rhabdochromatium marinum",Pseudomonadota,Chromatiaceae
+163784,,"KACC 18251, JCM 30404",1,"Rheinheimera aestuarii",Pseudomonadota,Chromatiaceae
+168963,GR5,"LMG 25379, BCRC 80081",1,"Rheinheimera aquatica",Pseudomonadota,Chromatiaceae
+2460,SW-353,"DSM 22684, JCM 14331, KCTC 12840, CGMCC 1.10346",1,"Rheinheimera aquimaris",Pseudomonadota,Chromatiaceae
+168744,J-MS1,"CECT 8623, KCTC 42112",1,"Rheinheimera arenilitoris",Pseudomonadota,Chromatiaceae
+2454,OSBAC1,"DSM 14885, KCTC 12114, LMG 21511, CIP 107787",1,"Rheinheimera baltica",Pseudomonadota,Chromatiaceae
+2455,OSBAC5,"DSM 14891",0,"Rheinheimera baltica",Pseudomonadota,Chromatiaceae
+2459,K19414,"DSM 18694, LMG 23818",1,"Rheinheimera chironomi",Pseudomonadota,Chromatiaceae
+159783,TAPG2,"BCRC 81054, LMG 30056, KCTC 52815",1,"Rheinheimera coerulea",Pseudomonadota,Chromatiaceae
+177369,YR1,"JCM 34823, KACC 22402",1,"Rheinheimera faecalis",Pseudomonadota,Chromatiaceae
+163783,,"KACC 18254, JCM 30403",1,"Rheinheimera gaetbuli",Pseudomonadota,Chromatiaceae
+168296,E48,"LMG 27268, KACC 17070",1,"Rheinheimera hassiensis",Pseudomonadota,Chromatiaceae
+167761,,"NRIC 0918, KMM 9513",1,"Rheinheimera japonica",Pseudomonadota,Chromatiaceae
+133764,LH2-2,"CGMCC 1.7003, NBRC 105632",1,"Rheinheimera longhuensis",Pseudomonadota,Chromatiaceae
+168415,YQF-2,"KCTC 72184, MCCC 1K03663",1,"Rheinheimera lutimaris",Pseudomonadota,Chromatiaceae
+167095,LHK132,"MCCC 1K03529, KCTC 62580",1,"Rheinheimera mangrovi",Pseudomonadota,Chromatiaceae
+170048,MA-13,"JCM 34600, KACC 22113",1,"Rheinheimera maricola",Pseudomonadota,Chromatiaceae
+158590,TP462,"KACC 18560, CGMCC 1.15399",1,"Rheinheimera marina",Pseudomonadota,Chromatiaceae
+132262,IITR-13,"DSM 29723, MTCC 12064",1,"Rheinheimera mesophila",Pseudomonadota,Chromatiaceae
+169052,E49,"KACC 17071, LMG 27269",1,"Rheinheimera muenzenbergensis",Pseudomonadota,Chromatiaceae
+140034,"E407-8, E407.8","DSM 22401, CCTCC AB 209089, KACC 14030, CCTCC AB 20908",1,"Rheinheimera nanhaiensis",Pseudomonadota,Chromatiaceae
+176079,GL-53,"KCTC 82651, MCCC M20598",1,"Rheinheimera oceanensis",Pseudomonadota,Chromatiaceae
+2457,,"DSM 17616, CCUG 46544, IAM 15043, JCM 12090, KMM 1406, NBRC 103167, NRIC 0539, CIP 108198, CGMCC 1.7099",1,"Rheinheimera pacifica",Pseudomonadota,Chromatiaceae
+163799,PKS7,"KCTC 42365, JCM 30460",1,"Rheinheimera pleomorphica",Pseudomonadota,Chromatiaceae
+167372,KYPC3,"LMG 29729, BCRC 81008, KCTC 52440",1,"Rheinheimera riviphila",Pseudomonadota,Chromatiaceae
+158757,KH87,"DSM 100018, ATCC BAA-2715, CIP 111115",1,"Rheinheimera salexigens",Pseudomonadota,Chromatiaceae
+168507,YQF-1,"KCTC 72183, MCCC 1K03646",1,"Rheinheimera sediminis",Pseudomonadota,Chromatiaceae
+2461,BD-d46,"DSM 19413, KCTC 22077, BCRC 80292",1,"Rheinheimera soli",Pseudomonadota,Chromatiaceae
+22960,Gbf-Ret-3,"DSM 17752",0,"Rheinheimera sp.",Pseudomonadota,Chromatiaceae
+140013,BZ19,"DSM 22289",0,"Rheinheimera sp.",Pseudomonadota,Chromatiaceae
+148962,,"CCUG 36649",0,"Rheinheimera sp.",Pseudomonadota,Chromatiaceae
+155776,,"CCUG 59280",0,"Rheinheimera sp.",Pseudomonadota,Chromatiaceae
+161863,,"JCM 16716",0,"Rheinheimera sp.",Pseudomonadota,Chromatiaceae
+162031,,"KCTC 23336, JCM 17508",0,"Rheinheimera sp.",Pseudomonadota,Chromatiaceae
+164017,,"JCM 31324",0,"Rheinheimera sp.",Pseudomonadota,Chromatiaceae
+164314,,"JCM 32650",0,"Rheinheimera sp.",Pseudomonadota,Chromatiaceae
+2462,JA3-B52,"DSM 19460, CGMCC 1.6362, JCM 14254",1,"Rheinheimera tangshanensis",Pseudomonadota,Chromatiaceae
+2456,A62-14B,"DSM 17496, ATCC BAA-1235",1,"Rheinheimera texasensis",Pseudomonadota,Chromatiaceae
+133885,Ruye-90,"LMG 26339, BCRC 80263, KCTC 23315",1,"Rheinheimera tilapiae",Pseudomonadota,Chromatiaceae
+170913,TAU-A01005,"TAU-MAC 1815",1,"Rhodoploca sivoneniae",Cyanobacteriota,Cymatolegaceae
+134365,UTEXL2944,"KCTC 40015, KORDI 51-2",1,"Rubidibacter lacunae",Cyanobacteriota,Microcystaceae
+174766,WW4,"DSM 104223",0,"Salileptolyngbya sp.",Cyanobacteriota,Nodosilineaceae
+174767,WW8,"DSM 104227",0,"Salileptolyngbya sp.",Cyanobacteriota,Nodosilineaceae
+179461,"PJ S09","DSM 109260",0,"Scytonema hyalinum",Cyanobacteriota,Scytonemataceae
+140199,CW33,"DSM 101427, CCY 9619, SAG 31.92",1,"Sodalinema stali",Cyanobacteriota,Oscillatoriaceae
+140198,,"DSM 101399, CCY 9412",0,"Sodalinema stali",Cyanobacteriota,Oscillatoriaceae
+174773,'Schier',"DSM 104252",0,"Sodalinema stali",Cyanobacteriota,Oscillatoriaceae
+140177,,"DSM 101359, CCY 1205, RCC 4300",0,"Spirulina sp.",Cyanobacteriota,Spirulinaceae
+140178,,"DSM 101202, CCY 0009",0,"Spirulina subsalsa",Cyanobacteriota,Spirulinaceae
+159665,"232, NIES-2131","DSM 106950, SAG 48.90, IAM M-252",0,"Stigonema ocellatum",Cyanobacteriota,Stigonemataceae
+179254,"Fischerella ambigua 97.28, Fischerella ambigua 108b, Symphyonema bifilamentata 97.28, Fischerella ambigua CCAP 1427/4","DSM 112338",0,"Symphyonema bifilamentatum",Cyanobacteriota,Scytonemataceae
+175151,"Anacystis nidulans R2, Synechococcus elongatus PCC 7942–AMC06","DSM 115314, PCC 7942–KU",0,"Synechococcus elongatus",Cyanobacteriota,Synechococcaceae
+176854,"Synechococcus elongatus PCC 7942–AMC06, Anacystis nidulans R2","DSM 115314 ax, DSM 121090, PCC 7942–KU (DSM 115314)",0,"Synechococcus elongatus",Cyanobacteriota,Synechococcaceae
+140116,,"DSM 101204, CCY 0011",0,"Synechococcus sp.",Cyanobacteriota,Synechococcaceae
+140117,,"DSM 101294, CCY 0436",0,"Synechococcus sp.",Cyanobacteriota,Synechococcaceae
+140120,,"DSM 101398, CCY 9411",0,"Synechococcus sp.",Cyanobacteriota,Synechococcaceae
+140121,,"DSM 101426, CCY 9618",0,"Synechococcus sp.",Cyanobacteriota,Synechococcaceae
+140122,,"DSM 101446, CCY 9719",0,"Synechococcus sp.",Cyanobacteriota,Synechococcaceae
+159612,BO8807,"DSM 101234, CCY 0237",0,"Synechococcus sp.",Cyanobacteriota,Synechococcaceae
+175334,,"DSM 108887, CCY 0422",0,"Synechococcus sp.",Cyanobacteriota,Synechococcaceae
+140376,,"DSM 101200, CCY 0007",0,"Synechocystis sp.",Cyanobacteriota,Microcystaceae
+140377,,"DSM 101314, CCY 0620",0,"Synechocystis sp.",Cyanobacteriota,Microcystaceae
+140378,,"DSM 101316, CCY 0622",0,"Synechocystis sp.",Cyanobacteriota,Microcystaceae
+140379,,"DSM 101361, CCY 1207",0,"Synechocystis sp.",Cyanobacteriota,Microcystaceae
+140380,,"DSM 101397, CCY 9410",0,"Synechocystis sp.",Cyanobacteriota,Microcystaceae
+140381,,"DSM 101445, CCY 9718",0,"Synechocystis sp.",Cyanobacteriota,Microcystaceae
+170911,TAU-A01011,"TAU-MAC 1515",1,"Thalassoporum komarekii",Cyanobacteriota,Thalassoporaceae
+177593,,"BACA 810, PCC 7367",1,"Thalassoporum mexicanum",Cyanobacteriota,Thalassoporaceae
+23848,,"DSM 3771, ATCC 43061",1,"Thermochromatium tepidum",Pseudomonadota,Chromatiaceae
+168613,A26,"ATCC BAA-32",1,"Thioalkalicoccus limnaeus",Pseudomonadota,Chromatiaceae
+179988,Um2,"DSM 119717, KCTC 25734, VKM B-3893, UQM 41073",1,"Thioalkalicoccus limnaeus",Pseudomonadota,Chromatiaceae
+2463,BCH,"DSM 13587, ATCC BAA-132",1,"Thiobaca trueperi",Pseudomonadota,Chromatiaceae
+2464,OCH,"DSM 13588",0,"Thiobaca trueperi",Pseudomonadota,Chromatiaceae
+175188,BBS,"DSM 21868",0,"Thiocapsa bogorovii",Pseudomonadota,Chromatiaceae
+22961,,"DSM 21303, SC 5",1,"Thiocapsa imhoffii",Pseudomonadota,Chromatiaceae
+2481,5811,"DSM 5653",1,"Thiocapsa marina",Pseudomonadota,Chromatiaceae
+2476,1314,"DSM 236",1,"Thiocapsa pendens",Pseudomonadota,Chromatiaceae
+2477,5813,"DSM 5652",0,"Thiocapsa pendens",Pseudomonadota,Chromatiaceae
+2478,6611,"DSM 235",1,"Thiocapsa rosea",Pseudomonadota,Chromatiaceae
+2479,1711,"DSM 217",1,"Thiocapsa roseopersicina",Pseudomonadota,Chromatiaceae
+2480,,"DSM 221, NCIB 8347",0,"Thiocapsa roseopersicina",Pseudomonadota,Chromatiaceae
+161595,,"JCM 15485",0,"Thiocapsa sp.",Pseudomonadota,Chromatiaceae
+2465,8013,"DSM 226",0,"Thiococcus pfennigii",Pseudomonadota,Chromatiaceae
+2466,8816,"DSM 227",0,"Thiococcus pfennigii",Pseudomonadota,Chromatiaceae
+2467,9111,"DSM 228",0,"Thiococcus pfennigii",Pseudomonadota,Chromatiaceae
+161572,,"KCTC 15001, JCM 15111",1,"Thiocystis cadagnonensis",Pseudomonadota,Chromatiaceae
+161573,,"KCTC 5954, JCM 15112",1,"Thiocystis chemoclinalis",Pseudomonadota,Chromatiaceae
+167843,"Langvik, SMG 215","DSM 215",1,"Thiocystis gelatinosa",Pseudomonadota,Chromatiaceae
+168934,"Reyershausen, 1211, SMG 178","DSM 178",1,"Thiocystis minor",Pseudomonadota,Chromatiaceae
+2487,2711,"DSM 207, Pfennig 2711",1,"Thiocystis violacea",Pseudomonadota,Chromatiaceae
+2488,2311,"DSM 208, Pfennig 2311",0,"Thiocystis violacea",Pseudomonadota,Chromatiaceae
+2482,6111,"DSM 198, ATCC 17096, Pfennig 6111",1,"Thiocystis violascens",Pseudomonadota,Chromatiaceae
+179312,"8313, Trüper 8313","DSM 201",0,"Thiocystis violascens",Pseudomonadota,Chromatiaceae
+179313,"8314, Trüper 8314","DSM 202",0,"Thiocystis violascens",Pseudomonadota,Chromatiaceae
+167844,"Zeulenroda, SMG 234, 1814","DSM 234",1,"Thiodictyon bacillosum",Pseudomonadota,Chromatiaceae
+168653,"Bergkamen, SMG 232, 3011","DSM 232",1,"Thiodictyon elegans",Pseudomonadota,Chromatiaceae
+161593,,"KCTC 5955, JCM 15483",1,"Thiodictyon syntrophicum",Pseudomonadota,Chromatiaceae
+168750,"SG 3202, 4270","DSM 6210, ATCC 49740",1,"Thiohalocapsa halophila",Pseudomonadota,Chromatiaceae
+2468,JA142,"DSM 19078, JCM 14780",1,"Thiohalocapsa marina",Pseudomonadota,Chromatiaceae
+2469,"strain Taichung, CML2","DSM 3802",1,"Thiolamprovum pedioforme",Pseudomonadota,Chromatiaceae
+168811,JA633,"NBRC 109958, KCTC 15337",1,"Thiophaeococcus fuscus",Pseudomonadota,Chromatiaceae
+2494,JA304,"DSM 19863, JCM 14889",1,"Thiophaeococcus mangrovi",Pseudomonadota,Chromatiaceae
+140546,JA878,"KCTC 15531, JCM 31245",1,"Thiorhodococcus alkaliphilus",Pseudomonadota,Chromatiaceae
+2471,AZ1,"DSM 15006",1,"Thiorhodococcus drewsii",Pseudomonadota,Chromatiaceae
+23850,JA363,"DSM 21807, KCTC 5701, NBRC 104959",1,"Thiorhodococcus fuscus",Pseudomonadota,Chromatiaceae
+2474,"JA 130","DSM 18858, ATCC BAA-1353, JCM 14150",1,"Thiorhodococcus kakinadensis",Pseudomonadota,Chromatiaceae
+2472,WS,"DSM 18266, ATCC BAA-1228, VKM B-2393",1,"Thiorhodococcus mannitoliphagus",Pseudomonadota,Chromatiaceae
+2470,"CE 2203","DSM 11518, ATCC 700259",1,"Thiorhodococcus minor",Pseudomonadota,Chromatiaceae
+167981,JA395,"NBRC 104958, KCTC 5710",1,"Thiorhodococcus modestalkaliphilus",Pseudomonadota,Chromatiaceae
+2425,1611,"DSM 182, Pfennig 1611",0,"Thiorhodococcus sp.",Pseudomonadota,Chromatiaceae
+2484,"Lascelles T","DSM 200",0,"Thiorhodococcus sp.",Pseudomonadota,Chromatiaceae
+2489,"8311, Trüper 8311","DSM 212",0,"Thiorhodococcus sp.",Pseudomonadota,Chromatiaceae
+2490,"8814, Trüper 8814","DSM 213",0,"Thiorhodococcus sp.",Pseudomonadota,Chromatiaceae
+23849,JA362,"DSM 21806",0,"Thiorhodococcus sp.",Pseudomonadota,Chromatiaceae
+180195,970,"DSM 111777, KCTC 25638",0,"Thiorhodovibrio frisius",Pseudomonadota,Chromatiaceae
+175455,"IM 4910, XXX3, 06511","DSM 116346",1,"Thiorhodovibrio litoralis",Pseudomonadota,Chromatiaceae
+175454,06511,"DSM 116345, KCTC 25737",0,"Thiorhodovibrio litoralis",Pseudomonadota,Chromatiaceae
+2475,SSP1,"DSM 6702",1,"Thiorhodovibrio winogradskyi",Pseudomonadota,Chromatiaceae
+170933,KL16,"CBFS A-116-1",1,"Tildeniella alaskaensis",Cyanobacteriota,Oculatellaceae
+169498,"Us-6-3, IBASU-A-754","DSM 112875",0,"Timaviella dunensis",Cyanobacteriota,Oculatellaceae
+169256,"KZ-23-2, IBASU-A-752","DSM 112876",0,"Timaviella edaphica",Cyanobacteriota,Oculatellaceae
+169257,"KZ-7-1-2, IBASU-A-751","DSM 112877",0,"Timaviella edaphica",Cyanobacteriota,Oculatellaceae
+140171,,"DSM 101307, CCY 0513",0,"Tolypothrix sp.",Cyanobacteriota,Tolypotrichaceae
+169562,,"DSM 104218, CCY 15150",0,"Toxifilum mysidocida",Cyanobacteriota,Oculatellaceae
+158214,"Utrecht P40","DSM 107003, CCAP 1403/1B, PCC 6309, SAG 1403-4b, ATCC 29211, CCAP 1403/4B",0,"Trichormus variabilis",Cyanobacteriota,Nodulariaceae
+177594,,"PCC 7403, BACA 811",1,"Tumidithrix helvetica",Cyanobacteriota,Pseudanabaenaceae
+169128,"NCIB 11383","ATCC 29753, NCIMB 11383",1,"Vampirovibrio chlorellavorus",Cyanobacteriota,Vampirovibrionaceae
+170919,"US 223414","BLCC-M30, ULC 455",1,"Vermifilum auridolium",Cyanobacteriota,Microcoleaceae
+170915,"US 223412","BLCC-M29, ULC 454",1,"Vermifilum ionodolium",Cyanobacteriota,Microcoleaceae

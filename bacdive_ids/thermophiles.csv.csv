@@ -1,0 +1,331 @@
+"The number of entries per field is limited to 10 for this overview. If you want the whole information you can use the API or the ""Download selection"" menu on the Webpage."
+"When using BacDive for research please cite our paper https://doi.org/10.1093/nar/gkae959"
+
+ID,designation_header,strain_number_header,is_type_strain_header,species,Temperature,"Temperature type"
+2853,"EBR-02E-0045, EBR45","DSM 19732, NBRC 101661, EBR 45, HKI 0655, ST035919",1,"Acetivibrio clariflavus",55-60,optimum
+,,,,,57.5,optimum
+132679,GGR1,"DSM 101079, CECT 9155",1,"Acetivibrio saccincola",60,optimum
+2827,CSK1,"DSM 16021, IAM 15070, NBRC 103399, JCM 21531",1,"Acetivibrio straminisolvens",50.0-55.0,optimum
+17779,OS1,"DSM 22491, ATCC BAA-1850",1,"Acetomicrobium hydrogeniformans",55,optimum
+17777,NGA,"DSM 13181, ATCC BAA-54, JCM 12221",1,"Acetomicrobium mobile",55-60,optimum
+17778,RWcit2,"DSM 13490, ACM 5076",1,"Acetomicrobium thermoterrenum",55,optimum
+106,ICP,"DSM 10331, NBRC 103882, JCM 15462",1,"Acidimicrobium ferrooxidans",45.0-50.0,optimum
+140650,11B,"ATCC 43068",1,"Acidothermus cellulolyticus",55,optimum
+16970,2991,"DSM 43750, ATCC 49883, IFO 15178, IMET 9705, JCM 7345, NBRC 15178, BCRC 16817, CIP 105486, IFO 15275, IMSNU 22192, INMI 2991, KCTC 9493, NBRC 15275, VKM Ac-1470",0,"Actinomadura viridilutea",55,optimum
+158560,N.8,"KCTC 33824, JCM 31580",1,"Aeribacillus composti",60,optimum
+4196,SY1,"DSM 16960, ATCC BAA-758, JCM 12091",1,"Aeropyrum camini",85,optimum
+4195,K1,"DSM 11879, JCM 9820, ATCC 700893, NBRC 100138",1,"Aeropyrum pernix",90-95,optimum
+414,TA-67,"DSM 14558, IAM 14935, NRIC 0496, NBRC 100859, CIP 107723, JCM 21417, NRIC 6496",1,"Alicyclobacillus acidiphilus",50,optimum
+429,3-A191,"DSM 17975, IAM 15224, NBRC 103102, JCM 21678",1,"Alicyclobacillus contaminans",50-55,optimum
+431,5-A83J,"DSM 17979, IAM 15227, NBRC 103104, JCM 21681",1,"Alicyclobacillus kakegawensis",50-55,optimum
+432,5A-239-2O-A,"DSM 17980, IAM 15370, JCM 21814",1,"Alicyclobacillus macrosporangiidus",50-55,optimum
+428,RB-718,"DSM 17974, IAM 15230, NBRC 103105, JCM 21684",1,"Alicyclobacillus sacchari",45-50,optimum
+433,4A-336,"DSM 17981, IAM 15226, NBRC 103103, JCM 21680",1,"Alicyclobacillus shizuokensis",45-50,optimum
+425,CsHg2,"DSM 16176",1,"Alicyclobacillus vulcanalis",55,optimum
+16790,SR,"DSM 19636, VKM B-2461",1,"Ammonifex thiophilus",75,optimum
+17964,PAOHA-1,"DSM 14826, UNIQEM 227",1,"Anaerobranca californiensis",58,optimum
+17965,"JW/VK-KS54, JW/VK-KS5Y","DSM 18970, VKM B-2436",1,"Anaerobranca zavarzinii",57,optimum
+502,IMO-1,"DSM 16554, JCM 12577",1,"Anaerolinea thermolimosa",50,optimum
+501,UNI-1,"DSM 14523, JCM 11388",1,"Anaerolinea thermophila",55,optimum
+559,"Bacillus ther 13, BT 13","DSM 17956, NBIMCC 8427",1,"Anoxybacillus bogrovensis",65,optimum
+565,E-112,"DSM 23212, CCTCC AB 209236, KCTC 13720",1,"Anoxybacillus eryuanensis",55,optimum
+140522,GSsed3,"CCOS 808, ATCC BAA-2555",1,"Anoxybacillus rupiensis",60,optimum
+566,"T-11, T11","DSM 23211, CCTCC AB 209237, KCTC 13721",1,"Anoxybacillus tengchongensis",50,optimum
+554,R-16222,"DSM 15866, LMG 21881",1,"Anoxybacteroides contaminans",50,optimum
+556,"GS5-97, R-35643","DSM 16325, ATCC BAA-942",1,"Anoxybacteroides tepidamans",55,optimum
+557,"TH 13","DSM 17075, JCM 12111, NCIMB 13956",1,"Anoxybacteroides voinovskiense",30-64,optimum
+18099,,"DSM 18877, NBRC 100649, ARC Arc51, ARC 51",1,"Archaeoglobus infectus",70,optimum
+24797,110S,"DSM 23922, ATCC BAA-2145, JCM 17282, KCTC 23289, NBRC 107679",1,"Ardenticatena maritima",62.5,optimum
+132416,NAS-01,"DSM 28954, JCM 19762",1,"Athalassotoga saccharophila",55,optimum
+167820,,"KCTC 62259, CFH 70021, CCTCC AB 2018121",1,"Azospirillum thermophilum",50,optimum
+1260,TM1,"DSM 19092, CIP 108784, JCM 12523, KCTC 10634",1,"Bacillus alveayuensis",55,optimum
+158630,Ma50-6,"KCTC 33882, CCTCC AB 2017019",1,"Bacillus manusensis",50-55,optimum
+134164,10b,"ATCC BAA-819, NCTC 13306, CIP 109396, NRRL B-41771, KCTC 13622",1,"Bacillus tequilensis",40-50,optimum
+133977,SgZ-8,"CCTCC AB 2012108, KACC 16706",1,"Bacillus thermotolerans",50,optimum
+17640,17S,"DSM 16304, ATCC BAA-736, JCM 11970",1,"Balnearium lithotrophicum",55,optimum
+505,GOMI-1,"DSM 17877, JCM 13669",1,"Bellilinea caldifistulae",55,optimum
+164467,SK-G1,"KCTC 15783, CCAM 530, JCM 33158",1,"Biomaibacter acetigenes",55,optimum
+11441,PDF25,"DSM 24395, LMG 26289",1,"Brevibacillus aydinogluensis",55,optimum
+132383,,"DSM 29928, CPCC 100738, YIM 78300, JCM 30638",1,"Brevibacillus sediminis",50-55,optimum
+23331,Kam1851,"DSM 22653, VKM B-2685",1,"Brockia lithotrophica",62.5,optimum
+132575,B157,"DSM 101100, NBRC 111400",1,"Caenibacillus caldisaponilyticus",50-60,optimum
+134179,HA6,"CGMCC 1.4242, JCM 13486",1,"Caldalkalibacillus thermarum",60,optimum
+16797,K67,"DSM 18923, VKM B-2408",1,"Caldanaerobacter uzonensis",69,optimum
+16851,JW/YJL-F3,"DSM 17918, ATCC BAA-1278",1,"Caldanaerobius fijiensis",61.5,optimum
+16902,"JW-Sb4, JW/SA-NV4","DSM 18802, ATCC BAA-1454",1,"Caldanaerovirga acetigignens",61,optimum
+24651,KKC1,"DSM 26464, NBRC 109353",1,"Calderihabitans maritimus",65,optimum
+18022,Z-1320,"DSM 6725, ATCC BAA-1888, KCTC 15123, KCTC 4512, KCTC 4509",1,"Caldicellulosiruptor bescii",78-80,optimum
+18028,108,"DSM 18901, VKM B-2411, NBRC 117220",1,"Caldicellulosiruptor hydrothermalis",65,optimum
+18029,2002,"DSM 18902, VKM B-2412, NBRC 117221",1,"Caldicellulosiruptor kronotskyensis",70,optimum
+140656,OB47,"ATCC BAA-2073, JCM 16842",1,"Caldicellulosiruptor obsidiansis",78,optimum
+18027,OL,"DSM 13100, ATCC 700167",1,"Caldicellulosiruptor owensensis",75,optimum
+23443,D2C22,"DSM 24605, JCM 17646",1,"Caldicoprobacter guelmensis",65,optimum
+17803,JW/HY-331,"DSM 21659, ATCC BAA-1711",1,"Caldicoprobacter oshimai",70,optimum
+16896,DS,"DSM 19393, VKM B-2460",1,"Caldimicrobium rimae",75,optimum
+132490,TF1,"DSM 29380, NBRC 110713",1,"Caldimicrobium thiodismutans",75,optimum
+17798,AZM16c01,"DSM 21853, NBRC 104410",1,"Caldisericum exile",65,optimum
+2090,IC-154,"DSM 15908, ANMR 0165, JCM 11604, MCC-UPLB 1331",1,"Caldisphaera lagunensis",70-78,optimum
+1562,YMO81,"DSM 45223, ATCC BAA-1462, JCM 14719, FERM P-18598",1,"Calditerricola satsumensis",78,optimum
+1563,YMO722,"DSM 45224, ATCC BAA-1461, JCM 14720",1,"Calditerricola yamamurae",72,optimum
+3846,Yu37-1,"DSM 19672, NBRC 101217",1,"Calditerrivibrio nitroreducens",55,optimum
+18091,MC,"DSM 21940, VKM B-2536",1,"Caldithrix palaeochoryensis",60,optimum
+2523,RC3,"DSM 22476, JCM 15081, KCTC 5601",1,"Caloramator australicus",60,optimum
+2525,45B,"DSM 22065, CCUG 57396",1,"Caloramator boliviensis",60,optimum
+2524,VF08,"DSM 25793, JCM 15828, KCTC 5735",1,"Caloramator mitchellensis",55,optimum
+22962,,"DSM 22093, CMPUJ U833, USBA A",1,"Caloramator quimbayensis",50,optimum
+18088,SGL43,"DSM 23830, VKM B-2670",1,"Caloribacterium cisternae",50,optimum
+140271,KR,"DSM 101605, VKM B-3022",1,"Calorithrix insularis",55,optimum
+10428,TB-2,"DSM 16658, JCM 12641",1,"Caminibacter mediatlanticus",55,optimum
+10427,CR,"DSM 15016, JCM 11957",1,"Caminibacter profundus",55,optimum
+17981,,"DSM 23132, VKM B-2609, SLM 61",1,"Carboxydocella manganica",58-60,optimum
+17980,Kar,"DSM 16521, VKM B-2358",1,"Carboxydocella sporoproducens",60,optimum
+16810,Ug1,"DSM 23698, NBRC 107576",1,"Carboxydothermus pertinax",65,optimum
+16808,1315,"DSM 21278, VKM B-2474, VKPM 9905B",1,"Carboxydothermus siderophilus",65,optimum
+133658,A6,"TISTR 1915, KCTC 5874",1,"Cellulosibacter alkalithermophilus",55,optimum
+1325,BLxT,"DSM 15825, IAM 15044, KCTC 3815, JCM 21507",1,"Cerasibacillus quisquiliarum",50,optimum
+133790,Nis3,"JCM 17863, KCTC 23707",1,"Chelativorans composti",50,optimum
+133098,isl-2,"DSM 29225, JCM 30533, VKM B-2978",1,"Chloroflexus islandicus",55,optimum
+17843,T49,"DSM 23976, ICMP 18418",1,"Chthonomonas calidirosea",68,optimum
+2845,,"DSM 19306, VKM B-2459, SG 508",1,"Clostridium tepidiprofundi",50,optimum
+140317,,"DSM 104389, NRRL B-65463, IEH 97212",1,"Clostridium tepidum",45-50,optimum
+141068,,"JCM 19657, KACC 17825, YIM 78023",1,"Crenalkalicoccus roseus",40-50,optimum
+3845,SL50,"DSM 21529, VKPM B-10097",1,"Deferribacter autotrophicus",60,optimum
+3841,SSM1,"DSM 14783, JCM 11476, NBRC 101012",1,"Deferribacter desulfuricans",60.0-65.0,optimum
+18151,S3R1,"DSM 24185, VKM B-2672",1,"Deferrisoma camini",50,optimum
+132415,MAG-PB1,"DSM 29363, JCM 30394",1,"Deferrisoma palaeochoriense",60,optimum
+140265,A6,"DSM 28090, ACCC 19951",1,"Defluviitalea raffinosedens",50,optimum
+17884,"6LT2, LIND6LT2","DSM 22681, JCM 16312",1,"Defluviitalea saccharophila",50-55,optimum
+17074,"Rsulflac1, Sulflac1","DSM 23805, JCM 17210",1,"Defluviitoga tunisiensis",55,optimum
+3855,AG-3a,"DSM 11300, CIP 105573",1,"Deinococcus geothermalis",47,optimum
+3858,ALT-1b,"DSM 11303, CCUG 50777, CIP 105574",1,"Deinococcus murrayi",47,optimum
+140524,GSS09,"KCTC 15523, MCCC 1K01254",1,"Desulforamulus ferrireducens",50,optimum
+11832,,"DSM 18033, JCM 13992, LAM Lam5, LAM 5",1,"Desulforamulus hydrothermalis",55,optimum
+16679,USBA-053,"DSM 22027, KCTC 5670, USBA 53",1,"Desulfosoma caldarium",57,optimum
+158353,3408-1,"DSM 105356, VKM B-3183",1,"Desulfothermobacter acidiphilus",55,optimum
+4041,TFISO9,"DSM 17375, JCM 13304",1,"Desulfothermus okinawensis",50,optimum
+11828,CO-1-SRB,"DSM 14880, VKM B-2319",0,"Desulfotomaculum nigrificans",55,optimum
+23186,LINDBHT1,"DSM 23769, JCM 17209",1,"Desulfovectis peckii",57.5,optimum
+16849,RL80JIV,"DSM 16036, JCM 13928",1,"Desulfovirgula thermocuniculi",69-72,optimum
+132457,TR1,"DSM 29984, JCM 30680",1,"Desulfurella amilsii",50,optimum
+11840,RA50E1,"DSM 16022, JCM 14018",1,"Desulfurispora thermophila",60,optimum
+140298,K6013,"DSM 101677, MCCC 1A01868",1,"Desulfurobacterium indicum",65,optimum
+4199,Z-1312,"DSM 16532, JCM 13383, VKM V-2316",0,"Desulfurococcus amylolyticus",82,optimum
+4200,1221n,"DSM 18924, JCM 16383, VKM B-2413",0,"Desulfurococcus amylolyticus",85,optimum
+4198,O7/1,"DSM 2162, ATCC 35584, JCM 9187",1,"Desulfurococcus mucosus",85,optimum
+4239,H-6-12,"DSM 3960, ATCC 35947",1,"Dictyoglomus thermophilum",73-78,optimum
+4240,Z-1310,"DSM 6724",1,"Dictyoglomus turgidum",72,optimum
+23455,S69,"DSM 25762, VKM B-2760",1,"Dissulfuribacter thermophilus",61,optimum
+140917,Sh68,"JCM 19990, VKM B-2854",1,"Dissulfurimicrobium hydrothermale",50-52,optimum
+132569,SH388,"DSM 100025, VKM B-2960",1,"Dissulfurirhabdus thermomarina",50,optimum
+434,MP4,"DSM 22757, CIP 109385, NCIMB 14276, ST035962",1,"Effusibacillus pohliae",55,optimum
+17879,"DQ417339, TU-7","DSM 17972, CIP 109115",1,"Elioraea tepidiphila",47.5,optimum
+167902,,"KCTC 62323, YIM 72297, CCTCC AB 2017169",1,"Elioraea thermophila",55,optimum
+4384,R18-2,"DSM 26271, CGMCC 1.10322, LMG 25706",1,"Enterobacter mori",65,optimum
+134353,RASEN,"JCM 14728, NBRC 103205, KCTC 5595",1,"Exilispira thermophila",50,optimum
+131261,S4,"DSM 100911, CGMCC 1.10977, JCM 17803",1,"Extensimonas vulgaris",48,optimum
+23861,AeB,"DSM 25808, JCM 15555, KCTC 5667",1,"Fervidicella metallireducens",50,optimum
+17820,Kam940,"DSM 19380, JCM 18336, VKM B-2539",1,"Fervidicoccus fontis",65-70,optimum
+16698,Y170,"DSM 21121, JCM 15106, KCTC 5610",1,"Fervidicola ferrireducens",70,optimum
+17038,CBS-1,"DSM 17883, JCM 13353",1,"Fervidobacterium changbaicum",75-80,optimum
+17033,Rt17-B1,"DSM 5306, ATCC 35602",1,"Fervidobacterium nodosum",70,optimum
+133268,FC2004,"JCM 18757, ATCC BAA-2483, ATCC AA-2483",1,"Fervidobacterium thailandense",80,optimum
+22969,BELH25,"DSM 24455, JCM 17559",1,"Fonticella tunisiensis",55,optimum
+23456,HA-01,"DSM 23609, CCUG 59713",1,"Fontimonas thermophila",47.5,optimum
+1452,"DS1, R-35651","DSM 15726, LMG 23069, VKM B-2301",1,"Geobacillus jurassicus",58.0-60.0,optimum
+1437,"BD 53, T 281, NRS-81","DSM 7263, ATCC 8005, NCIMB 8547, NRRL NRS-81, CCUG 28890, CIP 106929, LMG 9819, NCCB 30003, NBRC 102445, IAM 11001, BCRC 11223, JCM 20319",1,"Geobacillus kaustophilus",55.0-65.0,optimum
+1450,N-3,"DSM 15325",1,"Geobacillus lituanicus",55.0-60.0,optimum
+166233,1017,"VKM B-3132, KCTC 33986",1,"Geobacillus proteiniphilus",60-65,optimum
+1419,"R-35646, 26","DSM 22, ATCC 12980, CCM 2062, CCUG 26241, IAM 11062, LMG 6939, NBRC 12550, NCIMB 8923, NCTC 10339, VKM B-2231, IFO 12550, NCA 26, VTT E-81128, VKM B-510, NRRL B-1172, NCFB 1768, KCTC 1752, KCTC 1665, CIP 66.23, BCRC 11092, JCM 2501, UCCCB118, NCDO 1768",1,"Geobacillus stearothermophilus",55-65,optimum
+1422,"R-35648, 178","DSM 730, BGSC 93, IFO 15316, LMG 19007, NBRC 15316, VKM B-1259",1,"Geobacillus thermocatenulatus",60.0,optimum
+1430,"KP 1006, R-35637, NRS-81","DSM 2542, ATCC 43742, NCIB 11955, CCUG 28887, NRRL B-14233, CIP 106930, NRRL B-14516, NCIMB 11955",1,"Geobacillus thermoglucosidasius",50.0,optimum
+1433,"LEH-1, R-35636","DSM 5366, ATCC 43513, VKM B-2230",1,"Geobacillus thermoleovorans",60.0,optimum
+1446,"B-10340, U","DSM 23175, VKM B-2229",1,"Geobacillus uzenensis",55.0-65.0,optimum
+1439,3S-1,"DSM 13174, CIP 106305, KCTC 3847, JCM 12214",1,"Geobacillus vulcani",60.0,optimum
+23796,,"DSM 25884, NBRC 108941, SCSIO 15020",1,"Georgenia sediminis",50,optimum
+1463,YIM-C55.5,"DSM 17856, CGMCC 1.6303",1,"Gracilibacillus halophilus",45.0-50.0,optimum
+1460,NN,"DSM 11805, ATCC 700849, JCM 10718",1,"Gracilibacillus halotolerans",47.0,optimum
+14324,H1,"DSM 7334, ATCC 51460",1,"Gracilinema caldarium",48-52,optimum
+24080,SA5,"DSM 27209, ATCC BAA-1513, JCM 14791, UNSW 104100",1,"Haloferax elongans",53,optimum
+24081,PA12,"DSM 27191, ATCC BAA-1512, JCM 14792, UNSW 104200, CGMCC 1.8488",1,"Haloferax mucosum",47.5,optimum
+133245,MK62-1,"JCM 30442, KCTC 4214",1,"Haloparvum alkalitolerans",45-50,optimum
+134022,BC12-B1,"CGMCC 1.12397, JCM 18758",1,"Halopelagius longus",48,optimum
+5951,9-3,"DSM 21995, CGMCC 1.5332, JCM 13559, KCTC 4069",1,"Halorubrum lipolyticum",45-48,optimum
+132646,SD1D,"DSM 100831, CECT 8959",1,"Herbinix luporum",55,optimum
+4188,EP5-r,"DSM 24586, OCM 986",1,"Hippea alviniae",60,optimum
+4187,Mar08-272r,"DSM 24585, OCM 985",1,"Hippea jasoniae",62.5,optimum
+782,MA-48,"DSM 2000, ATCC 43741, CCUG 26017, CIP 106933, LMG 7133",1,"Hydrogenibacillus schlegelii",72.5,optimum
+509,ISBSK3,"DSM 16510, ATCC BAA-821, JCM 12173",1,"Hydrogenivirga caldilitoris",75,optimum
+510,"12-2, LS12-2","DSM 17378, JCM 13302",1,"Hydrogenivirga okinawensis",72.5,optimum
+512,TK-6,"DSM 6534, IAM 12695, JCM 7687, NBRC 102181",1,"Hydrogenobacter thermophilus",70-75,optimum
+6137,"16C, C16","DSM 21442, JCM 16106",1,"Hydrogenophilus islandicus",55,optimum
+4191,"KIN4/1, KIN4/I","DSM 18386, JCM 14125",1,"Ignicoccus hospitalis",90,optimum
+4189,,"DSM 13165, ATCC 700957, Kol 8",1,"Ignicoccus islandicus",90,optimum
+4190,"LPC 33","DSM 13166, ATCC 700958",1,"Ignicoccus pacificus",90,optimum
+4192,"AQ1.S1, TG 866","DSM 17230, JCM 13409",1,"Ignisphaera aggregans",92-95,optimum
+132414,S2479,"DSM 100275, VKM B-2962",1,"Inmirania thermothiophila",65,optimum
+24804,JKG1,"DSM 26889, JCM 19132",1,"Kallotenue papyrolyticum",55,optimum
+17071,,"DSM 21960, ATCC BAA-1733, TBF 19.5.1",1,"Kosmotoga olearia",65,optimum
+17073,2SM-2,"DSM 22460, ACCC 00496",1,"Kosmotoga shengliensis",65,optimum
+134014,"GD02, GD 02","DSM 117317, CGMCC 1.12404, KCTC 29149",1,"Kroppenstedtia guangzhouensis",50,optimum
+158437,EA-1,"DSM 106492, CCOS 1194",1,"Kyrpidia spormannii",55,optimum
+16748,RHA1,"DSM 45263, CCTCC AA 208058",1,"Laceyella sediminis",55,optimum
+140689,,"DSM 46882, CCTC AB 2015040, NBRC 110772, YIM 79486, CCTCC AB 2015040, BCRC 16987, JCM 30657",1,"Laceyella thermophila",50,optimum
+10422,,"DSM 16356, JCM 12420, PD Pd55, PD 55",1,"Lebetimonas acidiphila",50,optimum
+23349,,"DSM 25763, ATCC BAA-2444, PRI 4131",1,"Litorilinea aerophila",55,optimum
+2870,,"DSM 19022, NBRC 102133, EBR 46",1,"Lutispora thermophila",56.5,optimum
+17993,"50-1 BON","DSM 15567, CIP 107919",1,"Mahella australiensis",50,optimum
+133030,2PyrY55-1,"DSM 29778, JCM 30566",1,"Marinitoga arctica",65,optimum
+17042,AT1271,"DSM 16785, JCM 12826",1,"Marinitoga hydrogenitolerans",60,optimum
+17044,MC3,"DSM 21709, JCM 15581, NBRC 109657, KCTC 15136",1,"Marinitoga litoralis",60,optimum
+17043,TFS10-5,"DSM 17373, JCM 13303",1,"Marinitoga okinawensis",57.5,optimum
+13652,YBY-7,"DSM 24422, CGMCC 1.10789, LMG 26247, MCCC 1A06317",1,"Meinhardsimonia xiamenensis",54,optimum
+133487,,"CGMCC 1.6990, JCM 15151, LY 1",1,"Meiothermus cateniformans",57.5,optimum
+16711,AZM34c11,"DSM 23238, NBRC 106114",1,"Meiothermus hypogaeus",50,optimum
+140693,,"KCTC 52599, CCTCC AB 2017100, YIM 72257",1,"Meiothermus luteus",60,optimum
+23327,,"DSM 45787, CCTCC AA 2012007, NBRC 109068, SCSIO 11153",1,"Melghirimyces profundicolus",52.5,optimum
+24801,P3M-2,"DSM 23840, JCM 17771, VKM B-2668",1,"Melioribacter roseus",52-55,optimum
+24785,cd-1655R,"DSM 25116, OCM 1212",1,"Mesoaciditoga lauensis",58.5,optimum
+7001,Nankai-3,"DSM 17508, OCM 812",1,"Methanococcus aeolicus",40-50,optimum
+158497,HHB,"DSM 105918, JCM 32161",1,"Methanofervidicoccus abyssi",70,optimum
+17853,NOBi-1,"DSM 16494, JCM 12467, NBRC 102358., NBRC 102358",1,"Methanolinea tarda",50,optimum
+158342,AMET1,"DSM 28684, NBRC 110805, UNIQEM U982",1,"Methanonatronarchaeum thermophilum",50,optimum
+23082,RMAS,"DSM 23052, JCM 16532, NBRC 106236",1,"Methanothermobacter tenebrarum",70,optimum
+134143,"IPODFERMP-19714, MYH","VKM B-2345",1,"Methylothermus thermalis",58,optimum
+466,,"DSM 19189, JCM 14709, JAMB A94",1,"Microbulbifer thermotolerans",46,optimum
+24716,Z-1001,"DSM 24923, VKM B-2666",1,"Natranaerobaculum magadiense",47.5,optimum
+17655,JW/NM-WN-LU,"DSM 18760, ATCC BAA-1443",1,"Natranaerobius trueperi",52,optimum
+132586,"JW/NM-HA 15","DSM 23470",1,"Natrarchaeobaculum aegyptiacum",52,optimum
+134201,AX-7,"CGMCC 1.5333, JCM 13563",1,"Natrinema limicola",45-50,optimum
+134219,AD2,"CGMCC 1.6307, JCM 14089",1,"Natronorubrum sulfidifaciens",44-47,optimum
+17656,JW/NM-WN-LH1,"DSM 18770, ATCC BAA-1444",1,"Natronovirga wadinatrunensis",51,optimum
+10431,PH1209,"DSM 21157, JCM 15390",1,"Nautilia abyssi",60,optimum
+133549,MB-1,"DSM 22087, JCM 15746",1,"Nautilia nitratireducens",55,optimum
+1251,B1801T,"DSM 18237, LMG 17489, NCIMB 13771, Rcp Sm1, NBRC 102428, LMG 19448, KCTC 3851, KCTC 13885, IAM 15257, CIP 106910, JCM 21708",1,"Neobacillus fumarioli",50,optimum
+133927,SgZ-7,"CCTCC AB 2012030, KACC 16700",1,"Neobacillus thermocopriae",50,optimum
+16822,"64-FGQ, 64_FGQ","DSM 23265, VKM B-2603",1,"Neomoorella humiferrea",65,optimum
+10424,MI55-1,"DSM 16512, JCM 12459",1,"Nitratiruptor tergarcus",55,optimum
+140930,3-33-9B,"ATCC BAA-2629, CGMCC 4.7161",1,"Nonomuraea thermotolerans",37-55,optimum
+24525,CLW,"DSM 24423, CGMCC 1.10808, LMG 26245, MCCC 1A06272",0,"Oceanicella actignis",54,optimum
+14319,R1,"DSM 2029, ATCC 27000",1,"Oceanispirochaeta litoralis",65,optimum
+18136,OCT74,"DSM 24906, JCM 15580, LMG 24865",1,"Oceanotoga teriensis",56.5,optimum
+132589,LC2-13A,"DSM 101873, NRRL B-65368, UICC B-42",1,"Paenibacillus cisolokensis",45-50,optimum
+24287,TC22-2b,"DSM 26310, JCM 18657",1,"Paenibacillus thermoaerophilus",52.5,optimum
+23332,DY20341,"DSM 24777, JCM 17873",1,"Palaeococcus pacificus",80,optimum
+1440,S1812,"DSM 12041, ATCC 700356, NBRC 107762",1,"Parageobacillus caldoxylosilyticus",50.0-65.0,optimum
+1438,"M1, R-35644","DSM 9572, LMG 23032",1,"Parageobacillus thermantarcticus",60.0,optimum
+1449,"R-35642, SK-1","DSM 14590, KCTC 0306BP, LMG 23037, CIP 108270",1,"Parageobacillus toebii",60.0,optimum
+159838,AYN2,"MTCC 12749, KCTC 33950, JCM 32596, MTCC 12769",1,"Parageobacillus yumthangensis",60,optimum
+133999,3nP4,"CGMCC 1.8979, JCM 16594",1,"Paranoxybacillus vitaminiphilus",58.5,optimum
+6397,"FAIR-E-180, FAIR-E 180","DSM 18001, CCUG 51290, LMG 23082, CIP 109142, NCIMB 14315, BCRC 17601, JCM 30772, BFE 1652",1,"Pediococcus stilesii",35-48,optimum
+166113,SM250,"VKM B-3274, KCTC 62861",1,"Pelomicrobium methylotrophicum",50,optimum
+515,Ex-H1T,"DSM 14350, OCM 794",1,"Persephonella marina",73,optimum
+158360,SK-Y3,"DSM 103557, ACCC 19952",1,"Petroclostridium xylanilyticum",50,optimum
+141042,ANA,"DSM 105015, NBRC 112621",1,"Petrothermobacter organivorans",55,optimum
+17051,MET-B,"DSM 16923, CCUG 50214",1,"Petrotoga halophila",55,optimum
+17048,,"DSM 14811, CIP 107371, MET met12, MET 12",1,"Petrotoga mexicana",55,optimum
+17648,"EPRHB-8, HB-8","DSM 24425, JCM 17384",1,"Phorcysia thermohydrogeniphila",75,optimum
+134050,"P8, IMER 00624","DSM 111729, KACC 16581, NBRC 108858",1,"Planifilum composti",55,optimum
+16752,H0165,"DSM 44946, ATCC BAA-969, JCM 12507, BCRC 16827",1,"Planifilum fimeticola",59,optimum
+16751,500275,"DSM 44945, ATCC BAA-970, JCM 12508, BCRC 16828",1,"Planifilum fulgidum",62.5,optimum
+134218,LA5,"DSM 45664, CCTCC AA 206002, KCTC 13052",1,"Planifilum yunnanense",65,optimum
+133878,JIR-001,"DSM 119241, JCM 18147, CECT 8074, NBRC 109429, BCC 72032",1,"Polycladomyces abyssicola",57.5,optimum
+140715,,"BCC 50740, NBRC 109332, KSR 13",1,"Polycladomyces subterraneus",50-55,optimum
+158351,BA2-13,"DSM 103060, LMG 29818",1,"Proteiniborus indolifex",35-50,optimum
+159755,GD-2,"NBRC 112472, CGMCC 1.15527",1,"Pseudothauera hydrothermalis",45-50,optimum
+140291,521,"DSM 103086, ATCC TSD-56",1,"Pyrobaculum igneiluti",90,optimum
+132578,"Souchothèque de Bretagne BG1337","DSM 101590, NCB 100",1,"Pyrococcus kukulkanii",105,optimum
+132610,Su06,"DSM 28599, ATCC BAA-2559",1,"Pyrodictium delaneyi",90-92,optimum
+158700,SPSPC-11,"CECT 9012, LMG 29233",1,"Raineya orbicola",50,optimum
+17795,"2037 Souchothèque de Bretagne","DSM 22212, JCM 15944, PRI 2902",1,"Rhodothermus profundi",70,optimum
+2416,HLO8,"DSM 13941, NBRC 100045, JCM 11240",1,"Roseiflexus castenholzii",50.0,optimum
+164246,,"KCCM 43267, JCM 32374, MEBiC 09517",1,"Roseithermus sacchariphilus",55,optimum
+14035,P-1,"DSM 46359, DSM 5868, ATCC 51242, IAM 12072, JCM 2153, VKM Ac-1989, NCIMB 12766, NBRC 14777, IMET 11468, IFO 14777, CIP 106991, BCRC 17324, NCIMB 11766, STI11468",1,"Rubrobacter radiotolerans",45-50,optimum
+134093,LS-293,"ATCC BAA-406, BCRC 17173, JCM 12932",1,"Rubrobacter taiwanensis",60,optimum
+14036,PRD-1,"DSM 9941, IFO 16129, NBRC 16129, NBRC 100952, CIP 105412, JCM 11954",1,"Rubrobacter xylanophilus",60,optimum
+158656,HS-3,"JCM 32116, InaCC Ar80",1,"Saccharolobus caldissimus",85,optimum
+132513,T3,"DSM 46801, CGMCC 4.7206, JCM 33044",1,"Saccharopolyspora thermophila",37-50,optimum
+17797,S4-4,"DSM 21114, CECT 7354",1,"Salisaeta longa",37-46,optimum
+1548,CH9d,"DSM 18087, CCM 7365, CECT 7154, CGMCC 1.6287",1,"Salsuginibacillus kocurii",20-50,optimum
+133011,ZQ18-1,"DSM 28236, CICC 10824",1,"Scopulibacillus daqui",50,optimum
+133981,SgZ-9,"DSM 105452, CCTCC AB 2012109, KACC 16872",1,"Siminovitchia composti",50,optimum
+133982,SgZ-10,"DSM 105453, CCTCC AB 2012110, KACC 16873",1,"Siminovitchia thermophila",50,optimum
+14090,"S 6022","DSM 20745, ATCC 49802",1,"Sphaerobacter thermophilus",55,optimum
+158479,,"DSM 106793, CGMCC 1.15879, SCSIO 07575",1,"Staphylospora marina",55-60,optimum
+4203,P8,"DSM 12710, JCM 10830",1,"Staphylothermus hellenicus",85,optimum
+140590,HS-1,"InaCC Ar79, JCM 31740",1,"Sulfodiicoccus acidiphilus",65-70,optimum
+519,AZ-Fu1,"DSM 15241, OCM 825",1,"Sulfurihydrogenibium azorense",68,optimum
+521,I6628,"DSM 19534, ATCC BAA-1535, OCM 901",1,"Sulfurihydrogenibium kristjanssonii",68,optimum
+520,UZ3-5,"DSM 19533, ATCC BAA-1536, OCM 900",1,"Sulfurihydrogenibium rodmanii",75,optimum
+158817,KD-1,"JCM 32117, InaCC Ar81",1,"Sulfurisphaera javensis",80-85,optimum
+140422,JG42,"DSM 104776, NBRC 112696",1,"Sulfurivermis fontis",42-48,optimum
+11909,MM1,"DSM 17737, JCM 13439",1,"Sulfurivirga caldicuralii",50-55,optimum
+16671,TB8106,"DSM 16706, AS 1.5016, CGMCC 1.5016",1,"Syntrophobacterium sulfatireducens",20-48,optimum
+159905,"38H-Str., 38H-str","DSM 100343, VKM B-2964",1,"Tenuifilum thalassicum",50,optimum
+16798,JL,"DSM 15584, JCM 12098, NBRC 100060",1,"Tepidanaerobacter syntrophicus",45-50,optimum
+132590,MBL-TLP,"DSM 28123, VKM B-2949",1,"Tepidibacillus infernus",50,optimum
+2514,SB91,"DSM 16624, VKM B-2348",1,"Tepidimicrobium ferriphilum",50,optimum
+2515,PML14,"DSM 23310, CGMCC 1.5080, JCM 15035",1,"Tepidimicrobium xylanilyticum",60,optimum
+133882,AT-A2,"LMG 26746, KCTC 23862, BCRC 80391",1,"Tepidimonas fonticaldi",55,optimum
+166324,B18-69,"CGMCC 1.13573, KCTC 62782",1,"Tepidiphilus baoligensis",55,optimum
+6138,4BON,"DSM 15512, CIP 107790",1,"Tepidiphilus succinatimandens",55,optimum
+18043,KW1,"DSM 17372, JCM 13210",1,"Thermaerobacter litoralis",70,optimum
+18040,7p75a,"DSM 12885, JCM 10246, ATCC 700841",1,"Thermaerobacter marianensis",75,optimum
+1498,JW/WZ-YB58,"DSM 17740, ATCC BAA-1258",1,"Thermalkalibacillus uzonensis",51,optimum
+132359,"IA 106, IA106","DSM 26576, JCM 18718",1,"Thermanaeromonas burensis",65,optimum
+11163,I3,"DSM 22891, JCM 16421",1,"Thermasporomyces composti",52.5,optimum
+160363,LA,"DSM 106522, JCM 31826",1,"Thermaurantimonas aggregans",50,optimum
+11787,2204,"DSM 17129, JCM 13258, VKM B-2283",1,"Thermincola carboxydiphila",55,optimum
+16848,39E,"DSM 2355, ATCC 33223",1,"Thermoanaerobacter brockii",65,optimum
+16846,"JW/SL-NZ 826","DSM 17917, ATCC 700320",1,"Thermoanaerobacter sulfurigignens",65,optimum
+23330,DTU01,"DSM 25963, CECT 8142, KCTC 4529, VKM B-2752",1,"Thermoanaerobacter thermocopriae",70,optimum
+16847,JW/IW-010,"DSM 18761, ATCC BAA-1464",1,"Thermoanaerobacter uzonensis",61,optimum
+18062,761-119,"DSM 16487, VKM B-2363",1,"Thermoanaerobacterium aciditolerans",55,optimum
+18051,LX-11,"DSM 7097",1,"Thermoanaerobacterium xylanolyticum",60,optimum
+24773,MP-01,"DSM 24856, JCM 18256",1,"Thermoanaerobaculum aquaticum",60,optimum
+11666,KWC4,"DSM 18247, JCM 13945",1,"Thermobacillus composti",50,optimum
+11256,"190 Th, T-322, 190Th, A-0263","DSM 43792, ATCC 27730, CUB 1000, IFO 14071, JCM 3263, NBRC 14071, NCIB 11185, VKM Ac-1952, NRRL B-8184, NCIMB 11185, MTCC 1754, KCTC 9052, IMSNU 22189, HAMBI 483, HAMBI 1548, CIP 105594, CECT 3320, BCRC 12532, CCRC 12532",1,"Thermobifida fusca",50,optimum
+16632,,"DSM 45615, CCTCC AA 2011013, YIM 77521, JCM 17698",1,"Thermocatellispora tengchongensis",47.5,optimum
+2854,,"DSM 19027, NBRC 102590, EBR 596",1,"Thermoclostridium caenicola",60,optimum
+133646,Bio-pl-0405IT2,"CSUR P577, JCM 16307, BCC 3069",1,"Thermococcus prieurii",80,optimum
+525,CR11,"DSM 19557, ATCC BAA-1533",1,"Thermocrinis minervae",75,optimum
+13496,CHB-77,"DSM 44070, ATCC 51797, IFO 15805, NBRC 15805, NCIMB 13402, JCM 9705, IMSNU 21252",1,"Thermocrispum agreste",50,optimum
+16890,"AT1325, T1","DSM 21156, JCM 15391",1,"Thermodesulfatator atlanticus",67.5,optimum
+132647,S606,"DSM 101864, MCCC 1A01871",1,"Thermodesulfatator autotrophicus",65.0-70.0,optimum
+16889,"CIR 29812","DSM 15286, JCM 11887",1,"Thermodesulfatator indicus",70,optimum
+133068,SF97,"DSM 102936, VKM B-2961",1,"Thermodesulfitimonas autotrophica",65,optimum
+140262,3127-1,"DSM 102892, VKM B-3043",1,"Thermodesulfobium acidiphilum",54,optimum
+10540,TGE-P1,"DSM 17283, JCM 13213",1,"Thermodesulfovibrio aggregans",60,optimum
+10541,TDV,"DSM 17215, JCM 13216",1,"Thermodesulfovibrio thiophilus",55,optimum
+140665,JAD2,"JCM 19131, CCTCC AB 2014030",1,"Thermoflexus hugenholtzii",72.5-75,optimum
+166501,A3-2,"NBRC 113122, CGMCC 1.13887",1,"Thermogemmatispora argillosa",60-65,optimum
+166502,A1-2,"NBRC 113123, CGMCC 1.13886",1,"Thermogemmatispora aurantia",60-65,optimum
+24745,PM5,"DSM 45816, ATCC BAA-2534",1,"Thermogemmatispora carboxidivorans",55,optimum
+140666,"ONI-1, ON1-1","DSM 117903, KCTC 19768, JCM 16817, NBRC 111776",1,"Thermogemmatispora onikobensis",60-65,optimum
+132428,1633,"DSM 22663, VKM B-2946",1,"Thermogladius calderae",84,optimum
+23770,E265,"DSM 24979, NCIMB 14850",1,"Thermolongibacillus altinsuensis",55,optimum
+23771,E173a,"DSM 24978, NCIMB 14849",1,"Thermolongibacillus kozakliensis",60,optimum
+157686,3-22-3,"DSM 46802, CGMCC 4.7155, ATCC BAA-2627",1,"Thermomonospora catenispora",45-60,optimum
+17817,HS1,"DSM 19012, CGMCCC 1.5071",1,"Thermophagus xiamenensis",50,optimum
+17167,Nor1,"DSM 14886, VKM B-2281",1,"Thermosinus carboxydivorans",60,optimum
+17205,AeG,"DSM 23256, JCM 15556, KCTC 5668",1,"Thermosinus thermophilus",55,optimum
+17057,DV1140,"DSM 15807, CIP 108053",1,"Thermosipho atlanticus",60,optimum
+4205,M11TL,"DSM 11486",1,"Thermosphaera aggregans",85,optimum
+133585,SK20-1,"JCM 16142, ATCC BAA-1881, NBRC 105916",1,"Thermosporothrix hazakensis",50,optimum
+140842,F4,"NBRC 111777, BCCM/LMG 29329",1,"Thermosporothrix narukonensis",50,optimum
+16920,"no. 577, CUB580","DSM 43794, ATCC 43196, CUB 580, IFO 12465, IMRU N 2900, JCM 6244, NBRC 12465, NCIB 10212, IFO 16096, IMET 9529, IMSNU 22188, INMI 577, KACC 20094, KCTC 9242, NBRC 16096, NCIMB 10212, NRRL B-16983, IMET 09529, STI09529",1,"Thermostaphylospora chromogena",50,optimum
+158325,3-12X,"DSM 46781, CGMCC 4.7160",1,"Thermostaphylospora grisealba",45-55,optimum
+140938,SVX8,"JCM 19992, VKM B-2881",1,"Thermostilla marina",55,optimum
+18094,ABI70S6,"DSM 17441, JCM 13301, NBRC 103674",1,"Thermosulfidibacter takaii",70,optimum
+16897,S95,"DSM 24515, VKM B-2683",1,"Thermosulfurimonas dismutans",74,optimum
+133732,L-60,"CGMCC 1.5161, JCM 17260",1,"Thermosyntropha tengcongensis",60,optimum
+133444,B2-1,"DSM 21119, KCTC 5625, JCM 15105",1,"Thermotalea metallivorans",55,optimum
+17068,RKU-1,"DSM 13995, JCM 10881, ATCC BAA-488",1,"Thermotoga petrophila",80,optimum
+18064,R270,"DSM 21133, KCTC 5616",1,"Thermovenabulum gondwanense",65,optimum
+17646,HB-1,"DSM 15698, JCM 12110",1,"Thermovibrio ammonificans",75,optimum
+17776,Cas60314,"DSM 17291, ATCC BAA-1197",1,"Thermovirga lienii",58,optimum
+133484,TH92,"CGMCC 1.6992, JCM 15153",1,"Thermus arciformis",70,optimum
+140694,,"NBRC 112415, CCTCC AB 2016305, YIM 73026",1,"Thermus caldifontis",60,optimum
+16733,K-39,"DSM 21686, JCM 19902, NCAIM B 02340",1,"Thermus composti",67.5,optimum
+16732,,"DSM 21543, JCM 19901, PRI 3838, ATCC BAA-1677",1,"Thermus islandicus",65,optimum
+132082,"CP B.2, CP.B2","DSM 18763, JCM 14244",1,"Venenivibrio stagnispumantis",70,optimum
+1402,BR,"DSM 14931, JCM 12998",1,"Vulcanibacillus modesticaldus",55.0,optimum

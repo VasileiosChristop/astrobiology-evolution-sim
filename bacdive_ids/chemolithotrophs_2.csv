@@ -1,0 +1,109 @@
+"The number of entries per field is limited to 10 for this overview. If you want the whole information you can use the API or the ""Download selection"" menu on the Webpage."
+"When using BacDive for research please cite our paper https://doi.org/10.1093/nar/gkae959"
+
+ID,designation_header,strain_number_header,is_type_strain_header,species,ordo
+16643,,"DSM 3772, JCM 9191, LEI 10",1,"Acidianus ambivalens",Sulfolobales
+16640,,"DSM 1651, IFO 15269, NBRC 15269",1,"Acidianus brierleyi",Sulfolobales
+16641,Sp3a/1,"DSM 6334",0,"Acidianus brierleyi",Sulfolobales
+130738,,"DSM 29038, ALE 1",0,"Acidianus copahuensis",Sulfolobales
+131324,RZ1,"DSM 29099, JCM 30227",0,"Acidianus copahuensis",Sulfolobales
+16642,So4a,"DSM 3191, NBRC 106462, JCM 8955, IFO 15270, NBRC 15270",1,"Acidianus infernus",Sulfolobales
+16644,JP7,"DSM 18786, JCM 13667",1,"Acidianus sulfidivorans",Sulfolobales
+175962,S30A2,"KCTC 72580, CGMCC 1.17059",1,"Acidithiobacillus acidisediminis",Acidithiobacillales
+128,,"DSM 14366, ATCC 35403",1,"Acidithiobacillus albertensis",Acidithiobacillales
+126,KU,"DSM 8584, ATCC 51756",1,"Acidithiobacillus caldus",Acidithiobacillales
+127,C-SH12,"DSM 9466",0,"Acidithiobacillus caldus",Acidithiobacillales
+160797,MG,"DSM 107098, JCM 33084",1,"Acidithiobacillus ferrianus",Acidithiobacillales
+130138,11Fe,"DSM 29468, ATCC 33020, JCM 18981",1,"Acidithiobacillus ferridurans",Acidithiobacillales
+132357,M20,"DSM 100412, JCM 30830",1,"Acidithiobacillus ferriphilus",Acidithiobacillales
+129,NO-37,"DSM 22755, JCM 15606",1,"Acidithiobacillus ferrivorans",Acidithiobacillales
+119,SS3,"DSM 17398",0,"Acidithiobacillus ferrivorans",Acidithiobacillales
+118,TM,"DSM 14882, ATCC 23270, NCIMB 8455",1,"Acidithiobacillus ferrooxidans",Acidithiobacillales
+111,,"DSM 583",0,"Acidithiobacillus ferrooxidans",Acidithiobacillales
+112,,"DSM 584",0,"Acidithiobacillus ferrooxidans",Acidithiobacillales
+113,,"DSM 585",0,"Acidithiobacillus ferrooxidans",Acidithiobacillales
+114,F221,"DSM 1927",0,"Acidithiobacillus ferrooxidans",Acidithiobacillales
+115,N-Fe3,"DSM 9464",0,"Acidithiobacillus ferrooxidans",Acidithiobacillales
+116,NFe-4,"DSM 9465",0,"Acidithiobacillus ferrooxidans",Acidithiobacillales
+117,Tf18,"DSM 11477",0,"Acidithiobacillus ferrooxidans",Acidithiobacillales
+120,SP5/1,"DSM 24419, JCM 39165",0,"Acidithiobacillus ferrooxidans",Acidithiobacillales
+130137,R1,"DSM 29444",0,"Acidithiobacillus ferrooxidans",Acidithiobacillales
+162005,,"JCM 17309",0,"Acidithiobacillus ferrooxidans",Acidithiobacillales
+164860,,"NCIMB 9490, BCRC 13033, ATCC 19859, JCM 3863",0,"Acidithiobacillus ferrooxidans",Acidithiobacillales
+164861,,"JCM 3865",0,"Acidithiobacillus ferrooxidans",Acidithiobacillales
+165617,,"JCM 7812",0,"Acidithiobacillus ferrooxidans",Acidithiobacillales
+130,HV2/2,"DSM 24413",0,"Acidithiobacillus sp.",Acidithiobacillales
+180081,SH,"DSM 111795, NBRC 101132",0,"Acidithiobacillus sp.",Acidithiobacillales
+159192,CJ-2,"DSM 105150, KCTC 4683",1,"Acidithiobacillus sulfuriphilus",Acidithiobacillales
+125,3/TA,"DSM 14887, ATCC 19377, JCM 3867, NCIMB 8343, IAM 12134, CIP 104597",1,"Acidithiobacillus thiooxidans",Acidithiobacillales
+121,,"DSM 504, ATCC 8085, IFO 12544, NBRC 12544, NCIMB 9112, IAM 12133, JCM 3866",0,"Acidithiobacillus thiooxidans",Acidithiobacillales
+122,GP5,"DSM 622",0,"Acidithiobacillus thiooxidans",Acidithiobacillales
+123,B-S2,"DSM 9463",0,"Acidithiobacillus thiooxidans",Acidithiobacillales
+124,Tth04,"DSM 11478",0,"Acidithiobacillus thiooxidans",Acidithiobacillales
+132685,CLST,"DSM 103717",0,"Acidithiobacillus thiooxidans",Acidithiobacillales
+137426,,"CIP 104766, ATCC 19703, NCIMB 8345",0,"Acidithiobacillus thiooxidans",Acidithiobacillales
+164862,,"ATCC 15494, JCM 3868",0,"Acidithiobacillus thiooxidans",Acidithiobacillales
+165618,,"JCM 7813",0,"Acidithiobacillus thiooxidans",Acidithiobacillales
+165619,,"JCM 7814",0,"Acidithiobacillus thiooxidans",Acidithiobacillales
+508,Kol5a,"DSM 6858, JCM 9492",1,"Aquifex pyrophilus",Aquificales
+23384,ISS1/1,"DSM 12045",0,"Aquifex sp.",Aquificales
+509,ISBSK3,"DSM 16510, ATCC BAA-821, JCM 12173",1,"Hydrogenivirga caldilitoris",Aquificales
+510,"12-2, LS12-2","DSM 17378, JCM 13302",1,"Hydrogenivirga okinawensis",Aquificales
+23385,IS7,"DSM 12047",0,"Hydrogenivirga sp.",Aquificales
+165556,,"JCM 7554",0,"Hydrogenobacter halophilus",Aquificales
+511,Z-829,"DSM 2913, INMI Z-829, JCM 8158, ATCC BAA-479",1,"Hydrogenobacter hydrogenophilus",Aquificales
+162066,,"JCM 17650",0,"Hydrogenobacter sp.",Aquificales
+160993,,"NBRC 16485, IFO 16485, JCM 10560",1,"Hydrogenobacter subterraneus",Aquificales
+512,TK-6,"DSM 6534, IAM 12695, JCM 7687, NBRC 102181",1,"Hydrogenobacter thermophilus",Aquificales
+513,3H-1,"DSM 11251, JCM 8795, ATCC BAA-480",1,"Hydrogenobaculum acidophilum",Aquificales
+514,VM1,"DSM 12046, JCM 10974, ATCC BAA-483",1,"Hydrogenothermus marinus",Aquificales
+161630,,"CGMCC 1.7082, JCM 15769",1,"Metallosphaera cuprina",Sulfolobales
+16646,HO1-1,"DSM 7519, JCM 8857, ATCC 51241, IAM 14250",1,"Metallosphaera hakonensis",Sulfolobales
+169768,J1,"DSM 112778, JCM 34702",1,"Metallosphaera javensis",Sulfolobales
+16645,TH2,"DSM 5348, ATCC 51363",1,"Metallosphaera sedula",Sulfolobales
+16647,,"DSM 10039, Ron 12/II",0,"Metallosphaera sedula",Sulfolobales
+162678,,"JCM 19967",0,"Metallosphaera sedula",Sulfolobales
+165990,,"JCM 9064, IFO 15160, NBRC 15160",0,"Metallosphaera sedula",Sulfolobales
+168227,Ric-A,"NBRC 109472, CGMCC 1.12287",1,"Metallosphaera tengchongensis",Sulfolobales
+176456,T-2,"DSM 116324, JCM 35475",1,"Pampinifervens diazotrophicum",Aquificales
+180748,T-8,"CGMCC 1.5214, JCM 33569",1,"Pampinifervens florentissimum",Aquificales
+164712,MO1340,"UBOCG M-3359, JCM 34026, UBOCC M-3359",1,"Persephonella atlantica",Aquificales
+179824,Ex-H2,"DSM 14351, OCM 795",1,"Persephonella guaymasensis",Aquificales
+517,29W,"DSM 15103, JCM 11663",1,"Persephonella hydrogeniphila",Aquificales
+515,Ex-H1T,"DSM 14350, OCM 794",1,"Persephonella marina",Aquificales
+158656,HS-3,"JCM 32116, InaCC Ar80",1,"Saccharolobus caldissimus",Sulfolobales
+16654,B12,"DSM 5389, ATCC 51178, JCM 8931, IFO 15437, NBRC 15437",1,"Saccharolobus shibatae",Sulfolobales
+16650,P1,"DSM 1616, ATCC 35091, JCM 8930, IFO 15158, IFO 15331, NBRC 15158, NBRC 15331",1,"Saccharolobus solfataricus",Sulfolobales
+16651,P2,"DSM 1617, JCM 11322, ATCC 35092",0,"Saccharolobus solfataricus",Sulfolobales
+16652,"P1, P1-G","DSM 5354",0,"Saccharolobus solfataricus",Sulfolobales
+16653,MT-4,"DSM 5833",0,"Saccharolobus solfataricus",Sulfolobales
+163905,,"JCM 30930",0,"Saccharolobus solfataricus",Sulfolobales
+16648,FC6,"DSM 6296, JCM 9021",1,"Stygiolobus azoricus",Sulfolobales
+170229,KN-1,"JCM 34622, KCTC 4293",1,"Stygiolobus caldivivus",Sulfolobales
+140590,HS-1,"InaCC Ar79, JCM 31740",1,"Sulfodiicoccus acidiphilus",Sulfolobales
+16649,98-3,"DSM 639, ATCC 33909, NCIMB 11770, JCM 8929, IFO 15157, NBRC 15157",1,"Sulfolobus acidocaldarius",Sulfolobales
+165989,,"JCM 9063, IFO 15159, NBRC 15159",0,"Sulfolobus acidocaldarius",Sulfolobales
+16655,,"DSM 6482, Kra 23, JCM 9184, NBRC 15436, IFO 15436",1,"Sulfuracidifex metallicus",Sulfolobales
+159028,IC-006,"DSM 104736, JCM 16833",1,"Sulfuracidifex tepidarius",Sulfolobales
+161876,,"JCM 16834",0,"Sulfuracidifex tepidarius",Sulfolobales
+519,AZ-Fu1,"DSM 15241, OCM 825",1,"Sulfurihydrogenibium azorense",Aquificales
+521,I6628,"DSM 19534, ATCC BAA-1535, OCM 901",1,"Sulfurihydrogenibium kristjanssonii",Aquificales
+520,UZ3-5,"DSM 19533, ATCC BAA-1536, OCM 900",1,"Sulfurihydrogenibium rodmanii",Aquificales
+518,,"DSM 15120, ATCC BAA-562, JCM 11477, HGMK 1",1,"Sulfurihydrogenibium subterraneum",Aquificales
+161262,,"OCM 840, JCM 12773",1,"Sulfurihydrogenibium yellowstonense",Aquificales
+158817,KD-1,"JCM 32117, InaCC Ar81",1,"Sulfurisphaera javensis",Sulfolobales
+16639,TA-1,"DSM 12421, IFO 15161, JCM 9065, NBRC 15161",1,"Sulfurisphaera ohwakuensis",Sulfolobales
+161496,,"JCM 14567",0,"Sulfurisphaera sp.",Sulfolobales
+161497,,"JCM 14569",0,"Sulfurisphaera sp.",Sulfolobales
+161498,,"NBRC 100955, JCM 14570",0,"Sulfurisphaera sp.",Sulfolobales
+161499,,"NBRC 100956, JCM 14571",0,"Sulfurisphaera sp.",Sulfolobales
+161500,,"NBRC 100957, JCM 14572",0,"Sulfurisphaera sp.",Sulfolobales
+16656,7,"DSM 16993, JCM 10545, NBRC 100140, BCRC AR10039",1,"Sulfurisphaera tokodaii",Sulfolobales
+132526,wk12,"DSM 101799, NBRC 111508",1,"Thermithiobacillus plumbiphilus",Acidithiobacillales
+16736,,"DSM 3134, ATCC 43215",1,"Thermithiobacillus tepidarius",Acidithiobacillales
+524,"HI 11/12","DSM 14484, JCM 11386",1,"Thermocrinis albus",Aquificales
+522,"OC 1/4","DSM 12173",0,"Thermocrinis albus",Aquificales
+132294,,"DSM 27162, JCM 19133, GBS 1",1,"Thermocrinis jamiesonii",Aquificales
+525,CR11,"DSM 19557, ATCC BAA-1533",1,"Thermocrinis minervae",Aquificales
+523,"OC 14/7/2, OC 1/4","DSM 23557",1,"Thermocrinis ruber",Aquificales
+132082,"CP B.2, CP.B2","DSM 18763, JCM 14244",1,"Venenivibrio stagnispumantis",Aquificales

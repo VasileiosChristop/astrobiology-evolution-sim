@@ -1,57 +1,95 @@
-# Astrobiology Evolutionary Simulator
+# Astrobiology Evolutionary Simulator (v2.1)
 
-A hybrid computational astrobiology tool in Python that combines **Machine Learning** (trained on terrestrial extremophiles) with an **Evolutionary Genetic Algorithm** to model potential microbial and macroscopic life across planetary environments.
+A hybrid Machine Learning and Evolutionary Ecology framework for modeling microbial habitability, primary productivity, and two-guild ecosystem co-evolution across planetary and icy-moon environments.
+
+---
 
 ## Overview
 
-Given a planet's environmental parameters, the pipeline answers three questions:
-1. **Can water-based life survive here?** (Thermodynamic & water-activity filtering)
-2. **Which metabolism is most probable?** (Random Forest classification trained on extremophile data)
-3. **What physical traits would evolve?** (Genetic algorithm governed by physical and ecological trade-offs)
+Rather than relying on purely heuristic habitability indices, this simulator grounds metabolic suitability in empirical microbiology (**732 validated extremophile strains** curated from the DSMZ BacDive database and peer-reviewed literature) and couples it to a resource-limited, two-guild Genetic Algorithm (GA).
 
-## Methodology
+### Pipeline Architecture
 
-### 1. Metabolism Prediction (Machine Learning)
-* **Model:** `RandomForestClassifier` (`scikit-learn`) trained on `extremophiles.csv` (112 curated terrestrial extremophile and microbial species across 6 metabolic classes).
-* **Features:** Temperature (K), pH, Pressure (atm), and Oxygen availability.
-* **Evaluation:** Evaluated using 5-fold cross-validation (~44.7% ± 7.9% accuracy vs. 25.0% majority-class baseline, reflecting the natural overlap of metabolisms in habitable environments).
-* **Extrapolation Detection:** Automatically flags planetary parameters that fall outside the training data range.
+1. **Curated Empirical Dataset (`extremophiles_v2.csv`)**
+   - **732 strains** across 6 metabolic classes (`heterotroph_aerobic`: 397, `heterotroph_anaerobic`: 175, `chemo_aerobic`: 45, `methanogen`: 40, `chemo_anaerobic`: 39, `photosynthetic`: 36), built from 625 BacDive isolates merged (deduplicated) with 107 literature records.
+   - **0.0% missingness** in core physiological features (`temperature_K`, `pH`, `pressure_atm`, `oxygen`, `metabolism`) with taxonomic QC (e.g., reclassifying non-phototrophic *Chromatiaceae* genera such as *Rheinheimera* and *Alishewanella*).
+   - Empirical class-specific physiological envelopes (`T`, `pH`, `salinity`) derived directly from BacDive growth ranges.
 
-### 2. Physical & Ecological Constraints
-* **Liquid Water & Water Activity ($a_w$):** Filters out frozen, supercritical, or sub-triple-point worlds, as well as environments below the terrestrial water activity limit ($a_w < 0.585$, such as Venus's sulfuric acid clouds at $a_w = 0.004$).
-* **Medium (`land`, `ocean`, `atmosphere`):** Enforces realistic locomotion and structural physics (buoyancy in oceans, gravity/skeleton constraints on land, aerosol/flight constraints in atmospheres).
-* **Trophic Pyramid (Primary Productivity):** Scales heterotroph energy availability by the planet's primary productivity (light + chemical energy) and trophic transfer efficiency, preventing unrealistic apex predators in energy-poor dark oceans.
+2. **Two-Stage Random Forest & Physical Energy Gating**
+   - **Stage 1 (Diagnostic, 6 classes, n = 732):** Leak-free `Pipeline(SimpleImputer, RandomForestClassifier(class_weight="balanced"))` trained on `temperature_K`, `pH`, `oxygen`, and `salinity_pct` (Stratified 5-Fold CV: **Accuracy = 0.754 ± 0.055**, **Macro-F1 = 0.536 ± 0.097**, **Weighted-F1 = 0.761 ± 0.047**). Source-bias ablation confirmed that dropping `pressure_atm` slightly improves generalization while `salinity_pct` adds +0.039 Macro-F1; pressure is retained exclusively in the GA's barophilic/physical model.
+   - **Stage 2 (Primary Producers, 4 classes, n = 160):** Dedicated balanced classifier over autotrophic guilds (`chemo_aerobic`, `chemo_anaerobic`, `methanogen`, `photosynthetic`; Stratified 5-Fold CV: **Accuracy = 0.613 ± 0.057**, **Macro-F1 = 0.588 ± 0.064**) so heterotroph prevalence does not suppress primary production.
+   - **Physical Energy Gating:** Producer probabilities are gated by actual planetary light, redox/chemical energy, and oxygen compatibility (e.g., strictly zeroing photosynthesis in dark subsurface oceans).
 
-### 3. Evolutionary Simulation (Genetic Algorithm)
-For viable worlds, a population of organisms evolves over hundreds of generations via selection, crossover, and mutation. The `fitness()` function balances energy gain against metabolic and structural costs (gravity, radiation, thermal/pH/pressure optima).
+3. **Linked Two-Guild Genetic Algorithm (`astrobio_evolution_v2_1.py`)**
+   - **Guild 1 (Primary Producers)** and **Guild 2 (Consumers/Decomposers)** co-evolve under **Lindeman trophic efficiency (~12%)**, ensuring heterotrophs can only persist where primary production exceeds their metabolic ceiling.
+   - **Resource-Limited r/K Selection:** Saturating energy uptake vs. maintenance cost prevents metabolic-rate saturation in oligotrophic worlds.
+   - **Spatial Microhabitats (`exposed_pelagic`, `benthic_biofilm`, `endolithic_subsurface`):** Enforces realistic trade-offs between light access, chemical gradients, UV radiation shielding, locomotion, and allometric size limits.
+   - **Dormancy & Sporulation (`dormancy_investment`):** Buffers intermittent environmental variability (`env_variability`) at the expense of active growth time, without ever bypassing permanent liquid-water or water-activity (`a_w`) limits.
+   - **Trophic Feedback:** Viable grazing pressure from Guild 2 selects for structural defense (`skeleton`/cell-wall investment) in Guild 1.
 
-## Sample Results
+---
 
-| Environment | Status | ML Top Metabolism | Evolved Phenotype Summary |
+## Key Results (v2.1)
+
+| World | Guild 1 (Primary Producer) | Guild 2 (Consumer / Decomposer) | Key Emergent Ecology |
 | :--- | :--- | :--- | :--- |
-| **Earth (Surface)** | Viable (fitness 1.36) | Aerobic Heterotroph | 2.1 m, rigid reinforced structure, radiation-shielding pigments, large eyes |
-| **Earth (Ocean)** | Viable (fitness 0.74) | Photosynthetic | 10.0 m, soft flexible body, swimming, minimal radiation shielding |
-| **Enceladus (Ocean)** | Viable (fitness 0.21) | Anaerobic Heterotroph | 221 µm, soft swimming microorganism, no eyes (chemical/pressure senses), pH 9.0, ~50 atm |
-| **Venus (Clouds, 55 km)** | Not Viable | Anaerobic Chemo/Heterotroph | Rejected — limiting factor: water activity ($a_w = 0.004$) |
-| **Venus / Mars / Titan (Surface)** | Not Viable | — | Rejected — limiting factors: liquid water & water activity |
+| **Earth Ocean** | `photosynthetic` (fitness `0.250`, exposed) | `heterotroph_aerobic` (fitness `0.137`, benthic) | Full 2-level ecosystem; high grazing drives producer defense |
+| **Earth Surface** | `photosynthetic` (fitness `0.165`, exposed) | `heterotroph_aerobic` (fitness `0.055`, benthic) | Full 2-level ecosystem; UV shielding (`0.31`) & dormancy (`0.37`) |
+| **Enceladus Vent** | `chemo_anaerobic` (fitness `0.071`, benthic) | *Not viable* (energy limited) | Active hydrothermal chemosynthesis with moderate dormancy (`0.10`) |
+| **Enceladus Ocean** | `methanogen` (fitness `0.063`, benthic) | *Not viable* (energy / pressure limited) | Cold oligotrophic K-strategist (`rate 0.85`, `dormancy 0.00`) |
+| **Europa Ocean** | *Not viable* (`0.011`, temperature limited) | *Not viable* | Cold bulk ocean below empirical autotroph thermal threshold |
+| **Venus / Mars / Titan / TRAPPIST-1e** | *Not viable* (`0.000`) | *Not viable* (`0.000`) | Strictly excluded by liquid-water & water-activity (`a_w`) limits |
+
+### Visualizations
+
+![Two-Guild Ecosystems](results_v2_1/ecosystem_guilds_v2_1.png)
+
+![Gated Primary Producer Probabilities](results_v2_1/planet_producer_probabilities_v2_1.png)
+
+![Evolved Physiological Niches](results_v2_1/evolved_niches_v2_1.png)
+
+![4-Class Producer Confusion Matrix](results_v2_1/confusion_matrix_producers_v2_1.png)
+
+![Feature Importance and Ablation](results_v2_1/model_diagnostics_v2_1.png)
+
+---
+
+## Repository Structure
+
+```text
+astrobiology-evolution-sim/
+├── astrobio_evolution_v2_1.py        # Two-stage ML + two-guild GA simulator (v2.1)
+├── planets_v2_1.csv                  # Planetary & icy-moon environmental parameters (10 worlds)
+├── extremophiles_v2.csv              # Curated 732-strain microbial physiology dataset
+├── build_dataset_v2.py               # Reproducible dataset cleaning & merging pipeline
+├── bacdive_extremophiles_v2_full.csv # Raw BacDive API export (1,535 strains)
+├── extremophiles.csv                 # Original v1.0 literature dataset (112 strains)
+├── bacdive_ids/                      # Source BacDive strain ID exports
+└── results_v2_1/                     # Generated CSV outputs and diagnostic figures
+```
+
+---
 
 ## Quick Start
 
-### Requirements
-* Python 3.9+
-* `numpy`, `pandas`, `scikit-learn`
+Requires Python 3.9+ with `numpy`, `pandas`, `scikit-learn`, and `matplotlib`.
 
-### Run the Simulation
 ```bash
-pip install numpy pandas scikit-learn
-python astrobio_evolution.py
-```
-## Project Structure
-* `astrobio_evolution.py` — Main pipeline (ML training, cross-validation, physical filters, genetic algorithm).
-* `extremophiles.csv` — Curated prototype dataset of 112 extremophile/microbial species.
-* `planets.csv` — Planetary and moon environmental profiles.
+# Run the full v2.1 ML + evolutionary simulation pipeline
+python astrobio_evolution_v2_1.py
 
-## Limitations & Future Work
-This project is a **proof-of-concept (v1.0)** built for exploratory modeling:
-* Replace the curated prototype dataset with large peer-reviewed microbial trait databases (e.g., **BacDive** or **Madin et al., 2020**).
-* Incorporate parameter uncertainty via Monte Carlo simulations using **NASA Exoplanet Archive** ranges.
+# (Optional) Rebuild extremophiles_v2.csv from raw BacDive + v1.0 literature sources
+python build_dataset_v2.py
+```
+
+Outputs and figures are saved automatically to `results_v2_1/`.
+
+---
+
+## Roadmap
+
+- **v2.2 (Planned):** Resource Partitioning & Fitness Sharing to break Gause competitive exclusion and allow multi-species adaptive radiation within single planetary niches.
+
+## License
+
+MIT License — see `LICENSE` for details.

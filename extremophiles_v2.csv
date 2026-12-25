@@ -1,0 +1,733 @@
+species,temperature_K,pH,pressure_atm,oxygen,metabolism,salinity_pct,bacdive_id,domain,extremophile_category,T_min,T_max,T_opt,pH_min,pH_max,pH_opt,salinity_min,salinity_max,salinity_opt,salinity_opt_clean,oxygen_tolerance,source
+Lentibacillus_halodurans,303.15,7.25,1.0,1.0,heterotroph_aerobic,10.0,1364,Bacteria,halophiles,22.0,45.0,30.0,6.0,9.0,7.25,5.0,30.0,10.0,10.0,aerobe,bacdive
+Halolactibacillus_miurensis,311.65,9.5,1.0,1.0,heterotroph_aerobic,2.75,1358,Bacteria,alkaliphiles; halophiles,5.0,45.0,38.5,6.0,10.0,9.5,0.0,25.5,2.75,2.75,microaerophile,bacdive
+Halobacillus_salsuginis,303.15,7.5,1.0,1.0,heterotroph_aerobic,7.5,1356,Bacteria,halophiles,10.0,45.0,30.0,6.0,10.0,7.5,1.0,23.0,7.5,7.5,aerobe,bacdive
+Halobacillus_dabanensis,308.15,7.5,1.0,0.0,heterotroph_anaerobic,10.0,1348,Bacteria,halophiles,15.0,50.0,35.0,5.0,11.0,7.5,0.5,25.0,10.0,10.0,facultative anaerobe,bacdive
+Bacillus_siamensis,310.15,6.5,1.0,1.0,heterotroph_aerobic,7.0,1302,Bacteria,halophiles,4.0,55.0,37.0,4.5,9.0,6.5,0.0,14.0,,7.0,aerobe; facultative anaerobe,bacdive
+Alkalihalophilus_marmarensis,308.15,10.0,1.0,1.0,heterotroph_aerobic,2.5,1300,Bacteria,alkaliphiles; halophiles,15.0,45.0,35.0,8.0,12.5,10.0,0.0,12.0,2.5,2.5,aerobe,bacdive
+Bacillus_chungangensis,303.15,7.0,1.0,1.0,heterotroph_aerobic,5.0,1299,Bacteria,halophiles,4.0,45.0,30.0,4.5,9.0,7.0,0.0,15.0,5.0,5.0,aerobe,bacdive
+Fictibacillus_solisalsi,311.65,8.5,1.0,0.0,heterotroph_anaerobic,7.5,1285,Bacteria,halophiles,15.0,53.0,38.5,5.0,13.0,8.5,0.0,15.0,7.5,7.5,facultative anaerobe,bacdive
+Litchfieldia_alkalitelluris,303.15,9.25,1.0,1.0,heterotroph_aerobic,0.5,1282,Bacteria,alkaliphiles,15.0,40.0,30.0,7.0,11.0,9.25,0.0,4.0,0.5,0.5,aerobe; facultative anaerobe,bacdive
+Halalkalibacter_akibai,310.15,9.5,1.0,1.0,heterotroph_aerobic,4.5,1261,Bacteria,alkaliphiles,20.0,45.0,37.0,8.0,10.0,9.5,0.0,9.0,4.5,4.5,aerobe; facultative anaerobe,bacdive
+Bacillus_alveayuensis,328.15,7.25,1.0,1.0,heterotroph_aerobic,3.0,1260,Bacteria,thermophiles,40.0,65.0,55.0,6.5,9.0,7.25,3.0,4.0,3.0,3.0,aerobe,bacdive
+Neobacillus_fumarioli,323.15,5.5,1.0,1.0,heterotroph_aerobic,,1251,Bacteria,thermophiles,25.0,55.0,50.0,4.0,6.5,5.5,,,,,aerobe,bacdive
+Evansella_cellulosilytica,310.15,9.5,1.0,1.0,heterotroph_aerobic,7.5,1242,Bacteria,alkaliphiles; halophiles,20.0,40.0,37.0,8.0,10.0,9.5,0.0,13.0,7.5,7.5,aerobe,bacdive
+Alkalihalobacillus_hemicellulosilyticus,310.15,10.0,1.0,1.0,heterotroph_aerobic,7.5,1241,Bacteria,alkaliphiles; halophiles,10.0,40.0,37.0,8.0,11.0,10.0,0.0,13.0,7.5,7.5,aerobe,bacdive
+Halalkalibacter_wakoensis,310.15,9.5,1.0,1.0,heterotroph_aerobic,5.0,1240,Bacteria,alkaliphiles,10.0,40.0,37.0,8.0,10.0,9.5,0.0,10.0,5.0,5.0,aerobe,bacdive
+Metabacillus_herbersteinensis,289.15,9.5,1.0,1.0,heterotroph_aerobic,2.5,1232,Bacteria,alkaliphiles,4.0,30.0,16.0,7.0,12.0,9.5,0.0,5.0,2.5,2.5,aerobe,bacdive
+Pseudalkalibacillus_hwajinpoensis,305.65,7.8,1.0,0.0,heterotroph_anaerobic,1.2,1229,Bacteria,halophiles,28.0,37.0,32.5,7.0,8.4,7.8,1.2,30.0,1.2,1.2,anaerobe,bacdive
+Pseudalkalibacillus_hwajinpoensis,305.65,6.5,1.0,1.0,heterotroph_aerobic,3.5,1226,Bacteria,halophiles,10.0,40.0,32.5,5.0,7.0,6.5,0.1,19.0,3.5,3.5,aerobe,bacdive
+Heyndrickxia_acidicola,303.15,5.25,1.0,1.0,heterotroph_aerobic,2.0,1207,Bacteria,acidophiles,15.0,45.0,30.0,3.5,7.0,5.25,2.0,2.0,2.0,2.0,aerobe; facultative anaerobe,bacdive
+Bacillus_horti,300.65,9.0,1.0,1.0,heterotroph_aerobic,7.0,1154,Bacteria,alkaliphiles; halophiles,15.0,40.0,,7.0,10.0,9.0,3.0,11.0,,7.0,aerobe,bacdive
+Bacillus_halotolerans,305.15,7.2,1.0,1.0,heterotroph_aerobic,0.5,1095,Bacteria,halophiles,15.0,45.0,32.0,5.0,10.0,7.2,0.0,12.0,0.5,0.5,aerobe; facultative anaerobe,bacdive
+Anoxybacteroides_voinovskiense,320.15,7.5,1.0,1.0,heterotroph_aerobic,1.5,557,Bacteria,thermophiles,30.0,64.0,47.0,7.0,8.0,7.5,0.0,3.0,1.5,1.5,facultative aerobe,bacdive
+Anoxybacteroides_tepidamans,328.15,7.0,1.0,1.0,heterotroph_aerobic,,556,Bacteria,thermophiles,55.0,55.0,55.0,6.0,9.0,7.0,,,,,aerobe,bacdive
+Alkalibacillus_silvisoli,306.65,9.25,1.0,1.0,heterotroph_aerobic,12.5,547,Bacteria,alkaliphiles; halophiles,20.0,50.0,33.5,7.0,10.0,9.25,5.0,25.0,12.5,12.5,aerobe,bacdive
+Hydrogenivirga_okinawensis,345.65,7.2,1.0,1.0,chemo_aerobic,2.5,510,Bacteria,chemolithotrophs; thermophiles,65.0,85.0,72.5,5.8,8.3,7.2,1.0,4.0,2.5,2.5,aerobe,bacdive
+Hydrogenivirga_caldilitoris,348.15,6.75,1.0,0.0,chemo_anaerobic,2.0,509,Bacteria,chemolithotrophs; thermophiles,55.0,77.0,75.0,5.5,8.3,6.75,0.5,4.0,2.0,2.0,anaerobe,bacdive
+Bellilinea_caldifistulae,328.15,7.0,1.0,0.0,heterotroph_anaerobic,0.25,505,Bacteria,thermophiles,45.0,65.0,55.0,6.0,7.5,7.0,0.0,0.5,0.25,0.25,anaerobe,bacdive
+Alteromonas_genovensis,293.65,7.5,1.0,1.0,heterotroph_aerobic,8.5,450,Bacteria,halophiles,4.0,37.0,,6.0,8.5,7.5,2.0,15.0,,8.5,aerobe,bacdive
+Alicyclobacillus_ferrooxydans,301.15,3.0,1.0,1.0,heterotroph_aerobic,1.5,435,Bacteria,acidophiles,17.0,40.0,28.0,2.0,6.0,3.0,0.0,3.0,1.5,1.5,aerobe,bacdive
+Effusibacillus_pohliae,328.15,5.5,1.0,1.0,heterotroph_aerobic,,434,Bacteria,thermophiles,42.0,60.0,55.0,4.5,7.5,5.5,,,,,aerobe,bacdive
+Alicyclobacillus_sacchari,320.65,4.25,1.0,1.0,heterotroph_aerobic,1.0,428,Bacteria,thermophiles,30.0,55.0,47.5,4.0,4.5,4.25,0.0,2.0,1.0,1.0,aerobe,bacdive
+Alicyclobacillus_vulcanalis,328.15,4.0,1.0,1.0,heterotroph_aerobic,1.0,425,Bacteria,acidophiles; thermophiles,35.0,65.0,55.0,2.0,6.0,4.0,1.0,2.0,1.0,1.0,aerobe,bacdive
+Alicyclobacillus_acidiphilus,323.15,3.0,1.0,1.0,heterotroph_aerobic,,414,Bacteria,acidophiles; thermophiles,20.0,55.0,50.0,2.5,5.5,3.0,,,,,aerobe,bacdive
+Aeromonas_taiwanensis,303.15,9.0,1.0,0.0,heterotroph_anaerobic,,285,Bacteria,alkaliphiles,28.0,36.0,30.0,8.5,9.5,9.0,,,,,facultative anaerobe,bacdive
+Granulicella_paludicola,293.15,4.2,1.0,1.0,heterotroph_aerobic,3.5,139,Bacteria,acidophiles,2.0,33.0,20.0,3.0,7.5,4.2,3.5,3.5,,3.5,aerobe,bacdive
+Granulicella_aggregans,293.15,4.5,1.0,1.0,heterotroph_aerobic,3.5,138,Bacteria,acidophiles,2.0,33.0,20.0,3.0,7.5,4.5,3.5,3.5,,3.5,aerobe,bacdive
+Granulicella_pectinivorans,293.15,4.15,1.0,1.0,heterotroph_aerobic,3.5,137,Bacteria,acidophiles,2.0,33.0,20.0,3.0,7.5,4.15,3.5,3.5,,3.5,aerobe,bacdive
+Granulicella_rosea,293.15,4.5,1.0,1.0,heterotroph_aerobic,3.5,136,Bacteria,acidophiles,2.0,33.0,20.0,3.0,7.5,4.5,3.5,3.5,,3.5,aerobe,bacdive
+Acidisoma_sibiricum,295.65,5.75,1.0,1.0,heterotroph_aerobic,,82,Bacteria,acidophiles,2.0,30.0,22.5,3.7,7.6,5.75,,,,,aerobe,bacdive
+Acidisoma_tundrae,291.65,5.1,1.0,1.0,heterotroph_aerobic,,81,Bacteria,acidophiles,2.0,30.0,18.5,3.0,7.5,5.1,,,,,aerobe,bacdive
+Kozakia_baliensis,302.15,3.0,1.0,1.0,heterotroph_aerobic,,58,Bacteria,acidophiles,28.0,30.0,,3.0,3.0,,,,,,aerobe,bacdive
+Komagataeibacter_kakiaceti,295.65,5.75,1.0,1.0,heterotroph_aerobic,,45,Bacteria,acidophiles,15.0,30.0,,3.5,8.0,,,,,,aerobe,bacdive
+Asaia_siamensis,302.65,3.25,1.0,1.0,heterotroph_aerobic,0.0,34,Bacteria,acidophiles,22.0,37.0,,3.0,3.5,,0.0,0.0,,0.0,aerobe,bacdive
+Acidiphilium_cryptum,311.15,3.9000000000000004,1.0,1.0,heterotroph_aerobic,3.0,26,Bacteria,acidophiles,27.0,41.0,38.0,1.9,5.9,,3.0,3.0,,3.0,aerobe,bacdive
+Desulfonatronum_thiodismutans,310.15,9.5,1.0,0.0,heterotroph_anaerobic,3.0,4064,Bacteria,alkaliphiles,15.0,48.0,37.0,8.0,10.0,9.5,1.0,7.0,3.0,3.0,anaerobe,bacdive
+Desulfothermus_okinawensis,323.15,6.15,1.0,0.0,heterotroph_anaerobic,2.5,4041,Bacteria,thermophiles,35.0,60.0,50.0,5.4,7.9,6.15,1.5,4.5,2.5,2.5,anaerobe,bacdive
+Desulfonatronovibrio_hydrogenovorans,310.15,9.6,1.0,0.0,heterotroph_anaerobic,,4034,Bacteria,alkaliphiles,15.0,43.0,37.0,9.5,10.2,9.6,,,,,anaerobe,bacdive
+Desulfotalea_psychrophila,283.15,7.449999999999999,1.0,0.0,heterotroph_anaerobic,1.0,4030,Bacteria,psychrophiles,-1.8,19.0,10.0,7.3,7.6,7.449999999999999,1.0,1.0,1.0,1.0,anaerobe,bacdive
+Desulfofrigus_oceanense,283.15,7.25,1.0,0.0,heterotroph_anaerobic,2.0,3988,Bacteria,psychrophiles,-1.8,16.0,10.0,7.0,7.5,7.25,1.5,2.5,2.0,2.0,anaerobe,bacdive
+Desulfofaba_gelida,280.15,7.35,1.0,0.0,heterotroph_anaerobic,1.95,3984,Bacteria,psychrophiles,-1.8,10.0,7.0,7.1,7.6,7.35,1.4,2.5,1.95,1.95,anaerobe,bacdive
+Barrientosiimonas_humi,305.15,8.0,1.0,1.0,heterotroph_aerobic,2.0,3935,Bacteria,halophiles,24.0,40.0,32.0,6.0,10.0,8.0,0.0,14.0,2.0,2.0,aerobe,bacdive
+Deinococcus_marmoris,285.65,6.5,1.0,1.0,heterotroph_aerobic,1.0,3869,Bacteria,psychrophiles,4.0,25.0,12.5,4.0,9.0,,0.0,2.0,1.0,1.0,aerobe,bacdive
+Calditerrivibrio_nitroreducens,328.15,7.25,1.0,0.0,heterotroph_anaerobic,0.25,3846,Bacteria,thermophiles,30.0,65.0,55.0,5.5,8.0,7.25,0.0,0.5,0.25,0.25,anaerobe,bacdive
+Deferribacter_autotrophicus,333.15,6.5,1.0,0.0,heterotroph_anaerobic,2.5,3845,Bacteria,thermophiles,25.0,75.0,60.0,5.0,7.5,6.5,1.0,6.0,2.5,2.5,anaerobe,bacdive
+Emticicia_oligotrophica,310.15,9.5,1.0,1.0,heterotroph_aerobic,,3783,Bacteria,alkaliphiles,15.0,42.0,37.0,5.0,11.0,9.5,,,,,aerobe,bacdive
+Dyadobacter_psychrophilus,285.65,7.0,1.0,1.0,heterotroph_aerobic,0.5,3782,Bacteria,psychrophiles,1.0,30.0,12.5,6.0,8.0,7.0,0.0,1.0,0.5,0.5,aerobe,bacdive
+Clostridium_tepidiprofundi,323.15,6.4,1.0,0.0,heterotroph_anaerobic,2.5,2845,Bacteria,thermophiles,22.0,60.0,50.0,4.0,8.5,6.4,1.0,6.0,2.5,2.5,anaerobe,bacdive
+Clostridium_aciditolerans,308.15,7.25,1.0,0.0,heterotroph_anaerobic,0.75,2833,Bacteria,acidophiles,20.0,45.0,35.0,3.8,8.9,7.25,0.0,1.5,,0.75,anaerobe,bacdive
+Clostridium_schirmacherense,280.65,8.0,1.0,0.0,heterotroph_anaerobic,3.75,2832,Bacteria,psychrophiles,5.0,35.0,7.5,6.0,9.0,8.0,0.0,7.5,,3.75,anaerobe,bacdive
+Caloramator_boliviensis,333.15,6.75,1.0,0.0,heterotroph_anaerobic,,2525,Bacteria,thermophiles,45.0,65.0,60.0,5.5,8.0,6.75,,,,,anaerobe,bacdive
+Caloramator_australicus,333.15,7.0,1.0,0.0,heterotroph_anaerobic,1.0,2523,Bacteria,thermophiles,45.0,70.0,60.0,5.0,9.0,7.0,0.0,2.0,,1.0,anaerobe,bacdive
+Tepidimicrobium_ferriphilum,323.15,7.75,1.0,0.0,heterotroph_anaerobic,1.75,2514,Bacteria,thermophiles,26.0,62.0,50.0,5.5,9.5,7.75,0.0,3.5,1.75,1.75,anaerobe,bacdive
+Marichromatium_indicum,305.65,6.75,1.0,0.0,photosynthetic,2.5,2451,Bacteria,halophiles; phototrophs,25.0,39.0,32.5,6.0,7.5,6.75,0.05,13.0,2.5,2.5,anaerobe,bacdive
+Roseiflexus_castenholzii,323.15,7.75,1.0,0.0,photosynthetic,,2416,Bacteria,phototrophs; thermophiles,45.0,55.0,50.0,7.0,9.0,7.75,,,,,anaerobe,bacdive
+Actinotalea_bogoriensis,303.9,9.5,1.0,1.0,heterotroph_aerobic,8.0,2369,Bacteria,alkaliphiles,20.0,45.0,30.75,6.0,10.5,9.5,8.0,8.0,,8.0,aerobe; facultative anaerobe,bacdive
+Marinilactibacillus_piezotolerans,311.65,7.5,1.0,0.0,heterotroph_anaerobic,1.49,2278,Bacteria,halophiles,4.0,50.0,38.5,5.5,10.0,7.5,0.0,11.91,1.49,1.49,facultative anaerobe,bacdive
+Alkalibacterium_pelagium,310.15,9.25,1.0,1.0,heterotroph_aerobic,1.0,2246,Bacteria,alkaliphiles; halophiles,10.0,47.5,37.0,7.0,11.0,9.25,0.0,17.0,1.0,1.0,aerobe; microaerophile,bacdive
+Caldisphaera_lagunensis,347.15,3.75,1.0,0.0,heterotroph_anaerobic,1.5,2090,Archaea,acidophiles; thermophiles,45.0,80.0,74.0,2.3,5.4,3.75,1.5,1.5,,1.5,anaerobe,bacdive
+Paraburkholderia_oxyphila,303.15,5.75,1.0,1.0,heterotroph_aerobic,,1991,Bacteria,acidophiles,15.0,40.0,30.0,3.5,8.0,5.75,,,,,aerobe,bacdive
+Brucella_tritici,303.15,6.5,1.0,1.0,heterotroph_aerobic,,1884,Bacteria,acidophiles,4.0,40.0,30.0,3.0,9.0,6.5,,,,,aerobe,bacdive
+Brucella_grignonensis,303.15,6.5,1.0,1.0,heterotroph_aerobic,2.0,1882,Bacteria,acidophiles,4.0,40.0,30.0,3.0,9.0,6.5,0.0,4.0,,2.0,aerobe,bacdive
+Brevibacterium_samyangense,315.65,9.55,1.0,1.0,heterotroph_aerobic,2.5,1865,Bacteria,alkaliphiles; halophiles,10.0,45.0,42.5,6.1,10.1,9.55,0.0,15.0,2.5,2.5,aerobe,bacdive
+Allobogoriella_caseilytica,305.65,9.5,1.0,1.0,heterotroph_aerobic,5.0,1770,Bacteria,alkaliphiles,15.0,41.0,32.5,9.0,10.0,9.5,0.0,10.0,,5.0,aerobe; microaerophile,bacdive
+Streptohalobacillus_salinus,310.15,7.5,1.0,0.0,heterotroph_anaerobic,7.0,1569,Bacteria,halophiles,20.0,40.0,37.0,6.5,9.0,7.5,0.0,20.0,7.0,7.0,facultative anaerobe; microaerophile,bacdive
+Anaerobacillus_alkalidiazotrophicus,307.15,9.5,1.0,0.0,heterotroph_anaerobic,3.98,1559,Bacteria,alkaliphiles,15.0,43.0,34.0,7.8,10.6,9.5,1.0,6.96,,3.98,anaerobe; facultative anaerobe,bacdive
+Salsuginibacillus_kocurii,308.15,8.5,1.0,1.0,heterotroph_aerobic,10.0,1548,Bacteria,halophiles; thermophiles,20.0,50.0,35.0,5.8,10.0,8.5,3.0,20.0,10.0,10.0,aerobe,bacdive
+Jeotgalibacillus_campisalis,303.15,7.5,1.0,1.0,heterotroph_aerobic,2.5,1512,Bacteria,halophiles,4.0,39.0,30.0,7.5,7.5,7.5,0.5,15.0,2.5,2.5,aerobe,bacdive
+Virgibacillus_alimentarius,310.15,7.75,1.0,1.0,heterotroph_aerobic,4.5,1496,Bacteria,halophiles,15.0,40.0,37.0,6.0,9.0,7.75,0.5,20.0,4.5,4.5,aerobe; facultative anaerobe,bacdive
+Virgibacillus_dokdonensis,310.15,7.5,1.0,1.0,heterotroph_aerobic,4.5,1484,Bacteria,halophiles,15.0,50.0,37.0,5.5,8.0,7.5,0.0,23.0,4.5,4.5,aerobe; facultative anaerobe,bacdive
+Virgibacillus_halophilus,298.15,7.5,1.0,1.0,heterotroph_aerobic,9.0,1483,Bacteria,halophiles,5.0,45.0,,5.0,10.0,,0.0,18.0,,9.0,aerobe,bacdive
+Gracilibacillus_thailandensis,310.15,7.0,1.0,1.0,heterotroph_aerobic,7.5,1466,Bacteria,halophiles,15.0,55.0,37.0,6.0,8.0,7.0,1.0,22.0,7.5,7.5,aerobe,bacdive
+Gracilibacillus_boraciitolerans,299.65,8.0,1.0,0.0,heterotroph_anaerobic,5.5,1461,Bacteria,halophiles,16.0,37.0,26.5,6.0,10.0,8.0,0.0,11.0,,5.5,facultative anaerobe,bacdive
+Gracilibacillus_halotolerans,320.15,7.5,1.0,1.0,heterotroph_aerobic,0.0,1460,Bacteria,halophiles; thermophiles,6.0,50.0,47.0,5.0,10.0,7.5,0.0,20.0,0.0,0.0,aerobe,bacdive
+Geobacillus_kaustophilus,333.15,6.85,1.0,1.0,heterotroph_aerobic,5.0,1437,Bacteria,thermophiles,37.0,75.0,60.0,6.0,8.5,6.85,0.0,10.0,,5.0,aerobe,bacdive
+Geobacillus_thermoleovorans,333.15,6.5,1.0,0.0,heterotroph_anaerobic,0.75,1433,Bacteria,thermophiles,37.0,70.0,60.0,5.0,9.0,6.5,0.5,1.0,,0.75,facultative anaerobe,bacdive
+Pelagirhabdus_fermentum,310.15,9.0,1.0,0.0,heterotroph_anaerobic,10.0,1404,Bacteria,halophiles,20.0,55.0,37.0,8.0,10.5,9.0,0.0,20.0,10.0,10.0,anaerobe; facultative anaerobe,bacdive
+Pontibacillus_litoralis,308.15,7.5,1.0,0.0,heterotroph_anaerobic,3.5,1389,Bacteria,halophiles,15.0,50.0,35.0,6.0,10.0,7.5,0.5,15.0,3.5,3.5,facultative anaerobe,bacdive
+Oceanobacillus_oncorhynchi_subsp._incaldanensis,310.15,9.0,1.0,1.0,heterotroph_aerobic,10.0,1374,Bacteria,halophiles,10.0,40.0,37.0,6.5,9.5,9.0,5.0,20.0,10.0,10.0,aerobe; facultative anaerobe,bacdive
+Periweissella_beninensis,288.15,7.0,1.0,0.0,heterotroph_anaerobic,4.0,6860,Bacteria,acidophiles,15.0,30.0,15.0,3.9,8.0,7.0,4.0,4.0,4.0,4.0,anaerobe; microaerophile,bacdive
+Periweissella_ghanensis,299.15,3.9,1.0,0.0,heterotroph_anaerobic,,6858,Bacteria,acidophiles,15.0,37.0,26.0,3.9,3.9,3.9,,,,,facultative anaerobe; microaerophile,bacdive
+Agrilactobacillus_composti,296.65,6.25,1.0,0.0,heterotroph_anaerobic,,6668,Bacteria,acidophiles,10.0,37.0,23.5,3.5,9.0,6.25,,,,,anaerobe; facultative anaerobe; microaerophile,bacdive
+Loigolactobacillus_backii,296.65,5.75,1.0,0.0,heterotroph_anaerobic,5.25,6642,Bacteria,acidophiles,10.0,37.0,,3.5,8.0,,4.0,6.5,,5.25,facultative anaerobe; microaerophile,bacdive
+Lapidilactobacillus_concavus,306.65,6.2,1.0,0.0,heterotroph_anaerobic,,6636,Bacteria,acidophiles,10.0,42.0,33.5,3.8,8.1,6.2,,,,,facultative anaerobe; microaerophile,bacdive
+Companilactobacillus_bobalius,303.15,5.65,1.0,0.0,heterotroph_anaerobic,5.0,6579,Bacteria,acidophiles,15.0,45.0,30.0,3.3,8.0,5.65,5.0,5.0,5.0,5.0,anaerobe; facultative anaerobe; microaerophile,bacdive
+Aliidiomarina_maris,305.65,8.75,1.0,1.0,heterotroph_aerobic,2.5,6238,Bacteria,alkaliphiles; halophiles,25.0,40.0,32.5,6.0,11.5,8.75,0.1,15.0,2.5,2.5,aerobe,bacdive
+Pseudidiomarina_sediminum,308.15,8.5,1.0,0.0,heterotroph_anaerobic,4.5,6237,Bacteria,halophiles,13.0,42.0,35.0,6.3,10.5,8.5,0.5,15.0,4.5,4.5,facultative anaerobe,bacdive
+Acidihalobacter_aeolianus,309.15,1.8,1.0,1.0,chemo_aerobic,2.501232,6149,Bacteria,acidophiles; chemolithotrophs,26.0,42.0,36.0,1.5,3.0,1.8,0.35064,7.497852,2.501232,2.501232,aerobe,bacdive
+Aidingimonas_halophila,310.15,7.5,1.0,0.0,heterotroph_anaerobic,7.5,6086,Bacteria,halophiles,10.0,45.0,37.0,5.0,9.0,7.5,1.0,25.0,7.5,7.5,facultative anaerobe,bacdive
+Kushneria_avicenniae,305.65,7.5,1.0,1.0,heterotroph_aerobic,5.0,6083,Bacteria,halophiles,12.0,40.0,32.5,5.0,9.0,7.5,0.0,25.0,5.0,5.0,aerobe,bacdive
+Salinicola_salarius,300.65,7.5,1.0,1.0,heterotroph_aerobic,15.0,6080,Bacteria,halophiles,10.0,45.0,27.5,5.0,10.0,7.5,0.0,25.0,15.0,15.0,aerobe,bacdive
+Halomonas_vilamensis,303.15,7.5,1.0,1.0,heterotroph_aerobic,7.5,6077,Bacteria,halophiles,5.0,40.0,30.0,5.0,10.0,7.5,1.0,25.0,7.5,7.5,aerobe,bacdive
+Halomonas_hamiltonii,305.65,8.5,1.0,1.0,heterotroph_aerobic,2.5,6074,Bacteria,halophiles,10.0,40.0,32.5,7.0,10.0,8.5,0.0,20.0,2.5,2.5,aerobe,bacdive
+Halomonas_lutea,310.15,7.5,1.0,1.0,heterotroph_aerobic,7.5,6070,Bacteria,halophiles,4.0,45.0,37.0,5.0,9.0,7.5,1.0,20.0,7.5,7.5,aerobe,bacdive
+Halomonas_caseinilytica,303.15,7.5,1.0,1.0,heterotroph_aerobic,4.0,6069,Bacteria,halophiles,4.0,48.0,30.0,5.0,9.0,7.5,0.5,15.0,4.0,4.0,aerobe,bacdive
+Halomonas_cerina,299.15,8.5,1.0,1.0,heterotroph_aerobic,7.5,6067,Bacteria,halophiles,4.0,45.0,26.0,5.0,10.0,8.5,3.0,25.0,7.5,7.5,aerobe,bacdive
+Halomonas_gomseomensis,300.65,7.5,1.0,1.0,heterotroph_aerobic,10.0,6051,Bacteria,halophiles,5.0,45.0,27.5,6.0,10.0,7.5,1.0,20.0,10.0,10.0,aerobe; facultative anaerobe,bacdive
+Halomonas_anticariensis,305.65,7.5,1.0,1.0,heterotroph_aerobic,7.5,6043,Bacteria,halophiles,20.0,45.0,32.5,6.0,9.0,7.5,0.5,15.0,7.5,7.5,aerobe,bacdive
+Halorubrum_luteum,308.15,9.75,1.0,1.0,heterotroph_aerobic,24.07,5958,Archaea,alkaliphiles; halophiles,17.0,41.0,35.0,7.5,10.5,9.75,14.5,30.16,24.07,24.07,aerobe,bacdive
+Halorubrum_ezzemoulense,311.65,7.25,1.0,1.0,heterotroph_aerobic,20.0,5947,Archaea,halophiles,22.0,50.0,38.5,6.5,9.0,7.25,15.0,25.0,20.0,20.0,aerobe,bacdive
+Joostella_marina,303.15,6.45,1.0,1.0,heterotroph_aerobic,2.0,5732,Bacteria,halophiles,10.0,37.0,30.0,5.3,10.5,6.45,0.0,15.0,2.0,2.0,aerobe,bacdive
+Zunongwangia_profunda,300.65,6.75,1.0,1.0,heterotroph_aerobic,3.0,5731,Bacteria,halophiles,4.0,38.0,27.5,5.0,8.5,,0.0,12.0,3.0,3.0,aerobe,bacdive
+Chryseobacterium_haifense,305.15,8.25,1.0,1.0,heterotroph_aerobic,0.75,5687,Bacteria,alkaliphiles,4.0,41.0,32.0,6.5,10.5,8.25,0.0,2.5,0.75,0.75,aerobe,bacdive
+Salegentibacter_agarivorans,303.15,7.9,1.0,1.0,heterotroph_aerobic,3.0,5643,Bacteria,halophiles,4.0,41.0,30.0,5.7,10.0,7.9,1.0,18.0,3.0,3.0,aerobe,bacdive
+Mesonia_mobilis,302.15,7.5,1.0,1.0,heterotroph_aerobic,3.5,5617,Bacteria,halophiles,4.0,39.0,29.0,6.0,9.5,7.5,1.0,12.0,3.5,3.5,aerobe,bacdive
+Maribacter_antarcticus,283.15,8.0,1.0,1.0,heterotroph_aerobic,3.5,5614,Bacteria,psychrophiles,4.0,15.0,10.0,7.0,9.0,8.0,2.0,6.0,3.5,3.5,aerobe,bacdive
+Flavobacterium_segetis,289.75,7.0,1.0,1.0,heterotroph_aerobic,1.5,5561,Bacteria,psychrophiles,5.0,21.8,16.6,6.0,11.0,7.0,0.0,3.0,,1.5,aerobe,bacdive
+Altericroceibacterium_indicum,300.65,7.0,1.0,1.0,heterotroph_aerobic,6.0,5397,Bacteria,halophiles,4.0,42.0,27.5,7.0,7.0,7.0,0.0,12.0,,6.0,aerobe,bacdive
+Enterococcus_italicus,310.15,9.6,1.0,0.0,heterotroph_anaerobic,5.0,5342,Bacteria,alkaliphiles,10.0,45.0,37.0,9.6,9.6,9.6,5.0,6.0,5.0,5.0,facultative anaerobe; microaerophile,bacdive
+Enterobacter_mori,338.15,7.5,1.0,0.0,heterotroph_anaerobic,,4384,Bacteria,thermophiles,28.0,70.0,65.0,5.7,8.0,7.5,,,,,anaerobe,bacdive
+Ectothiorhodospira_variabilis,305.65,9.25,1.0,0.0,heterotroph_anaerobic,6.5,4279,Bacteria,alkaliphiles; halophiles,20.0,45.0,32.5,7.5,10.0,9.25,2.0,20.0,6.5,6.5,anaerobe,bacdive
+Dictyoglomus_thermophilum,348.65,7.0,1.0,0.0,heterotroph_anaerobic,,4239,Bacteria,thermophiles,51.0,80.0,75.5,5.4,8.9,7.0,,,,,anaerobe,bacdive
+Desulfuromonas_svalbardensis,287.15,7.3,1.0,0.0,heterotroph_anaerobic,,4238,Bacteria,psychrophiles,-2.0,20.0,14.0,6.5,7.5,7.3,,,,,anaerobe,bacdive
+Desulfuromusa_ferrireducens,288.65,7.15,1.0,0.0,heterotroph_anaerobic,,4210,Bacteria,psychrophiles,-2.0,23.0,15.5,6.5,7.9,7.15,,,,,anaerobe,bacdive
+Thermosphaera_aggregans,358.15,6.5,1.0,0.0,heterotroph_anaerobic,,4205,Archaea,thermophiles,67.0,90.0,85.0,5.0,7.0,6.5,,,,,anaerobe,bacdive
+Aeropyrum_camini,358.15,8.0,1.0,1.0,heterotroph_aerobic,,4196,Archaea,thermophiles,70.0,97.0,85.0,6.5,8.8,8.0,,,,,aerobe,bacdive
+Ignicoccus_pacificus,363.15,6.0,1.0,0.0,chemo_anaerobic,2.0,4190,Archaea,chemolithotrophs; thermophiles,75.0,98.0,90.0,4.5,7.0,6.0,1.0,5.0,2.0,2.0,anaerobe,bacdive
+Ignicoccus_islandicus,363.15,5.8,1.0,0.0,chemo_anaerobic,2.0,4189,Archaea,acidophiles; chemolithotrophs; thermophiles,70.0,98.0,90.0,3.8,6.5,5.8,0.3,5.5,2.0,2.0,anaerobe,bacdive
+Hippea_alviniae,333.15,4.75,1.0,0.0,heterotroph_anaerobic,3.0,4188,Bacteria,acidophiles; thermophiles,45.0,75.0,60.0,3.5,5.5,4.75,1.0,5.0,,3.0,anaerobe,bacdive
+Hippea_jasoniae,335.65,4.75,1.0,0.0,heterotroph_anaerobic,3.5,4187,Bacteria,acidophiles; thermophiles,40.0,72.0,62.5,3.5,5.0,4.75,1.0,6.0,,3.5,anaerobe,bacdive
+Alkalidesulfovibrio_alkalitolerans,316.15,9.2,1.0,0.0,heterotroph_anaerobic,3.5,4159,Bacteria,alkaliphiles; halophiles,16.0,47.0,43.0,6.9,9.9,9.2,0.0,13.0,3.5,3.5,anaerobe,bacdive
+Zavarzinella_formosa,295.65,5.75,1.0,1.0,heterotroph_aerobic,0.6,11946,Bacteria,acidophiles,10.0,30.0,22.5,3.8,7.2,5.75,0.6,0.6,,0.6,aerobe,bacdive
+Singulisphaera_rosea,296.15,4.9,1.0,1.0,heterotroph_aerobic,1.0,11944,Bacteria,acidophiles,4.0,33.0,23.0,3.2,7.1,4.9,1.0,1.0,,1.0,aerobe,bacdive
+Thiomicrorhabdus_psychrophila,288.15,8.0,1.0,1.0,chemo_aerobic,1.4555,11932,Bacteria,chemolithotrophs; psychrophiles,-2.0,20.8,15.0,6.5,9.0,8.0,0.23376000000000002,7.246560000000001,1.4555,1.4555,aerobe,bacdive
+Thiomicrorhabdus_arctica,285.5,7.7,1.0,1.0,chemo_aerobic,1.4555,11931,Bacteria,chemolithotrophs; psychrophiles,-2.0,20.8,12.35,6.5,9.0,7.7,0.23376000000000002,7.246560000000001,1.4555,1.4555,aerobe,bacdive
+Thioalkalimicrobium_cyclicum,301.15,9.5,1.0,1.0,chemo_aerobic,,11912,Bacteria,alkaliphiles; chemolithotrophs,28.0,28.0,,7.5,10.6,9.5,,8.766,,,aerobe,bacdive
+Thioalkalimicrobium_sibiricum,308.65,9.9,1.0,1.0,chemo_aerobic,,11911,Bacteria,alkaliphiles; chemolithotrophs,30.0,41.0,,7.5,10.6,9.9,,7.018644000000001,,,aerobe,bacdive
+Thioalkalimicrobium_aerophilum,308.65,9.9,1.0,1.0,chemo_aerobic,,11910,Bacteria,alkaliphiles; chemolithotrophs,30.0,41.0,,7.5,10.6,9.9,,7.0128,,,aerobe,bacdive
+Nitratireductor_kimnyeongensis,303.15,9.1,1.0,1.0,heterotroph_aerobic,7.0,11872,Bacteria,alkaliphiles,10.0,40.0,30.0,6.1,12.1,9.1,7.0,7.0,,7.0,aerobe,bacdive
+Desulforamulus_hydrothermalis,328.15,7.1,1.0,0.0,heterotroph_anaerobic,0.75,11832,Bacteria,thermophiles,40.0,60.0,55.0,5.8,8.2,7.1,0.0,1.5,,0.75,anaerobe,bacdive
+Desulfotomaculum_nigrificans,328.15,7.0,1.0,0.0,heterotroph_anaerobic,4.0,11828,Bacteria,halophiles; thermophiles,30.0,68.0,55.0,6.0,8.0,7.0,0.0,16.0,4.0,4.0,anaerobe,bacdive
+Paenibacillus_assamensis,301.65,9.4,1.0,1.0,heterotroph_aerobic,1.25,11599,Bacteria,alkaliphiles,20.0,37.0,28.5,6.8,12.0,9.4,1.25,2.5,1.25,1.25,aerobe,bacdive
+Brevibacillus_aydinogluensis,328.15,7.0,1.0,1.0,heterotroph_aerobic,2.0,11441,Bacteria,thermophiles,35.0,65.0,55.0,6.0,10.0,7.0,2.0,2.0,,2.0,aerobe,bacdive
+Aneurinibacillus_terranovensis,314.15,5.25,1.0,1.0,heterotroph_aerobic,2.0,11401,Bacteria,acidophiles,20.0,55.0,41.0,3.5,6.0,5.25,0.0,2.0,2.0,2.0,microaerophile,bacdive
+Marinospirillum_celere,313.15,9.5,1.0,1.0,heterotroph_aerobic,2.0,11277,Bacteria,alkaliphiles; halophiles,13.0,55.0,40.0,8.0,10.5,9.5,0.5,12.0,2.0,2.0,aerobe,bacdive
+Spinactinospora_alkalitolerans,310.15,7.5,1.0,1.0,heterotroph_aerobic,5.5,11265,Bacteria,halophiles,16.0,44.0,37.0,6.0,10.5,7.5,1.0,15.0,5.5,5.5,aerobe,bacdive
+Nocardiopsis_nikkonensis,303.15,7.0,1.0,1.0,heterotroph_aerobic,5.0,11239,Bacteria,halophiles,10.0,37.0,30.0,6.0,11.0,7.0,0.0,20.0,5.0,5.0,aerobe,bacdive
+Nocardiopsis_kunsanensis,299.65,8.5,1.0,1.0,heterotroph_aerobic,6.0,11236,Bacteria,halophiles,20.0,35.0,26.5,6.0,10.5,8.5,1.0,15.0,6.0,6.0,aerobe,bacdive
+Nocardiopsis_valliformis,301.15,11.25,1.0,1.0,heterotroph_aerobic,2.5,11235,Bacteria,alkaliphiles,28.0,28.0,28.0,8.0,14.0,11.25,0.0,5.0,,2.5,aerobe,bacdive
+Nocardiopsis_arabica,301.15,7.0,1.0,1.0,heterotroph_aerobic,5.0,11231,Bacteria,halophiles,10.0,40.0,28.0,7.0,7.0,7.0,0.0,15.0,5.0,5.0,aerobe,bacdive
+Nocardiopsis_rhodophaea,306.4,7.2,1.0,1.0,heterotroph_aerobic,6.5,11221,Bacteria,halophiles,20.0,60.0,33.25,6.0,9.0,7.2,0.0,18.0,6.5,6.5,aerobe,bacdive
+Nocardiopsis_halophila,306.4,7.2,1.0,1.0,heterotroph_aerobic,6.5,11220,Bacteria,halophiles,20.0,50.0,33.25,6.0,9.0,7.2,0.0,18.0,6.5,6.5,aerobe,bacdive
+Nocardiopsis_rosea,306.4,7.2,1.0,1.0,heterotroph_aerobic,6.5,11219,Bacteria,halophiles,20.0,60.0,33.25,6.0,9.0,7.2,0.0,18.0,6.5,6.5,aerobe,bacdive
+Nocardioides_ganghwensis,299.65,7.0,1.0,1.0,heterotroph_aerobic,0.5,11115,Bacteria,psychrophiles,10.0,41.0,26.5,6.0,10.0,7.0,0.0,10.0,0.5,0.5,aerobe,bacdive
+Kribbella_sancticallisti,298.9,7.0,1.0,1.0,heterotroph_aerobic,2.5,11082,Bacteria,psychrophiles,10.0,37.0,25.75,5.0,10.0,7.0,0.0,5.0,2.5,2.5,aerobe,bacdive
+Kribbella_catacumbae,297.15,7.0,1.0,1.0,heterotroph_aerobic,,11081,Bacteria,psychrophiles,10.0,30.0,24.0,5.0,10.0,7.0,,,,,aerobe,bacdive
+Nocardia_jiangxiensis,300.15,6.5,1.0,1.0,heterotroph_aerobic,2.5,10802,Bacteria,acidophiles,17.0,37.0,27.0,3.5,9.5,6.5,0.0,5.0,,2.5,aerobe,bacdive
+Moritella_dasanensis,282.15,8.0,1.0,1.0,heterotroph_aerobic,2.5,8213,Bacteria,psychrophiles,9.0,10.0,9.0,8.0,8.0,8.0,2.5,2.5,2.5,2.5,aerobe,bacdive
+Micromonospora_sediminimaris,305.65,6.25,1.0,1.0,heterotroph_aerobic,3.5,8031,Bacteria,acidophiles,20.0,45.0,32.5,3.5,10.0,6.25,0.0,6.0,3.5,3.5,aerobe,bacdive
+Nesterenkonia_flava,312.15,9.5,1.0,1.0,heterotroph_aerobic,5.0,7770,Bacteria,alkaliphiles,10.0,50.0,39.0,8.0,12.0,9.5,0.0,10.0,,5.0,aerobe,bacdive
+Nesterenkonia_lutea,296.65,7.5,1.0,1.0,heterotroph_aerobic,7.5,7766,Bacteria,halophiles,10.0,37.0,,6.5,10.0,7.5,0.0,20.0,7.5,7.5,aerobe; microaerophile,bacdive
+Kocuria_aegyptia,301.15,10.25,1.0,1.0,heterotroph_aerobic,3.0,7660,Bacteria,alkaliphiles,10.0,41.0,28.0,5.0,12.0,10.25,1.0,5.0,3.0,3.0,aerobe,bacdive
+Paeniglutamicibacter_psychrophenolicus,293.65,9.0,1.0,1.0,heterotroph_aerobic,0.35,7597,Bacteria,psychrophiles,1.0,30.0,20.5,6.0,10.0,9.0,0.17,6.0,0.35,0.35,aerobe,bacdive
+Frondihabitans_peucedani,298.15,9.6,1.0,1.0,heterotroph_aerobic,4.0,7503,Bacteria,alkaliphiles,4.0,37.0,25.0,5.1,12.1,9.6,4.0,4.0,4.0,4.0,aerobe,bacdive
+Frondihabitans_australicus,299.65,9.1,1.0,1.0,heterotroph_aerobic,,7502,Bacteria,alkaliphiles,15.0,37.0,26.5,6.0,9.5,9.1,,,,,aerobe,bacdive
+Pseudoclavibacter_chungangensis,303.15,7.0,1.0,1.0,heterotroph_aerobic,5.0,7480,Bacteria,acidophiles; halophiles,4.0,50.0,30.0,3.0,11.0,7.0,0.0,15.0,5.0,5.0,aerobe,bacdive
+Mycetocola_reblochoni,299.65,8.5,1.0,1.0,heterotroph_aerobic,,7471,Bacteria,alkaliphiles,20.0,30.0,26.5,7.0,10.0,8.5,,,,,aerobe,bacdive
+Microbacterium_halotolerans,302.15,7.5,1.0,1.0,heterotroph_aerobic,5.0,7423,Bacteria,halophiles,10.0,37.0,29.0,5.0,13.0,7.5,0.0,15.0,5.0,5.0,aerobe,bacdive
+Curtobacterium_ammoniigenes,294.15,4.0,1.0,1.0,heterotroph_aerobic,,7324,Bacteria,acidophiles,15.0,37.0,21.0,3.5,8.0,4.0,,,,,aerobe,bacdive
+Fervidobacterium_nodosum,343.15,7.0,1.0,0.0,heterotroph_anaerobic,,17033,Bacteria,thermophiles,47.0,70.0,70.0,6.0,8.0,7.0,,,,,anaerobe,bacdive
+Caldanaerovirga_acetigignens,334.15,8.4,1.0,0.0,heterotroph_anaerobic,2.0,16902,Bacteria,thermophiles,44.0,74.0,61.0,6.8,8.8,8.4,0.0,4.0,,2.0,anaerobe,bacdive
+Caldimicrobium_rimae,348.15,7.1,1.0,0.0,heterotroph_anaerobic,,16896,Bacteria,thermophiles,52.0,82.0,75.0,6.8,7.4,7.1,,,,,anaerobe,bacdive
+Carboxydothermus_pertinax,338.15,6.25,1.0,0.0,heterotroph_anaerobic,,16810,Bacteria,thermophiles,50.0,73.0,65.0,4.8,8.6,6.25,,,,,anaerobe,bacdive
+Carboxydothermus_siderophilus,338.15,6.85,1.0,0.0,heterotroph_anaerobic,,16808,Bacteria,thermophiles,52.0,70.0,65.0,5.5,8.5,6.85,,,,,anaerobe,bacdive
+Laceyella_sediminis,328.15,7.0,1.0,1.0,heterotroph_aerobic,0.5,16748,Bacteria,thermophiles,28.0,65.0,55.0,5.0,9.0,7.0,0.0,1.0,,0.5,aerobe,bacdive
+Thermus_islandicus,338.15,6.5,1.0,1.0,heterotroph_aerobic,,16732,Bacteria,thermophiles,45.0,79.0,65.0,5.5,10.5,6.5,,,,,aerobe,bacdive
+Meiothermus_hypogaeus,323.15,7.6,1.0,1.0,heterotroph_aerobic,0.15,16711,Bacteria,thermophiles,35.0,57.0,50.0,5.9,8.7,7.6,0.0,0.6,0.15,0.15,aerobe,bacdive
+Thermocatellispora_tengchongensis,320.65,7.0,1.0,1.0,heterotroph_aerobic,1.0,16632,Bacteria,thermophiles,28.0,58.0,47.5,6.0,8.0,7.0,0.0,2.0,,1.0,aerobe,bacdive
+Streptacidiphilus_oryzae,303.15,5.5,1.0,1.0,heterotroph_aerobic,,14879,Bacteria,acidophiles,28.0,37.0,30.0,3.0,6.5,5.5,,,,,aerobe,bacdive
+Staphylococcus_agnetis,303.15,8.0,1.0,1.0,heterotroph_aerobic,10.5,14677,Bacteria,alkaliphiles; halophiles,15.0,45.0,30.0,6.0,10.0,8.0,2.0,19.0,,10.5,aerobe; facultative anaerobe,bacdive
+Salinicoccus_luteus,303.15,8.5,1.0,1.0,heterotroph_aerobic,10.0,14431,Bacteria,halophiles,4.0,45.0,30.0,7.0,11.0,8.5,1.0,25.0,10.0,10.0,aerobe,bacdive
+Sinobaca_qinghaiensis,301.15,8.75,1.0,1.0,heterotroph_aerobic,10.0,14409,Bacteria,alkaliphiles; halophiles,28.0,30.0,28.0,7.5,9.5,8.75,1.0,25.0,10.0,10.0,aerobe,bacdive
+Pullulanibacillus_uraniitolerans,310.15,4.0,1.0,1.0,heterotroph_aerobic,3.0,14408,Bacteria,acidophiles,11.0,49.0,37.0,3.0,6.0,4.0,0.0,6.0,3.0,3.0,aerobe,bacdive
+Spirochaeta_dissipatitropha,308.15,10.0,1.0,0.0,heterotroph_anaerobic,2.0,14338,Bacteria,alkaliphiles,13.0,41.0,35.0,7.8,10.5,10.0,1.0,3.0,2.0,2.0,anaerobe,bacdive
+Gracilinema_caldarium,323.15,7.35,1.0,0.0,heterotroph_anaerobic,0.25,14324,Bacteria,thermophiles,48.0,52.0,50.0,5.8,8.5,7.35,0.25,0.25,,0.25,anaerobe,bacdive
+Oceanispirochaeta_litoralis,321.15,6.875,1.0,0.0,chemo_anaerobic,2.0,14319,Bacteria,chemolithotrophs; thermophiles,15.0,75.0,48.0,5.5,9.0,6.875,0.5,6.5,2.0,2.0,anaerobe,bacdive
+Pedobacter_hartonius,287.15,6.75,1.0,1.0,heterotroph_aerobic,2.0,14105,Bacteria,psychrophiles,6.0,26.0,14.0,5.7,7.8,6.75,0.0,4.0,2.0,2.0,aerobe,bacdive
+Shewanella_halifaxensis,283.15,7.0,1.0,1.0,heterotroph_aerobic,2.0,14078,Bacteria,psychrophiles,4.0,25.0,10.0,7.0,7.0,7.0,0.5,4.0,2.0,2.0,aerobe,bacdive
+Shewanella_surugensis,286.15,7.0,1.0,1.0,heterotroph_aerobic,3.0,14077,Bacteria,psychrophiles,2.0,21.0,13.0,7.0,7.0,7.0,0.0,3.0,3.0,3.0,aerobe,bacdive
+Rubrobacter_xylanophilus,333.15,8.0,1.0,1.0,heterotroph_aerobic,3.0,14036,Bacteria,thermophiles,40.0,70.0,60.0,6.0,10.0,,0.0,6.0,,3.0,aerobe,bacdive
+Shinella_granuli,303.15,8.0,1.0,1.0,heterotroph_aerobic,2.5,13902,Bacteria,alkaliphiles,4.0,40.0,30.0,6.0,10.0,8.0,1.0,4.0,2.5,2.5,aerobe,bacdive
+Ponticoccus_litoralis,303.15,7.0,1.0,1.0,heterotroph_aerobic,4.0,13846,Bacteria,halophiles,10.0,37.0,30.0,6.0,8.0,7.0,1.0,15.0,4.0,4.0,aerobe,bacdive
+Tritonibacter_scottomollicae,303.15,7.5,1.0,1.0,heterotroph_aerobic,8.0,13787,Bacteria,halophiles,4.0,40.0,30.0,5.0,9.0,7.5,1.0,15.0,8.0,8.0,aerobe,bacdive
+Roseivivax_sediminis,301.15,7.75,1.0,1.0,heterotroph_aerobic,7.5,13761,Bacteria,halophiles,15.0,42.0,28.0,6.5,8.5,7.75,1.0,15.0,7.5,7.5,aerobe; facultative anaerobe,bacdive
+Pseudovibrio_ascidiaceicola,293.15,7.0,1.0,1.0,heterotroph_aerobic,4.0,13736,Bacteria,psychrophiles,10.0,30.0,20.0,5.0,9.0,7.0,3.0,5.0,4.0,4.0,aerobe,bacdive
+Paracoccus_isoporae,300.65,9.5,1.0,1.0,heterotroph_aerobic,4.0,13729,Bacteria,alkaliphiles; halophiles,4.0,40.0,27.5,7.0,10.0,9.5,0.0,12.0,4.0,4.0,aerobe,bacdive
+Pannonibacter_phragmitetus,298.15,9.5,1.0,1.0,heterotroph_aerobic,2.5,13692,Bacteria,alkaliphiles,10.0,41.0,25.0,7.0,11.0,9.5,0.0,5.0,,2.5,aerobe; facultative anaerobe,bacdive
+Pannonibacter_phragmitetus,298.15,9.5,1.0,0.0,heterotroph_anaerobic,2.5,13691,Bacteria,alkaliphiles,10.0,37.0,25.0,7.0,11.0,9.5,0.0,5.0,,2.5,facultative anaerobe,bacdive
+Pseudonocardia_adelaidensis,299.15,8.0,1.0,1.0,heterotroph_aerobic,15.0,13405,Bacteria,alkaliphiles; halophiles,15.0,45.0,26.0,6.0,10.0,8.0,0.0,15.0,15.0,15.0,aerobe,bacdive
+Pseudonocardia_ammonioxydans,299.65,7.0,1.0,1.0,heterotroph_aerobic,3.5,13393,Bacteria,psychrophiles,10.0,40.0,26.5,7.0,7.0,7.0,0.0,8.0,3.5,3.5,aerobe,bacdive
+Prauserella_salsuginis,305.65,7.0,1.0,1.0,heterotroph_aerobic,9.0,13318,Bacteria,halophiles,15.0,45.0,32.5,6.0,9.0,7.0,5.0,15.0,9.0,9.0,aerobe,bacdive
+Amycolatopsis_halotolerans,296.65,7.0,1.0,1.0,heterotroph_aerobic,7.0,13261,Bacteria,psychrophiles,10.0,37.0,23.5,7.0,7.0,7.0,7.0,7.0,7.0,7.0,aerobe,bacdive
+Pseudoalteromonas_lipolytica,298.15,7.5,1.0,1.0,heterotroph_aerobic,3.0,12702,Bacteria,halophiles,15.0,37.0,25.0,5.5,9.5,7.5,0.5,15.0,3.0,3.0,aerobe,bacdive
+Pseudoalteromonas_arctica,285.65,7.5,1.0,1.0,heterotroph_aerobic,2.5,12701,Bacteria,psychrophiles,4.0,25.0,12.5,6.0,8.0,7.5,0.0,9.0,2.5,2.5,aerobe,bacdive
+Granulicella_mallensis,298.65,5.0,1.0,1.0,heterotroph_aerobic,0.75,22899,Bacteria,acidophiles,4.0,28.0,25.5,3.5,6.5,5.0,0.0,1.5,,0.75,aerobe,bacdive
+Granulicella_arctica,295.65,5.0,1.0,1.0,heterotroph_aerobic,1.0,22898,Bacteria,acidophiles,4.0,28.0,22.5,3.5,6.5,5.0,1.0,1.0,,1.0,aerobe,bacdive
+Algiphilus_aromaticivorans,303.15,7.6,1.0,1.0,heterotroph_aerobic,3.0,18152,Bacteria,halophiles,4.0,37.0,30.0,6.5,8.5,7.6,0.0,12.0,3.0,3.0,aerobe,bacdive
+Oceanotoga_teriensis,329.65,7.55,1.0,0.0,heterotroph_anaerobic,4.25,18136,Bacteria,halophiles; thermophiles,25.0,70.0,56.5,5.5,9.0,7.55,0.0,12.0,4.25,4.25,anaerobe,bacdive
+Thermoanaerobacterium_aciditolerans,328.15,5.7,1.0,0.0,heterotroph_anaerobic,1.5,18062,Bacteria,acidophiles; thermophiles,37.0,68.0,55.0,3.2,7.1,5.7,0.0,3.0,1.5,1.5,anaerobe,bacdive
+Thermoanaerobacterium_xylanolyticum,333.15,6.0,1.0,0.0,heterotroph_anaerobic,,18051,Bacteria,thermophiles,45.0,70.0,60.0,5.0,7.5,6.0,,,,,anaerobe,bacdive
+Thermaerobacter_litoralis,343.15,7.0,1.0,1.0,heterotroph_aerobic,1.0,18043,Bacteria,thermophiles,52.0,78.0,70.0,5.5,9.0,7.0,0.0,4.5,1.0,1.0,aerobe,bacdive
+Sulfobacillus_thermotolerans,313.15,2.0,1.0,1.0,heterotroph_aerobic,,18037,Bacteria,acidophiles,20.0,60.0,40.0,1.2,2.4,2.0,,,,,aerobe,bacdive
+Caldicellulosiruptor_kronotskyensis,343.15,7.0,1.0,0.0,heterotroph_anaerobic,,18029,Bacteria,thermophiles,45.0,82.0,70.0,6.0,8.0,7.0,,,,,anaerobe,bacdive
+Carboxydocella_manganica,332.15,6.5,1.0,0.0,heterotroph_anaerobic,0.5,17981,Bacteria,thermophiles,26.0,70.0,59.0,5.5,8.0,6.5,0.0,2.0,0.5,0.5,anaerobe,bacdive
+Anaerobranca_zavarzinii,330.15,8.75,1.0,0.0,heterotroph_anaerobic,1.04,17965,Bacteria,thermophiles,34.0,64.0,57.0,7.7,9.9,8.75,0.12,3.13,1.04,1.04,anaerobe,bacdive
+Anaerobranca_californiensis,331.15,9.25,1.0,0.0,heterotroph_anaerobic,1.75,17964,Bacteria,alkaliphiles; thermophiles,45.0,70.0,58.0,8.6,10.4,9.25,0.0,6.0,1.75,1.75,anaerobe,bacdive
+Ideonella_azotifigens,280.15,6.5,1.0,1.0,heterotroph_aerobic,0.25,17955,Bacteria,psychrophiles,4.0,35.0,7.0,6.5,6.5,6.5,0.0,0.5,,0.25,aerobe,bacdive
+Marinicella_litoralis,299.65,9.0,1.0,1.0,heterotroph_aerobic,2.5,17915,Bacteria,alkaliphiles,5.0,35.0,26.5,6.0,11.0,9.0,1.0,5.0,2.5,2.5,aerobe,bacdive
+Methylonatrum_kenyense,301.15,10.0,1.0,1.0,heterotroph_aerobic,2.9,17902,Bacteria,alkaliphiles; halophiles,28.0,28.0,,8.3,10.5,10.0,1.74,23.2,2.9,2.9,aerobe,bacdive
+Tomitella_biformata,293.15,7.5,1.0,1.0,heterotroph_aerobic,,17888,Bacteria,alkaliphiles,20.0,20.0,20.0,5.0,10.0,7.5,,2.5,,,aerobe,bacdive
+Defluviitalea_saccharophila,325.65,7.25,1.0,0.0,heterotroph_anaerobic,0.5,17884,Bacteria,thermophiles,45.0,60.0,52.5,7.0,7.5,7.25,0.0,2.0,0.5,0.5,anaerobe,bacdive
+Amorphus_orientalis,301.15,7.5,1.0,1.0,heterotroph_aerobic,5.5,17874,Bacteria,halophiles,15.0,37.0,28.0,6.5,8.5,7.5,0.5,12.0,5.5,5.5,aerobe,bacdive
+Celerinatantimonas_diazotrophica,304.15,6.0,1.0,0.0,heterotroph_anaerobic,7.25,17835,Bacteria,acidophiles,17.0,49.0,31.0,3.5,8.0,6.0,2.5,8.0,7.25,7.25,facultative anaerobe,bacdive
+Jiangella_alkaliphila,302.15,9.1,1.0,1.0,heterotroph_aerobic,3.0,17822,Bacteria,alkaliphiles,20.0,37.0,29.0,6.1,10.1,9.1,3.0,3.0,,3.0,aerobe,bacdive
+Thermophagus_xiamenensis,323.15,7.0,1.0,0.0,heterotroph_anaerobic,3.0,17817,Bacteria,thermophiles,35.0,55.0,50.0,5.5,8.0,7.0,1.0,8.0,3.0,3.0,anaerobe,bacdive
+Alkalitalea_saponilacus,309.15,9.7,1.0,0.0,heterotroph_anaerobic,3.25,17816,Bacteria,alkaliphiles,8.0,40.0,36.0,7.5,10.5,9.7,2.03,8.0,3.25,3.25,anaerobe,bacdive
+Ruania_albidiflava,301.15,8.5,1.0,1.0,heterotroph_aerobic,5.0,17801,Bacteria,alkaliphiles,20.0,37.0,28.0,5.5,12.5,8.5,0.0,10.0,5.0,5.0,aerobe; facultative anaerobe,bacdive
+Salisaeta_longa,314.65,7.5,1.0,1.0,heterotroph_aerobic,10.0,17797,Bacteria,halophiles; thermophiles,25.0,50.0,41.5,6.0,9.0,7.5,5.0,20.0,10.0,10.0,aerobe,bacdive
+Rhodothermus_profundi,343.15,7.0,1.0,1.0,heterotroph_aerobic,2.5,17795,Bacteria,thermophiles,55.0,80.0,70.0,6.0,8.0,7.0,1.0,5.0,2.5,2.5,aerobe,bacdive
+Salinisphaera_orenii,300.65,7.0,1.0,1.0,heterotroph_aerobic,16.5,17789,Bacteria,halophiles,15.0,40.0,27.5,5.0,8.0,7.0,6.0,29.0,16.5,16.5,aerobe,bacdive
+Acetomicrobium_mobile,330.65,6.949999999999999,1.0,0.0,heterotroph_anaerobic,0.404,17777,Bacteria,thermophiles,35.0,65.0,57.5,5.4,8.7,6.949999999999999,0.0,1.5,0.404,0.404,anaerobe,bacdive
+Echinicola_pacifica,299.65,7.0,1.0,0.0,heterotroph_anaerobic,6.0,17719,Bacteria,halophiles,6.0,42.0,26.5,7.0,7.0,7.0,0.0,12.0,6.0,6.0,facultative anaerobe,bacdive
+Nitriliruptor_alkaliphilus,305.15,9.25,1.0,1.0,heterotroph_aerobic,1.45,17693,Bacteria,alkaliphiles; halophiles,28.0,32.0,32.0,8.2,10.6,9.25,0.38,11.6,1.45,1.45,aerobe,bacdive
+Ethanoligenens_harbinense,308.15,4.75,1.0,0.0,heterotroph_anaerobic,1.0,17689,Bacteria,acidophiles,20.0,44.0,35.0,3.5,9.0,4.75,0.0,2.0,1.0,1.0,anaerobe,bacdive
+Natronovirga_wadinatrunensis,324.15,9.9,1.0,0.0,heterotroph_anaerobic,2.3,17656,Bacteria,alkaliphiles; thermophiles,26.0,56.0,51.0,8.5,11.5,9.9,1.7,3.7,2.3,2.3,anaerobe,bacdive
+Natranaerobius_trueperi,325.15,9.5,1.0,0.0,heterotroph_anaerobic,2.2,17655,Bacteria,alkaliphiles; thermophiles,26.0,55.0,52.0,8.0,10.8,9.5,1.5,3.8,2.2,2.2,anaerobe,bacdive
+Vibrio_areninigrae,303.15,7.5,1.0,1.0,heterotroph_aerobic,4.25,17346,Bacteria,alkaliphiles,4.0,45.0,30.0,5.0,10.0,7.5,1.0,7.5,4.25,4.25,aerobe; facultative anaerobe,bacdive
+Photobacterium_swingsii,292.65,4.5,1.0,0.0,heterotroph_anaerobic,,17239,Bacteria,acidophiles,4.0,35.0,,3.0,6.0,,,,,,facultative anaerobe,bacdive
+Photobacterium_frigidiphilum,287.15,6.0,1.0,0.0,heterotroph_anaerobic,1.5,17232,Bacteria,psychrophiles,6.0,20.0,14.0,5.0,8.5,6.0,1.0,3.5,1.5,1.5,facultative anaerobe,bacdive
+Thermosinus_carboxydivorans,333.15,6.9,1.0,0.0,heterotroph_anaerobic,,17167,Bacteria,thermophiles,40.0,68.0,60.0,6.5,7.7,6.9,,,,,anaerobe,bacdive
+Pectinatus_brassicae,301.15,6.5,1.0,0.0,heterotroph_anaerobic,1.0,17147,Bacteria,acidophiles,10.0,40.0,28.0,3.8,8.5,6.5,0.0,3.0,1.0,1.0,anaerobe,bacdive
+Kosmotoga_shengliensis,338.15,7.0,1.0,0.0,heterotroph_anaerobic,1.5,17073,Bacteria,thermophiles,45.0,75.0,65.0,6.0,8.0,7.0,0.0,4.0,1.5,1.5,anaerobe,bacdive
+Kosmotoga_olearia,338.15,6.8,1.0,0.0,heterotroph_anaerobic,2.75,17071,Bacteria,thermophiles,20.0,80.0,65.0,5.5,8.0,6.8,2.5,3.0,2.75,2.75,anaerobe,bacdive
+Thermotoga_petrophila,353.15,7.0,1.0,0.0,heterotroph_anaerobic,1.0,17068,Bacteria,thermophiles,47.0,88.0,80.0,5.2,9.0,7.0,0.1,5.5,1.0,1.0,anaerobe,bacdive
+Marinitoga_okinawensis,330.65,5.64,1.0,0.0,heterotroph_anaerobic,3.25,17043,Bacteria,thermophiles,30.0,70.0,57.5,5.0,7.4,5.64,1.0,5.5,3.25,3.25,anaerobe,bacdive
+Marinitoga_hydrogenitolerans,333.15,6.0,1.0,0.0,heterotroph_anaerobic,,17042,Bacteria,thermophiles,35.0,65.0,60.0,4.8,8.5,6.0,,,,,anaerobe,bacdive
+Fervidobacterium_changbaicum,350.65,7.5,1.0,0.0,heterotroph_anaerobic,0.5,17038,Bacteria,thermophiles,55.0,90.0,77.5,6.4,8.5,7.5,0.0,1.0,,0.5,anaerobe,bacdive
+Iodobacter_limnosediminis,291.15,9.5,1.0,1.0,heterotroph_aerobic,0.5,132145,Bacteria,alkaliphiles,4.0,28.0,18.0,4.0,11.0,9.5,0.0,1.0,,0.5,aerobe,bacdive
+Enterococcus_ureilyticus,299.15,9.6,1.0,0.0,heterotroph_anaerobic,6.5,132143,Bacteria,alkaliphiles,10.0,42.0,26.0,9.6,9.6,9.6,6.5,6.5,6.5,6.5,facultative anaerobe,bacdive
+Enterococcus_rotai,299.15,9.6,1.0,0.0,heterotroph_anaerobic,6.5,132142,Bacteria,alkaliphiles,10.0,42.0,26.0,9.6,9.6,9.6,6.5,6.5,6.5,6.5,facultative anaerobe; microaerophile,bacdive
+Actinocrinis_puniceicyclus,295.65,5.6,1.0,1.0,heterotroph_aerobic,,132014,Bacteria,acidophiles,13.0,30.0,22.5,3.5,6.5,5.6,,,,,aerobe,bacdive
+Nocardiopsis_alkaliphila,302.15,9.75,1.0,1.0,heterotroph_aerobic,2.5,131849,Bacteria,alkaliphiles,10.0,45.0,29.0,7.0,12.0,9.75,0.0,10.0,2.5,2.5,aerobe,bacdive
+Extensimonas_vulgaris,321.15,7.25,1.0,1.0,heterotroph_aerobic,0.5,131261,Bacteria,thermophiles,15.0,50.0,48.0,5.5,8.5,7.25,0.0,2.0,0.5,0.5,aerobe,bacdive
+Maritimibacter_alkaliphilus,303.15,10.0,1.0,1.0,heterotroph_aerobic,2.75,130632,Bacteria,alkaliphiles,16.0,37.0,30.0,4.0,12.0,10.0,0.5,7.5,2.75,2.75,aerobe,bacdive
+Roseovarius_halotolerans,308.15,7.5,1.0,1.0,heterotroph_aerobic,3.5,130623,Bacteria,halophiles,10.0,45.0,35.0,7.5,7.5,7.5,0.5,20.0,3.5,3.5,aerobe,bacdive
+Desulfobulbus_alkaliphilus,306.15,9.4,1.0,0.0,heterotroph_anaerobic,1.16,130283,Bacteria,alkaliphiles,30.0,33.0,33.0,8.2,10.2,9.4,0.58,8.7,1.16,1.16,anaerobe,bacdive
+Desulfonatronobacter_acidivorans,308.15,10.0,1.0,0.0,heterotroph_anaerobic,3.48,130281,Bacteria,alkaliphiles,30.0,38.0,35.0,8.5,10.6,10.0,1.16,8.7,3.48,3.48,anaerobe,bacdive
+Acidihalobacter_ferrooxydans,309.15,1.8,1.0,1.0,chemo_aerobic,2.501232,24820,Bacteria,acidophiles; chemolithotrophs,26.0,43.0,36.0,1.0,3.0,1.8,0.35064,5.002464,2.501232,2.501232,aerobe,bacdive
+Kallotenue_papyrolyticum,328.15,7.5,1.0,1.0,heterotroph_aerobic,1.0,24804,Bacteria,thermophiles,45.0,65.0,55.0,5.6,9.0,7.5,0.0,2.0,,1.0,aerobe,bacdive
+Fodinibius_sediminis,301.15,7.0,1.0,1.0,heterotroph_aerobic,8.0,24788,Bacteria,halophiles,25.0,45.0,28.0,6.5,8.5,7.0,4.0,16.0,8.0,8.0,aerobe,bacdive
+Exiguobacterium_alkaliphilum,308.15,9.5,1.0,0.0,heterotroph_anaerobic,4.75,24783,Bacteria,alkaliphiles,5.0,40.0,35.0,6.5,12.0,9.5,0.0,9.5,,4.75,facultative anaerobe,bacdive
+Thermogemmatispora_carboxidivorans,328.15,6.0,1.0,1.0,heterotroph_aerobic,1.0,24745,Bacteria,thermophiles,40.0,65.0,55.0,4.1,8.0,6.0,1.0,1.0,,1.0,microaerophile,bacdive
+Gracilimonas_mengyeensis,301.15,7.5,1.0,0.0,heterotroph_anaerobic,6.5,24739,Bacteria,halophiles,20.0,37.0,28.0,6.5,8.0,7.5,2.0,15.0,6.5,6.5,facultative anaerobe,bacdive
+Nitritalea_halalkaliphila,310.15,10.0,1.0,1.0,heterotroph_aerobic,3.5,24722,Bacteria,alkaliphiles; halophiles,25.0,40.0,37.0,7.5,12.0,10.0,1.0,22.0,3.5,3.5,aerobe,bacdive
+Natranaerobaculum_magadiense,320.65,9.5,1.0,0.0,heterotroph_anaerobic,7.54,24716,Bacteria,alkaliphiles; thermophiles,20.0,57.0,47.5,7.5,10.7,9.5,0.0,8.99,7.54,7.54,anaerobe,bacdive
+Calderihabitans_maritimus,338.15,7.25,1.0,0.0,heterotroph_anaerobic,2.46,24651,Bacteria,halophiles; thermophiles,55.0,68.0,65.0,5.2,9.2,7.25,0.8,14.0,2.46,2.46,anaerobe,bacdive
+Cryobacterium_levicorallinum,284.15,9.0,1.0,1.0,heterotroph_aerobic,1.5,24187,Bacteria,psychrophiles,0.0,18.0,11.0,6.0,12.0,,0.0,3.0,,1.5,aerobe,bacdive
+Loigolactobacillus_iwatensis,303.15,5.25,1.0,0.0,heterotroph_anaerobic,5.25,24134,Bacteria,acidophiles,4.0,37.0,30.0,3.5,7.0,,4.0,6.5,,5.25,anaerobe; facultative anaerobe; microaerophile,bacdive
+Lacticaseibacillus_porcinae,299.15,4.65,1.0,0.0,heterotroph_anaerobic,3.0,24130,Bacteria,acidophiles,15.0,37.0,,3.9,5.4,,0.0,6.0,,3.0,facultative anaerobe; microaerophile,bacdive
+Natronobacterium_texcoconense,310.15,8.0,1.0,1.0,heterotroph_aerobic,17.4,24083,Archaea,halophiles,25.0,45.0,37.0,6.5,9.5,8.0,9.9,24.9,17.4,17.4,aerobe,bacdive
+Haloferax_mucosum,320.65,7.4,1.0,1.0,heterotroph_aerobic,17.4,24081,Archaea,halophiles; thermophiles,23.0,55.0,47.5,6.0,10.0,7.4,9.86,29.58,17.4,17.4,aerobe,bacdive
+Haloferax_elongans,326.15,7.4,1.0,1.0,heterotroph_aerobic,17.4,24080,Archaea,halophiles; thermophiles,30.0,55.0,53.0,7.0,9.0,7.4,9.86,29.58,17.4,17.4,aerobe,bacdive
+Natronococcus_roseus,314.15,9.25,1.0,1.0,heterotroph_aerobic,25.0,24068,Archaea,alkaliphiles; halophiles,30.0,50.0,41.0,8.0,11.0,9.25,15.0,30.0,25.0,25.0,aerobe,bacdive
+Halanaerobium_sehlinense,316.15,7.4,1.0,0.0,heterotroph_anaerobic,20.0,24065,Bacteria,halophiles,20.0,50.0,43.0,5.2,9.4,7.4,5.0,30.0,20.0,20.0,anaerobe,bacdive
+Thermolongibacillus_kozakliensis,333.15,9.0,1.0,1.0,heterotroph_aerobic,0.5,23771,Bacteria,thermophiles,40.0,70.0,60.0,5.0,11.0,9.0,0.5,0.5,0.5,0.5,aerobe,bacdive
+Amphibacillus_indicireducens,308.15,10.0,1.0,0.0,heterotroph_anaerobic,0.5,23741,Bacteria,alkaliphiles,17.0,39.0,35.0,9.0,12.0,10.0,0.0,7.0,0.5,0.5,facultative anaerobe; microaerophile,bacdive
+Oceanobacillus_indicireducens,312.15,10.0,1.0,1.0,heterotroph_aerobic,5.0,23737,Bacteria,alkaliphiles,18.0,48.0,39.0,7.0,12.0,10.0,0.0,10.0,5.0,5.0,aerobe,bacdive
+Bacillus_velezensis,302.15,7.25,1.0,1.0,heterotroph_aerobic,1.5,23706,Bacteria,acidophiles,15.0,45.0,29.0,2.0,10.0,7.25,0.0,12.0,1.5,1.5,aerobe,bacdive
+Litorilinea_aerophila,328.15,7.0,1.0,1.0,heterotroph_aerobic,0.5,23349,Bacteria,thermophiles,40.0,65.0,55.0,6.5,9.0,7.0,0.0,3.0,0.5,0.5,aerobe,bacdive
+Thermoanaerobacter_thermocopriae,343.15,7.0,1.0,0.0,heterotroph_anaerobic,2.0,23330,Bacteria,thermophiles,50.0,80.0,70.0,5.36,8.5,7.0,0.0,4.0,,2.0,anaerobe,bacdive
+Melghirimyces_profundicolus,325.65,7.0,1.0,1.0,heterotroph_aerobic,3.0,23327,Bacteria,halophiles; thermophiles,37.0,65.0,52.5,4.0,8.0,7.0,0.0,12.0,3.0,3.0,aerobe,bacdive
+Thalassococcus_halodurans,305.15,8.0,1.0,1.0,heterotroph_aerobic,4.0,23237,Bacteria,halophiles,12.0,44.0,32.0,6.0,10.0,8.0,2.0,18.0,4.0,4.0,aerobe,bacdive
+Palleronia_pelagia,305.65,7.5,1.0,1.0,heterotroph_aerobic,8.5,23234,Bacteria,halophiles,10.0,40.0,32.5,6.0,9.0,7.5,2.0,15.0,8.5,8.5,aerobe,bacdive
+Salipiger_bermudensis,304.65,8.5,1.0,1.0,heterotroph_aerobic,3.0,23230,Bacteria,halophiles,10.0,40.0,31.5,5.0,10.5,8.5,0.25,15.0,3.0,3.0,aerobe; facultative anaerobe,bacdive
+Desulfovectis_peckii,330.65,6.4,1.0,0.0,heterotroph_anaerobic,2.5,23186,Bacteria,thermophiles,50.0,65.0,57.5,5.9,9.2,6.4,0.0,4.0,2.5,2.5,anaerobe,bacdive
+Streptomonospora_sediminis,301.15,7.5,1.0,1.0,heterotroph_aerobic,3.5,23167,Bacteria,halophiles,15.0,45.0,28.0,6.0,9.0,7.5,0.0,20.0,3.5,3.5,aerobe,bacdive
+Methanothermobacter_tenebrarum,343.15,7.3,1.0,0.0,methanogen,1.0,23082,Archaea,methanogens; thermophiles,45.0,80.0,70.0,5.8,8.7,7.3,0.0,2.0,,1.0,anaerobe,bacdive
+Weissella_oryzae,299.15,6.45,1.0,0.0,heterotroph_anaerobic,5.25,23077,Bacteria,acidophiles,10.0,42.0,,3.9,9.0,,4.0,6.5,,5.25,facultative anaerobe; microaerophile,bacdive
+Fonticella_tunisiensis,328.15,7.0,1.0,0.0,heterotroph_anaerobic,1.0,22969,Bacteria,thermophiles,45.0,70.0,55.0,6.2,8.0,7.0,0.0,4.0,1.0,1.0,anaerobe,bacdive
+Caloramator_quimbayensis,323.15,7.0,1.0,0.0,heterotroph_anaerobic,,22962,Bacteria,thermophiles,37.0,55.0,50.0,6.0,8.0,7.0,,,,,anaerobe,bacdive
+Virgibacillus_alimentarius,310.15,10.0,1.0,1.0,heterotroph_aerobic,9.5,22931,Bacteria,alkaliphiles; halophiles,4.0,40.0,37.0,7.0,11.0,10.0,0.0,30.0,9.5,9.5,aerobe,bacdive
+Granulicella_tundricola,295.65,5.0,1.0,1.0,heterotroph_aerobic,1.0,22901,Bacteria,acidophiles,4.0,28.0,22.5,3.5,6.5,5.0,1.0,1.0,,1.0,aerobe,bacdive
+Granulicella_sapmiensis,295.65,4.5,1.0,1.0,heterotroph_aerobic,1.0,22900,Bacteria,acidophiles,4.0,26.0,22.5,3.5,7.0,4.5,1.0,1.0,,1.0,aerobe,bacdive
+Thalassospira_xianhensis,303.15,7.2,1.0,0.0,heterotroph_anaerobic,4.5,133545,Bacteria,halophiles,10.0,42.0,30.0,5.5,9.0,7.2,0.1,17.0,4.5,4.5,facultative anaerobe,bacdive
+Acidocella_aluminiidurans,302.65,4.5,1.0,1.0,heterotroph_aerobic,,133532,Bacteria,acidophiles,17.0,42.0,,3.0,7.0,4.5,,,,,aerobe,bacdive
+Alicyclobacillus_aeris,303.15,3.5,1.0,1.0,heterotroph_aerobic,3.0,133505,Bacteria,acidophiles,25.0,35.0,30.0,2.0,6.0,3.5,3.0,3.0,,3.0,aerobe,bacdive
+Marinimicrobium_locisalis,303.15,7.5,1.0,1.0,heterotroph_aerobic,2.0,133497,Bacteria,halophiles,4.0,40.0,30.0,6.0,8.0,7.5,1.0,18.0,2.0,2.0,aerobe,bacdive
+Kosakonia_oryzae,305.65,6.75,1.0,0.0,heterotroph_anaerobic,5.0,133472,Bacteria,acidophiles,10.0,40.0,32.5,3.5,10.0,6.75,5.0,5.0,5.0,5.0,facultative anaerobe,bacdive
+Thermotalea_metallivorans,328.15,8.0,1.0,0.0,heterotroph_anaerobic,4.0,133444,Bacteria,thermophiles,30.0,55.0,55.0,6.5,9.0,8.0,4.0,4.0,,4.0,anaerobe,bacdive
+Jeotgalibacillus_alkaliphilus,305.65,10.5,1.0,1.0,heterotroph_aerobic,10.0,133266,Bacteria,alkaliphiles,25.0,45.0,32.5,9.0,12.0,10.5,8.0,24.0,10.0,10.0,aerobe,bacdive
+Piscinibacter_defluvii,280.15,7.0,1.0,1.0,heterotroph_aerobic,0.0,133221,Bacteria,psychrophiles,7.0,40.0,7.0,6.0,9.5,7.0,0.0,0.5,0.0,0.0,aerobe,bacdive
+Polygonibacillus_indicireducens,309.15,10.0,1.0,0.0,heterotroph_anaerobic,3.0,133209,Bacteria,alkaliphiles,10.0,45.0,36.0,8.0,12.0,10.0,0.0,10.0,3.0,3.0,facultative anaerobe,bacdive
+Flavobacterium_terriphilum,303.4,8.25,1.0,1.0,heterotroph_aerobic,0.5,133149,Bacteria,alkaliphiles,4.0,35.0,30.25,7.0,10.0,8.25,0.0,2.0,0.5,0.5,aerobe,bacdive
+Hymenobacter_glacieicola,283.15,6.0,1.0,1.0,heterotroph_aerobic,,133140,Bacteria,psychrophiles,4.0,30.0,10.0,6.0,9.0,6.0,,,,,aerobe,bacdive
+Frankia_coriariae,301.15,9.5,1.0,1.0,heterotroph_aerobic,1.0,133112,Bacteria,alkaliphiles,25.0,30.0,28.0,7.0,9.5,9.5,0.0,2.0,,1.0,aerobe,bacdive
+Haloactinomyces_albus,301.15,7.5,1.0,1.0,heterotroph_aerobic,20.0,133110,Bacteria,halophiles,20.0,45.0,28.0,5.0,12.0,7.5,10.0,35.0,20.0,20.0,aerobe,bacdive
+Oharaeibacter_diazotrophicus,301.15,7.0,1.0,1.0,heterotroph_aerobic,1.0,133086,Bacteria,acidophiles,5.0,40.0,28.0,3.0,8.0,7.0,0.0,2.0,,1.0,aerobe,bacdive
+Desulfitispora_elongata,311.15,9.4,1.0,0.0,heterotroph_anaerobic,,133076,Bacteria,alkaliphiles,35.0,41.0,,8.3,10.5,9.4,,,,,anaerobe,bacdive
+Desulfonatronospira_sulfatiphila,308.15,9.85,1.0,0.0,heterotroph_anaerobic,,133075,Bacteria,alkaliphiles,30.0,40.0,,9.0,10.3,9.85,,,,,anaerobe,bacdive
+Lactobacillus_colini,310.15,5.25,1.0,0.0,heterotroph_anaerobic,1.0,133069,Bacteria,acidophiles,25.0,45.0,37.0,3.5,10.0,5.25,0.5,3.0,1.0,1.0,facultative anaerobe; microaerophile,bacdive
+Citrobacter_europaeus,300.65,7.5,1.0,0.0,heterotroph_anaerobic,7.5,133060,Bacteria,halophiles,5.0,50.0,,5.0,10.0,,0.0,15.0,,7.5,facultative anaerobe,bacdive
+Rufibacter_ruber,301.65,9.0,1.0,1.0,heterotroph_aerobic,1.0,133023,Bacteria,alkaliphiles,4.0,45.0,28.5,7.0,11.0,9.0,0.0,2.0,1.0,1.0,aerobe,bacdive
+Pedobacter_psychrotolerans,283.15,9.0,1.0,1.0,heterotroph_aerobic,1.5,133008,Bacteria,psychrophiles,0.0,30.0,10.0,5.0,10.0,9.0,0.0,3.0,,1.5,aerobe,bacdive
+Aquisalinus_luteolus,310.15,7.0,1.0,1.0,heterotroph_aerobic,4.25,132998,Bacteria,halophiles,4.0,42.0,37.0,6.0,8.5,7.0,0.5,11.0,4.25,4.25,aerobe,bacdive
+Kushneria_indalinina,300.65,7.0,1.0,1.0,heterotroph_aerobic,8.75,132885,Bacteria,halophiles,15.0,40.0,27.5,5.0,9.0,7.0,3.0,25.0,8.75,8.75,aerobe,bacdive
+Serpentinicella_alkaliphila,310.15,9.5,1.0,0.0,heterotroph_anaerobic,0.1,132680,Bacteria,alkaliphiles,30.0,43.0,37.0,7.8,10.1,9.5,0.0,4.0,0.1,0.1,anaerobe,bacdive
+Wukongibacter_baidiensis,303.15,8.0,1.0,0.0,heterotroph_anaerobic,,132678,Bacteria,acidophiles,10.0,45.0,30.0,2.0,10.0,8.0,,,,,anaerobe,bacdive
+Arenimicrobium_luteum,309.45,6.25,1.0,1.0,heterotroph_aerobic,0.0,132622,Bacteria,acidophiles,8.0,44.6,36.3,3.5,9.5,6.25,0.0,0.25,0.0,0.0,aerobe,bacdive
+Tepidibacillus_infernus,323.15,7.4,1.0,0.0,heterotroph_anaerobic,1.5,132590,Bacteria,thermophiles,25.0,58.0,50.0,5.6,8.8,7.4,0.0,8.5,1.5,1.5,aerotolerant; anaerobe,bacdive
+Paenibacillus_cisolokensis,320.65,6.5,1.0,1.0,heterotroph_aerobic,1.0,132589,Bacteria,thermophiles,37.0,55.0,47.5,5.7,9.0,6.5,0.0,2.0,,1.0,aerobe,bacdive
+Natrarchaeobaculum_aegyptiacum,325.15,9.25,1.0,1.0,heterotroph_aerobic,22.996140000000004,132586,Archaea,alkaliphiles; thermophiles,30.0,56.0,52.0,7.5,10.5,9.25,18.993000000000002,26.999280000000002,22.996140000000004,22.996140000000004,aerobe,bacdive
+Pyrococcus_kukulkanii,378.15,7.0,1.0,0.0,heterotroph_anaerobic,2.75,132578,Archaea,acidophiles; thermophiles,70.0,112.0,105.0,3.5,8.5,7.0,1.5,7.0,2.75,2.75,anaerobe,bacdive
+Dissulfurirhabdus_thermomarina,323.15,6.25,1.0,0.0,chemo_anaerobic,2.25,132569,Bacteria,thermophiles,25.0,58.0,50.0,5.0,7.0,6.25,0.5,4.0,2.25,2.25,anaerobe,bacdive
+Corynebacterium_faecale,301.15,7.5,1.0,0.0,heterotroph_anaerobic,1.0,132560,Bacteria,alkaliphiles; halophiles,10.0,45.0,28.0,6.0,10.0,7.5,0.0,13.0,1.0,1.0,facultative anaerobe,bacdive
+Alkalicoccus_urumqiensis,310.15,9.0,1.0,1.0,heterotroph_aerobic,6.3,132547,Bacteria,alkaliphiles; halophiles,8.0,41.0,37.0,6.5,10.0,9.0,1.3,25.3,6.3,6.3,aerobe,bacdive
+Phytoactinopolyspora_alkaliphila,303.15,9.5,1.0,1.0,heterotroph_aerobic,4.0,132519,Bacteria,alkaliphiles; halophiles,15.0,45.0,30.0,6.0,11.0,9.5,0.0,13.0,4.0,4.0,aerobe,bacdive
+Saccharopolyspora_thermophila,316.65,8.0,1.0,1.0,heterotroph_aerobic,3.5,132513,Bacteria,halophiles; thermophiles,25.0,60.0,43.5,6.0,11.0,8.0,0.0,12.0,3.5,3.5,aerobe,bacdive
+Lysobacter_tolerans,301.15,8.0,1.0,1.0,heterotroph_aerobic,0.5,132485,Bacteria,acidophiles,25.0,40.0,28.0,3.0,10.0,8.0,0.0,1.0,,0.5,aerobe,bacdive
+Desulfurella_amilsii,323.15,6.25,1.0,0.0,heterotroph_anaerobic,,132457,Bacteria,acidophiles; thermophiles,20.0,52.0,50.0,3.0,7.0,6.25,,3.8,,,anaerobe,bacdive
+Streptosporangium_saharense,304.15,7.0,1.0,1.0,heterotroph_aerobic,0.5,132441,Bacteria,acidophiles; alkaliphiles,20.0,42.0,31.0,3.0,12.0,7.0,0.0,1.0,,0.5,aerobe,bacdive
+Mongoliibacter_ruber,299.65,9.5,1.0,1.0,heterotroph_aerobic,1.25,132419,Bacteria,alkaliphiles,4.0,40.0,26.5,7.5,11.5,9.5,0.0,6.0,1.25,1.25,aerobe,bacdive
+Paludisphaera_borealis,293.15,5.25,1.0,1.0,heterotroph_aerobic,0.25,132417,Bacteria,acidophiles,6.0,30.0,20.0,3.5,6.5,5.25,0.0,0.5,,0.25,aerobe,bacdive
+Brevibacillus_sediminis,325.65,7.0,1.0,1.0,heterotroph_aerobic,0.75,132383,Bacteria,thermophiles,37.0,65.0,52.5,6.0,8.0,7.0,0.0,1.5,,0.75,aerobe,bacdive
+Companilactobacillus_insicii,303.15,5.95,1.0,1.0,heterotroph_aerobic,5.0,132362,Bacteria,acidophiles,8.0,45.0,30.0,3.9,8.0,,0.0,10.0,,5.0,facultative aerobe,bacdive
+Silvibacterium_dinghuense,305.65,4.25,1.0,1.0,heterotroph_aerobic,0.5,132354,Bacteria,acidophiles,10.0,37.0,32.5,3.5,8.0,4.25,0.0,1.0,,0.5,aerobe,bacdive
+Occallatibacter_savannae,307.65,4.75,1.0,1.0,heterotroph_aerobic,0.0,132353,Bacteria,acidophiles,11.0,40.0,34.5,3.5,6.5,4.75,0.0,0.5,0.0,0.0,aerobe,bacdive
+Occallatibacter_riparius,304.65,5.75,1.0,1.0,heterotroph_aerobic,0.5,132351,Bacteria,acidophiles,11.0,40.0,31.5,3.5,8.5,5.75,0.0,1.0,0.5,0.5,aerobe,bacdive
+Edaphobacter_dinghuensis,303.65,4.5,1.0,1.0,heterotroph_aerobic,,132350,Bacteria,acidophiles,10.0,33.0,30.5,3.5,5.5,,,,,,aerobe,bacdive
+Alkalibacterium_iburiense,306.65,10.5,1.0,0.0,heterotroph_anaerobic,8.0,134116,Bacteria,alkaliphiles; halophiles,5.0,45.0,33.5,9.0,12.0,10.5,0.0,14.0,8.0,8.0,facultative anaerobe,bacdive
+Oceanobacillus_oncorhynchi,306.15,9.5,1.0,1.0,heterotroph_aerobic,7.0,134115,Bacteria,alkaliphiles,15.0,40.0,33.0,6.0,10.0,9.5,0.0,23.0,7.0,7.0,aerobe,bacdive
+Alkalihalobacterium_bogoriense,310.15,10.0,1.0,1.0,heterotroph_aerobic,5.8,134104,Bacteria,alkaliphiles,10.0,40.0,37.0,8.0,11.0,10.0,5.8,11.6,5.8,5.8,aerobe,bacdive
+Rubrobacter_taiwanensis,333.15,8.0,1.0,1.0,heterotroph_aerobic,2.5,134093,Bacteria,thermophiles,30.0,70.0,60.0,6.0,11.0,8.0,0.0,5.0,2.5,2.5,aerobe,bacdive
+Paenibacillus_antarcticus,285.65,6.0,1.0,0.0,heterotroph_anaerobic,2.0,134087,Bacteria,psychrophiles,4.0,31.0,12.5,6.0,6.0,,0.0,4.0,2.0,2.0,facultative anaerobe,bacdive
+Gluconacetobacter_takamatsuzukensis,298.15,4.9,1.0,1.0,heterotroph_aerobic,,134019,Bacteria,acidophiles,15.0,30.0,25.0,3.0,6.8,,,,,,aerobe,bacdive
+Gluconacetobacter_tumulisoli,298.15,4.9,1.0,1.0,heterotroph_aerobic,,134018,Bacteria,acidophiles,15.0,30.0,25.0,3.0,6.8,,,,,,aerobe,bacdive
+Gluconacetobacter_aggeris,298.15,4.9,1.0,1.0,heterotroph_aerobic,,134017,Bacteria,acidophiles,15.0,30.0,25.0,3.0,6.8,,,,,,aerobe,bacdive
+Cohaesibacter_haloalkalitolerans,300.65,7.5,1.0,0.0,heterotroph_anaerobic,3.5,134000,Bacteria,halophiles,15.0,40.0,27.5,5.5,9.5,7.5,1.0,20.0,3.5,3.5,facultative anaerobe,bacdive
+Mongoliicoccus_alkaliphilus,303.15,9.5,1.0,1.0,heterotroph_aerobic,2.5,133993,Bacteria,alkaliphiles,30.0,30.0,30.0,8.0,12.0,9.5,0.0,5.0,,2.5,aerobe,bacdive
+Litoribacter_ruber,303.15,9.5,1.0,1.0,heterotroph_aerobic,2.5,133992,Bacteria,alkaliphiles,30.0,30.0,30.0,8.0,12.0,9.5,0.0,5.0,,2.5,aerobe,bacdive
+Paenalcaligenes_hermetiae,310.15,6.0,1.0,0.0,heterotroph_anaerobic,1.5,133980,Bacteria,halophiles,15.0,42.0,37.0,5.0,9.0,6.0,0.0,15.0,1.5,1.5,facultative anaerobe,bacdive
+Salinisphaera_japonica,295.65,5.25,1.0,1.0,heterotroph_aerobic,8.75,133949,Bacteria,acidophiles; halophiles,4.0,30.0,22.5,3.8,9.5,5.25,1.0,30.0,8.75,8.75,aerobe,bacdive
+Neobacillus_thermocopriae,323.15,7.2,1.0,0.0,heterotroph_anaerobic,1.0,133927,Bacteria,thermophiles,40.0,60.0,50.0,6.0,10.0,7.2,0.0,3.0,1.0,1.0,facultative anaerobe,bacdive
+Lentisphaera_marina,293.15,8.0,1.0,1.0,heterotroph_aerobic,2.5,133917,Bacteria,halophiles,10.0,30.0,20.0,7.0,9.0,8.0,1.0,15.0,2.5,2.5,aerobe,bacdive
+Alkalispirochaeta_alkalica,310.65,9.75,1.0,0.0,heterotroph_anaerobic,6.25,133913,Bacteria,alkaliphiles; halophiles,15.0,40.0,37.5,8.0,10.0,9.75,0.0,12.0,6.25,6.25,anaerobe,bacdive
+Tepidimonas_fonticaldi,328.15,7.0,1.0,1.0,heterotroph_aerobic,0.2,133882,Bacteria,thermophiles,35.0,60.0,55.0,7.0,9.0,7.0,0.0,1.0,0.2,0.2,aerobe,bacdive
+Paracoccus_tibetensis,301.15,9.5,1.0,1.0,heterotroph_aerobic,2.5,133854,Bacteria,alkaliphiles,10.0,35.0,28.0,8.5,13.0,9.5,0.0,5.0,,2.5,aerobe,bacdive
+Endobacter_medicaginis,301.15,6.0,1.0,1.0,heterotroph_aerobic,,133844,Bacteria,acidophiles,20.0,37.0,28.0,3.5,7.0,6.0,,,,,aerobe,bacdive
+Haloferula_chungangensis,303.15,6.5,1.0,1.0,heterotroph_aerobic,7.5,133813,Bacteria,halophiles,4.0,37.0,30.0,6.5,9.5,6.5,0.0,15.0,,7.5,aerobe,bacdive
+Cobetia_amphilecti,309.15,8.0,1.0,1.0,heterotroph_aerobic,5.5,133778,Bacteria,halophiles,4.0,42.0,36.0,5.0,10.5,8.0,0.0,20.0,5.5,5.5,aerobe,bacdive
+Fulvivirga_imtechensis,305.65,7.5,1.0,1.0,heterotroph_aerobic,4.0,133772,Bacteria,halophiles,20.0,40.0,32.5,7.0,8.0,,0.0,15.0,4.0,4.0,aerobe,bacdive
+Pseudidiomarina_aquimaris,298.15,7.5,1.0,1.0,heterotroph_aerobic,3.5,133757,Bacteria,halophiles,10.0,45.0,25.0,6.0,11.0,7.5,0.5,15.0,3.5,3.5,aerobe,bacdive
+Gluconacetobacter_asukensis,298.15,4.9,1.0,1.0,heterotroph_aerobic,,133744,Bacteria,acidophiles,15.0,30.0,25.0,3.0,6.8,,,,,,aerobe,bacdive
+Gluconacetobacter_tumulicola,298.15,4.9,1.0,1.0,heterotroph_aerobic,,133743,Bacteria,acidophiles,15.0,30.0,25.0,3.0,6.8,,,,,,aerobe,bacdive
+Flavobacterium_urumqiense,287.65,7.0,1.0,1.0,heterotroph_aerobic,0.25,133685,Bacteria,psychrophiles,2.0,17.0,14.5,6.0,9.5,7.0,0.0,0.5,,0.25,aerobe,bacdive
+Flavobacterium_xueshanense,287.15,7.0,1.0,1.0,heterotroph_aerobic,0.25,133684,Bacteria,psychrophiles,2.0,18.0,14.0,6.0,9.0,7.0,0.0,0.5,,0.25,aerobe,bacdive
+Lentibacter_algarum,298.15,5.5,1.0,1.0,heterotroph_aerobic,,133683,Bacteria,acidophiles,22.0,28.0,,2.0,9.0,,,,,,aerobe,bacdive
+Cellulosibacter_alkalithermophilus,328.15,9.5,1.0,0.0,heterotroph_anaerobic,,133658,Bacteria,alkaliphiles; thermophiles,50.0,65.0,55.0,8.0,10.0,9.5,,,,,anaerobe,bacdive
+Asaia_krungthepensis,303.15,3.25,1.0,1.0,heterotroph_aerobic,,133653,Bacteria,acidophiles,30.0,30.0,,3.0,3.5,3.25,,,,,aerobe,bacdive
+Mucilaginibacter_gossypiicola,301.15,6.5,1.0,1.0,heterotroph_aerobic,0.5,133596,Bacteria,acidophiles,20.0,30.0,28.0,2.0,8.0,6.5,0.5,0.5,0.5,0.5,aerobe,bacdive
+Paraburkholderia_acidipaludis,303.15,5.5,1.0,1.0,heterotroph_aerobic,,133586,Bacteria,acidophiles,17.0,37.0,30.0,3.0,8.0,5.5,,,,,aerobe,bacdive
+Thermosporothrix_hazakensis,323.15,7.0,1.0,1.0,heterotroph_aerobic,,133585,Bacteria,thermophiles,31.0,58.0,50.0,5.4,8.7,7.0,,,,,aerobe,bacdive
+Kangiella_japonica,304.65,9.0,1.0,1.0,heterotroph_aerobic,2.5,133576,Bacteria,alkaliphiles; halophiles,4.0,42.0,31.5,5.5,11.0,9.0,0.5,13.0,2.5,2.5,aerobe,bacdive
+Persicobacter_psychrovividus,298.15,7.0,1.0,0.0,heterotroph_anaerobic,5.0,133569,Bacteria,acidophiles,5.0,45.0,25.0,3.0,11.0,7.0,1.0,7.0,5.0,5.0,facultative anaerobe,bacdive
+Natronorubrum_sediminis,310.15,9.0,1.0,1.0,heterotroph_aerobic,19.72,133563,Archaea,halophiles,25.0,50.0,37.0,8.0,11.0,9.0,14.5,29.0,19.72,19.72,aerobe,bacdive
+Paraburkholderia_heleia,305.15,5.0,1.0,1.0,heterotroph_aerobic,,133562,Bacteria,acidophiles,17.0,42.0,32.0,3.5,9.0,5.0,,,,,aerobe,bacdive
+Natronorubrum_daqingense,308.15,10.0,1.0,1.0,heterotroph_aerobic,2.25,133550,Archaea,alkaliphiles,20.0,50.0,35.0,8.0,10.5,10.0,1.7,5.5,2.25,2.25,aerobe,bacdive
+Anoxybacillus_rupiensis,333.15,7.5,1.0,0.0,heterotroph_anaerobic,0.5,140522,Bacteria,thermophiles,40.0,65.0,60.0,5.0,9.5,7.5,0.0,3.0,0.5,0.5,facultative anaerobe,bacdive
+Psychromonas_aquatilis,294.9,6.75,1.0,1.0,heterotroph_aerobic,1.5,140472,Bacteria,psychrophiles,4.0,30.0,21.75,6.5,8.0,6.75,0.0,7.0,1.5,1.5,aerobe,bacdive
+Rhodanobacter_humi,300.65,8.0,1.0,1.0,heterotroph_aerobic,0.0,140469,Bacteria,alkaliphiles,15.0,35.0,27.5,4.5,11.0,8.0,0.0,4.0,0.0,0.0,aerobe,bacdive
+Halalkalibacter_kiskunsagensis,299.65,9.5,1.0,0.0,heterotroph_anaerobic,6.0,140404,Bacteria,alkaliphiles,10.0,40.0,26.5,7.0,12.0,9.5,5.0,10.0,6.0,6.0,facultative anaerobe,bacdive
+Nocardia_heshunensis,293.65,5.5,1.0,1.0,heterotroph_aerobic,1.0,140373,Bacteria,psychrophiles,4.0,50.0,20.5,4.0,8.0,5.5,0.0,4.0,1.0,1.0,aerobe,bacdive
+Micrococcoides_hystricis,301.65,9.5,1.0,1.0,heterotroph_aerobic,1.5,140349,Bacteria,alkaliphiles,4.0,50.0,28.5,7.0,11.0,9.5,1.0,8.0,1.5,1.5,aerobe,bacdive
+Naumannella_cuiyingiana,301.65,8.0,1.0,1.0,heterotroph_aerobic,6.0,140343,Bacteria,halophiles,20.0,37.0,,6.0,10.0,,0.0,12.0,,6.0,aerobe,bacdive
+Clostridium_tepidum,320.65,7.75,1.0,0.0,heterotroph_anaerobic,1.25,140317,Bacteria,thermophiles,30.0,55.0,47.5,6.0,9.5,,0.0,2.5,,1.25,anaerobe,bacdive
+Bifidobacterium_apri,310.15,6.5,1.0,0.0,heterotroph_anaerobic,,140310,Bacteria,acidophiles,10.0,49.0,37.0,3.5,7.5,6.5,,,,,anaerobe,bacdive
+Desulfurobacterium_indicum,338.15,6.0,1.0,0.0,chemo_anaerobic,2.5,140298,Bacteria,chemolithotrophs; thermophiles,40.0,75.0,65.0,5.0,8.0,6.0,1.0,4.5,2.5,2.5,anaerobe,bacdive
+Alkaliphilus_namsaraevii,303.15,9.95,1.0,0.0,heterotroph_anaerobic,4.0,140294,Bacteria,alkaliphiles,25.0,47.0,30.0,7.0,10.7,9.95,0.5,15.0,4.0,4.0,aerotolerant,bacdive
+Calorithrix_insularis,328.15,6.6,1.0,0.0,heterotroph_anaerobic,2.0,140271,Bacteria,thermophiles,35.0,60.0,55.0,6.3,7.2,6.6,0.5,6.0,2.0,2.0,aerotolerant; anaerobe,bacdive
+Defluviitalea_raffinosedens,323.15,7.5,1.0,0.0,heterotroph_anaerobic,0.0,140265,Bacteria,halophiles; thermophiles,40.0,65.0,50.0,6.5,8.0,7.5,0.0,20.0,0.0,0.0,anaerobe,bacdive
+Thermodesulfobium_acidiphilum,327.15,4.9,1.0,0.0,chemo_anaerobic,,140262,Bacteria,acidophiles; chemolithotrophs; thermophiles,37.0,65.0,54.0,3.7,6.5,4.9,,1.0,,,anaerobe,bacdive
+Rapidithrix_thailandica,300.65,7.5,1.0,1.0,heterotroph_aerobic,,140017,Bacteria,alkaliphiles,25.0,30.0,27.5,5.0,10.0,7.5,,,,,aerobe,bacdive
+Marinomonas_arctica,299.15,7.5,1.0,1.0,heterotroph_aerobic,6.0,134354,Bacteria,halophiles,0.0,37.0,26.0,5.0,10.0,7.5,0.0,12.0,6.0,6.0,aerobe,bacdive
+Sphingobacterium_siyangense,306.65,7.0,1.0,1.0,heterotroph_aerobic,1.0,134347,Bacteria,acidophiles,4.0,42.0,33.5,3.0,10.0,7.0,0.0,4.0,1.0,1.0,aerobe,bacdive
+Halobacterium_salinarum,311.65,7.25,1.0,1.0,heterotroph_aerobic,22.33,134335,Archaea,halophiles,20.0,60.0,38.5,5.0,8.0,7.25,15.08,24.94,22.33,22.33,facultative anaerobe,bacdive
+Streptacidiphilus_melanogenes,304.65,5.5,1.0,1.0,heterotroph_aerobic,,134322,Bacteria,acidophiles,28.0,35.0,,3.0,8.0,,,,,,aerobe,bacdive
+Streptacidiphilus_rugosus,304.65,5.5,1.0,1.0,heterotroph_aerobic,,134321,Bacteria,acidophiles,28.0,35.0,,3.0,8.0,,,,,,aerobe,bacdive
+Chromohalobacter_japonicus,301.65,7.5,1.0,1.0,heterotroph_aerobic,10.0,134283,Bacteria,halophiles,15.0,42.0,28.5,5.5,9.0,7.5,5.0,25.0,10.0,10.0,aerobe,bacdive
+Alkalimonas_collagenimarina,306.15,9.25,1.0,1.0,heterotroph_aerobic,1.0,134258,Bacteria,alkaliphiles,5.0,37.0,33.0,7.0,10.5,9.25,0.0,10.0,1.0,1.0,aerobe,bacdive
+Salimicrobium_luteum,310.15,7.75,1.0,1.0,heterotroph_aerobic,10.0,134252,Bacteria,halophiles,10.0,44.0,37.0,6.5,8.0,7.75,2.0,27.0,10.0,10.0,aerobe,bacdive
+Virgibacillus_chiguensis,313.15,7.5,1.0,1.0,heterotroph_aerobic,7.5,134251,Bacteria,halophiles,15.0,50.0,40.0,5.0,9.0,7.5,0.0,30.0,7.5,7.5,aerobe,bacdive
+Natronorubrum_sulfidifaciens,318.65,8.95,1.0,1.0,heterotroph_aerobic,18.0,134219,Archaea,alkaliphiles; halophiles; thermophiles,20.0,55.0,45.5,8.0,10.0,8.95,12.0,28.0,18.0,18.0,aerobe,bacdive
+Shewanella_psychrophila,285.65,7.0,1.0,0.0,heterotroph_anaerobic,3.5,134206,Bacteria,psychrophiles,0.0,20.0,12.5,6.0,8.0,7.0,1.0,7.2,3.5,3.5,facultative anaerobe,bacdive
+Natrinema_limicola,320.65,7.25,1.0,1.0,heterotroph_aerobic,0.29,134201,Archaea,thermophiles,30.0,61.0,47.5,6.5,9.0,7.25,0.0,4.06,0.29,0.29,aerobe,bacdive
+Gillisia_myxillae,289.15,8.0,1.0,1.0,heterotroph_aerobic,5.0,134200,Bacteria,psychrophiles,4.0,30.0,16.0,5.0,10.0,8.0,2.0,10.0,5.0,5.0,aerobe,bacdive
+Leeuwenhoekiella_blandensis,302.15,7.0,1.0,1.0,heterotroph_aerobic,3.0,134192,Bacteria,halophiles,10.0,41.0,29.0,7.0,7.0,7.0,0.0,17.0,3.0,3.0,aerobe,bacdive
+Caldalkalibacillus_thermarum,333.15,8.5,1.0,1.0,heterotroph_aerobic,3.0,134179,Bacteria,thermophiles,45.0,65.0,60.0,7.5,10.0,8.5,0.0,6.0,3.0,3.0,aerobe,bacdive
+Roseivirga_halotolerans,302.15,8.5,1.0,1.0,heterotroph_aerobic,6.0,134177,Bacteria,alkaliphiles; halophiles,12.0,36.0,29.0,5.0,10.0,8.5,0.0,12.0,,6.0,aerobe,bacdive
+Thermostaphylospora_grisealba,323.15,8.5,1.0,1.0,heterotroph_aerobic,1.0,158325,Bacteria,alkaliphiles; thermophiles,40.0,60.0,50.0,6.0,11.0,8.5,0.0,2.0,,1.0,aerobe,bacdive
+Tunturiibacter_lichenicola,298.15,4.949999999999999,1.0,1.0,heterotroph_aerobic,0.5,158304,Bacteria,acidophiles,7.0,37.0,25.0,3.4,7.0,4.949999999999999,0.0,1.0,,0.5,aerobe,bacdive
+Acidocella_aquatica,301.15,4.5,1.0,1.0,heterotroph_aerobic,,158255,Bacteria,acidophiles,4.0,35.0,28.0,3.0,6.2,4.5,,,,,aerobe,bacdive
+Puia_dinghuensis,301.15,4.0,1.0,1.0,heterotroph_aerobic,0.0,141170,Bacteria,acidophiles,16.0,33.0,28.0,3.0,6.0,4.0,0.0,0.5,0.0,0.0,aerobe,bacdive
+Micromonospora_grosourdyae,300.65,9.5,1.0,1.0,heterotroph_aerobic,1.5,141169,Bacteria,alkaliphiles,20.0,37.0,27.5,7.0,11.0,9.5,0.0,3.0,,1.5,aerobe,bacdive
+Pedobacter_kyonggii,292.15,7.5,1.0,1.0,heterotroph_aerobic,0.0,141159,Bacteria,psychrophiles,0.0,32.0,19.0,5.0,10.0,7.5,0.0,1.5,0.0,0.0,aerobe,bacdive
+Egibacter_rhizosphaerae,305.65,9.5,1.0,1.0,heterotroph_aerobic,11.0,141132,Bacteria,alkaliphiles; halophiles,25.0,50.0,32.5,7.0,11.0,9.5,8.0,25.0,11.0,11.0,aerobe,bacdive
+Cuniculiplasma_divulgatum,311.65,1.1,1.0,0.0,heterotroph_anaerobic,,141129,Archaea,acidophiles,10.0,48.0,38.5,0.5,4.0,1.1,,,,,facultative anaerobe,bacdive
+Franconibacter_daqui,305.65,7.5,1.0,0.0,heterotroph_anaerobic,1.5,141095,Bacteria,alkaliphiles,10.0,50.0,32.5,4.0,11.0,7.5,0.0,5.0,1.5,1.5,facultative anaerobe,bacdive
+Alkalispirochaeta_cellulosivorans,307.15,9.75,1.0,0.0,heterotroph_anaerobic,1.0,141088,Bacteria,alkaliphiles,15.0,40.0,34.0,9.0,11.0,9.75,0.0,10.0,1.0,1.0,anaerobe,bacdive
+Fermentibacillus_polygoni,304.65,10.0,1.0,0.0,heterotroph_anaerobic,0.0,141069,Bacteria,alkaliphiles,12.0,40.0,31.5,7.5,12.0,10.0,0.0,5.0,0.0,0.0,facultative anaerobe,bacdive
+Petrothermobacter_organivorans,328.15,7.0,1.0,0.0,heterotroph_anaerobic,2.5,141042,Bacteria,thermophiles,25.0,60.0,55.0,6.0,8.0,7.0,0.0,6.0,2.5,2.5,anaerobe,bacdive
+Paralkalibacillus_indicireducens,306.15,9.5,1.0,0.0,heterotroph_anaerobic,7.0,141039,Bacteria,alkaliphiles,18.0,40.0,33.0,8.0,11.0,9.5,0.0,10.0,7.0,7.0,facultative anaerobe,bacdive
+Bifidobacterium_vansinderenii,306.65,6.0,1.0,0.0,heterotroph_anaerobic,,141014,Bacteria,acidophiles,25.0,42.0,,3.5,6.0,6.0,,,,,facultative anaerobe,bacdive
+Prauserella_oleivorans,318.15,7.0,1.0,1.0,heterotroph_aerobic,4.0,141005,Bacteria,halophiles,25.0,55.0,45.0,6.0,9.5,7.0,0.0,12.5,4.0,4.0,aerobe,bacdive
+Conyzicola_nivalis,287.15,7.0,1.0,1.0,heterotroph_aerobic,1.0,140951,Bacteria,psychrophiles,0.0,40.0,14.0,6.0,10.0,7.0,0.0,6.0,1.0,1.0,aerobe,bacdive
+Thermostilla_marina,328.15,7.5,1.0,0.0,heterotroph_anaerobic,3.0,140938,Bacteria,thermophiles,30.0,68.0,55.0,5.0,9.0,7.5,0.8,4.5,3.0,3.0,facultative anaerobe,bacdive
+Novosphingobium_colocasiae,293.15,7.5,1.0,1.0,heterotroph_aerobic,0.0,140931,Bacteria,acidophiles,10.0,37.0,20.0,3.0,9.0,7.5,0.0,1.0,0.0,0.0,aerobe,bacdive
+Nonomuraea_thermotolerans,319.15,8.5,1.0,1.0,heterotroph_aerobic,0.5,140930,Bacteria,alkaliphiles; thermophiles,25.0,60.0,46.0,7.0,11.0,8.5,0.0,2.0,0.5,0.5,aerobe,bacdive
+Nitrincola_alkalisediminis,310.15,9.5,1.0,1.0,heterotroph_aerobic,2.3376,140898,Bacteria,alkaliphiles,37.0,37.0,37.0,7.5,11.0,9.5,2.3376,3.5064,2.3376,2.3376,aerobe,bacdive
+Leeuwenhoekiella_nanhaiensis,303.15,7.0,1.0,1.0,heterotroph_aerobic,3.5,140891,Bacteria,halophiles,4.0,40.0,30.0,6.0,8.0,7.0,0.0,12.0,3.5,3.5,aerobe,bacdive
+Ornithinicoccus_halotolerans,303.15,8.5,1.0,1.0,heterotroph_aerobic,3.0,140865,Bacteria,halophiles,25.0,35.0,30.0,7.0,10.0,8.5,0.0,14.0,3.0,3.0,aerobe,bacdive
+Aquisalinus_flavus,303.15,8.0,1.0,1.0,heterotroph_aerobic,2.0,140856,Bacteria,halophiles,10.0,35.0,30.0,6.0,10.5,8.0,0.0,14.0,2.0,2.0,aerobe,bacdive
+Nocardioides_rotundus,305.65,8.5,1.0,1.0,heterotroph_aerobic,3.0,140849,Bacteria,halophiles,15.0,40.0,32.5,5.0,11.0,8.5,0.0,12.0,3.0,3.0,aerobe,bacdive
+Salinimicrobium_flavum,302.15,7.0,1.0,1.0,heterotroph_aerobic,2.5,140792,Bacteria,halophiles,4.0,45.0,29.0,5.5,9.0,7.0,0.0,12.0,2.5,2.5,aerobe; facultative anaerobe,bacdive
+Nesterenkonia_pannonica,299.65,9.5,1.0,1.0,heterotroph_aerobic,6.0,140783,Bacteria,alkaliphiles; halophiles,10.0,40.0,26.5,6.0,12.0,9.5,0.0,15.0,6.0,6.0,aerobe,bacdive
+Natronotalea_proteinilytica,314.65,9.65,1.0,1.0,heterotroph_aerobic,16.071,140782,Bacteria,alkaliphiles,37.0,46.0,,8.2,10.2,9.65,11.688,26.298000000000002,16.071,16.071,aerobe,bacdive
+Furfurilactobacillus_curtus,303.15,6.0,1.0,0.0,heterotroph_anaerobic,5.0,140766,Bacteria,acidophiles,15.0,30.0,30.0,3.5,8.5,,5.0,5.0,,5.0,facultative anaerobe,bacdive
+Flavobacterium_ardleyense,283.15,6.5,1.0,1.0,heterotroph_aerobic,0.5,140760,Bacteria,psychrophiles,4.0,22.0,10.0,6.0,8.0,6.5,0.0,1.5,0.5,0.5,aerobe,bacdive
+Edaphobacter_acidisoli,301.15,4.75,1.0,1.0,heterotroph_aerobic,0.75,140755,Bacteria,acidophiles,10.0,42.0,28.0,3.0,7.0,4.75,0.0,2.5,0.75,0.75,aerobe,bacdive
+Silanimonas_algicola,300.65,9.5,1.0,1.0,heterotroph_aerobic,0.0,140724,Bacteria,alkaliphiles,15.0,42.0,27.5,7.0,11.0,9.5,0.0,1.0,0.0,0.0,aerobe,bacdive
+Gracilimonas_halophila,311.65,7.75,1.0,1.0,heterotroph_aerobic,7.0,140707,Bacteria,halophiles,20.0,42.0,38.5,7.0,8.5,7.75,2.0,16.0,7.0,7.0,aerobe; facultative anaerobe,bacdive
+Marinobacter_aquaticus,310.15,7.0,1.0,1.0,heterotroph_aerobic,10.0,140701,Bacteria,halophiles,20.0,40.0,37.0,6.5,9.0,7.0,5.0,25.0,10.0,10.0,aerobe,bacdive
+Natronospira_proteinivora,314.15,9.5,1.0,1.0,heterotroph_aerobic,,140700,Bacteria,alkaliphiles,37.0,45.0,,8.5,10.25,9.5,,,,,aerobe,bacdive
+Dictyobacter_aurantiacus,300.65,6.0,1.0,1.0,heterotroph_aerobic,1.5,140692,Bacteria,acidophiles,20.0,37.0,27.5,3.5,8.6,6.0,1.0,2.0,,1.5,aerobe,bacdive
+Laceyella_thermophila,323.15,7.25,1.0,1.0,heterotroph_aerobic,0.0,140689,Bacteria,thermophiles,37.0,65.0,50.0,6.0,8.0,7.25,0.0,0.5,0.0,0.0,aerobe,bacdive
+Thermoflexus_hugenholtzii,346.9,6.75,1.0,0.0,heterotroph_anaerobic,0.58,140665,Bacteria,thermophiles,67.5,75.0,73.75,6.5,7.75,6.75,0.58,0.58,0.58,0.58,facultative anaerobe; microaerophile,bacdive
+Caldicellulosiruptor_obsidiansis,351.15,7.0,1.0,0.0,heterotroph_anaerobic,0.5,140656,Bacteria,thermophiles,55.0,85.0,78.0,5.0,8.0,7.0,0.5,0.5,,0.5,anaerobe,bacdive
+Sulfodiicoccus_acidiphilus,340.65,3.25,1.0,1.0,chemo_aerobic,1.25,140590,Archaea,acidophiles; chemolithotrophs; thermophiles,50.0,70.0,67.5,1.4,5.5,3.25,0.0,2.5,,1.25,aerobe,bacdive
+Flavobacterium_olei,290.65,7.5,1.0,1.0,heterotroph_aerobic,0.5,140564,Bacteria,psychrophiles,0.0,32.0,17.5,5.0,9.5,7.5,0.0,1.0,,0.5,aerobe,bacdive
+Thiorhodococcus_alkaliphilus,300.15,10.5,1.0,0.0,photosynthetic,2.0,140546,Bacteria,alkaliphiles; phototrophs,25.0,30.0,27.0,6.0,12.0,10.5,1.0,6.0,2.0,2.0,anaerobe,bacdive
+Sporosarcina_terrae,305.65,9.5,1.0,1.0,heterotroph_aerobic,3.5,140528,Bacteria,alkaliphiles,10.0,44.0,32.5,5.0,11.0,9.5,0.0,7.0,,3.5,aerobe,bacdive
+Desulforamulus_ferrireducens,323.15,7.5,1.0,0.0,heterotroph_anaerobic,1.0,140524,Bacteria,thermophiles,30.0,55.0,50.0,6.5,9.0,7.5,0.0,3.0,1.0,1.0,anaerobe,bacdive
+Tenuifilum_thalassicum,323.15,6.75,1.0,0.0,heterotroph_anaerobic,1.5,159905,Bacteria,thermophiles,20.0,65.0,50.0,4.0,9.0,6.75,0.5,2.5,1.5,1.5,anaerobe,bacdive
+Thalassospira_marina,301.15,7.5,1.0,1.0,heterotroph_aerobic,2.5,159890,Bacteria,halophiles,10.0,40.0,28.0,5.0,10.0,7.5,0.0,15.0,2.5,2.5,aerobe,bacdive
+Rhodococcus_ruber,303.15,7.5,1.0,1.0,heterotroph_aerobic,7.5,159878,Bacteria,halophiles,20.0,40.0,30.0,6.5,11.0,7.5,2.0,13.0,,7.5,aerobe,bacdive
+Edaphobacter_flagellatus,301.15,5.0,1.0,1.0,heterotroph_aerobic,1.25,159870,Bacteria,acidophiles,10.0,37.0,28.0,3.5,6.5,5.0,0.0,2.5,,1.25,aerobe,bacdive
+Edaphobacter_bradus,301.15,4.75,1.0,1.0,heterotroph_aerobic,1.5,159869,Bacteria,acidophiles,10.0,37.0,28.0,3.0,6.5,4.75,0.0,3.0,,1.5,aerobe,bacdive
+Parageobacillus_yumthangensis,333.15,7.75,1.0,1.0,heterotroph_aerobic,1.0,159838,Bacteria,thermophiles,40.0,70.0,60.0,6.0,10.0,7.75,0.0,5.0,1.0,1.0,aerobe,bacdive
+Companilactobacillus_nuruki,310.15,7.0,1.0,0.0,heterotroph_anaerobic,0.0,159832,Bacteria,acidophiles,4.0,40.0,37.0,3.0,9.0,7.0,0.0,5.0,0.0,0.0,facultative anaerobe,bacdive
+Halomonas_litopenaei,302.15,7.75,1.0,1.0,heterotroph_aerobic,4.5,159818,Bacteria,halophiles,4.0,45.0,29.0,6.0,9.0,7.75,0.5,22.0,4.5,4.5,aerobe,bacdive
+Marinobacter_fuscus,310.15,7.5,1.0,1.0,heterotroph_aerobic,3.0,159754,Bacteria,halophiles,15.0,40.0,37.0,5.5,9.0,7.5,0.0,12.5,3.0,3.0,aerobe,bacdive
+Komagataeibacter_cocois,299.15,4.75,1.0,1.0,heterotroph_aerobic,,159749,Bacteria,acidophiles,15.0,37.0,,3.0,6.5,,,,,,aerobe,bacdive
+Thalassorhabdus_alkalitolerans,311.65,9.0,1.0,1.0,heterotroph_aerobic,1.25,159743,Bacteria,alkaliphiles; halophiles,20.0,65.0,38.5,7.5,11.0,9.0,0.0,11.0,1.25,1.25,aerobe,bacdive
+Amylibacter_kogurei,295.65,8.5,1.0,1.0,heterotroph_aerobic,6.0,159735,Bacteria,alkaliphiles,5.0,30.0,22.5,4.0,12.0,8.5,1.0,7.0,6.0,6.0,aerobe,bacdive
+Glycomyces_xiaoerkulensis,310.15,8.0,1.0,1.0,heterotroph_aerobic,5.0,159724,Bacteria,halophiles,20.0,40.0,37.0,6.0,13.0,8.0,3.0,17.0,5.0,5.0,aerobe,bacdive
+Rubritalea_profundi,283.15,7.0,1.0,0.0,heterotroph_anaerobic,3.0,159705,Bacteria,psychrophiles,4.0,15.0,10.0,6.5,8.5,7.0,2.0,4.0,,3.0,facultative anaerobe,bacdive
+Pannonibacter_carbonis,305.65,7.25,1.0,1.0,heterotroph_aerobic,1.0,159698,Bacteria,acidophiles,4.0,55.0,32.5,3.5,10.5,7.25,0.0,5.5,1.0,1.0,aerobe; facultative anaerobe,bacdive
+Oceanimonas_marisflavi,305.65,9.0,1.0,1.0,heterotroph_aerobic,2.0,159645,Bacteria,alkaliphiles; halophiles,4.0,45.0,32.5,4.0,11.0,9.0,0.0,11.0,2.0,2.0,aerobe,bacdive
+Streptomyces_altiplanensis,308.15,10.0,1.0,1.0,heterotroph_aerobic,1.25,159629,Bacteria,alkaliphiles,25.0,45.0,,9.0,11.0,10.0,0.0,2.5,,1.25,aerobe,bacdive
+Acidithiobacillus_sulfuriphilus,299.65,3.0,1.0,1.0,chemo_aerobic,,159192,Bacteria,acidophiles; chemolithotrophs,15.0,30.0,26.5,1.8,7.0,3.0,,,,,aerobe,bacdive
+Sulfurisphaera_javensis,355.65,3.75,1.0,0.0,chemo_anaerobic,0.5,158817,Archaea,acidophiles; chemolithotrophs; thermophiles,60.0,90.0,82.5,2.5,6.0,3.75,0.0,1.0,,0.5,facultative anaerobe,bacdive
+Amycolatopsis_silviterrae,300.65,8.5,1.0,1.0,heterotroph_aerobic,3.5,158790,Bacteria,alkaliphiles,15.0,40.0,27.5,5.0,12.0,8.5,0.0,7.0,,3.5,aerobe,bacdive
+Halomonas_malpeensis,300.65,8.0,1.0,1.0,heterotroph_aerobic,2.75,158781,Bacteria,halophiles,10.0,36.0,27.5,6.0,12.0,8.0,0.5,20.0,2.75,2.75,aerobe,bacdive
+Streptomyces_boninensis,299.15,8.0,1.0,1.0,heterotroph_aerobic,5.0,158730,Bacteria,psychrophiles,14.0,38.0,26.0,5.0,11.0,,0.0,10.0,,5.0,aerobe,bacdive
+Sulfitobacter_aestuarii,303.15,7.0,1.0,1.0,heterotroph_aerobic,6.5,158728,Bacteria,halophiles,10.0,37.0,30.0,6.0,10.0,7.0,1.0,12.0,,6.5,aerobe,bacdive
+Paraburkholderia_aromaticivorans,300.65,5.5,1.0,1.0,heterotroph_aerobic,0.0,158708,Bacteria,acidophiles,20.0,37.0,27.5,3.0,7.0,5.5,0.0,2.0,0.0,0.0,facultative aerobe,bacdive
+Marinobacter_salexigens,303.15,7.25,1.0,0.0,heterotroph_anaerobic,3.0,158675,Bacteria,halophiles,4.0,40.0,30.0,6.5,9.5,7.25,0.5,15.0,3.0,3.0,facultative anaerobe,bacdive
+Fulverythrobacter_fulvus,300.65,8.0,1.0,1.0,heterotroph_aerobic,0.0,158660,Bacteria,alkaliphiles,15.0,45.0,27.5,5.5,10.5,8.0,0.0,4.0,0.0,0.0,aerobe,bacdive
+Cryobacterium_aureum,284.15,8.0,1.0,1.0,heterotroph_aerobic,1.75,158651,Bacteria,psychrophiles,0.0,18.0,11.0,7.0,9.0,,0.0,3.5,,1.75,aerobe,bacdive
+Mesobacillus_fermenti,309.65,10.0,1.0,0.0,heterotroph_anaerobic,0.0,158648,Bacteria,alkaliphiles,15.0,45.0,36.5,8.0,12.0,10.0,0.0,7.0,0.0,0.0,facultative anaerobe,bacdive
+Bacillus_manusensis,325.65,7.0,1.0,1.0,heterotroph_aerobic,3.0,158630,Bacteria,thermophiles,45.0,70.0,52.5,7.0,10.0,7.0,0.0,8.0,3.0,3.0,aerobe,bacdive
+Aestuariicoccus_marinus,310.15,7.25,1.0,1.0,heterotroph_aerobic,2.0,158589,Bacteria,halophiles,15.0,40.0,37.0,6.5,9.0,7.25,0.5,12.0,2.0,2.0,aerobe,bacdive
+Desertibacillus_haloalkaliphilus,310.15,9.0,1.0,1.0,heterotroph_aerobic,7.5,158572,Bacteria,halophiles,20.0,55.0,37.0,7.0,10.5,9.0,0.0,20.0,7.5,7.5,aerobe,bacdive
+Anoxynatronum_buryatiense,303.15,9.6,1.0,0.0,heterotroph_anaerobic,5.4057,158563,Bacteria,alkaliphiles,20.0,40.0,30.0,7.4,11.0,9.6,0.0,14.0256,5.4057,5.4057,aerotolerant; anaerobe,bacdive
+Aeribacillus_composti,333.15,9.0,1.0,1.0,heterotroph_aerobic,6.0,158560,Bacteria,thermophiles,50.0,65.0,60.0,5.5,10.0,9.0,2.0,9.0,6.0,6.0,aerobe,bacdive
+Colwellia_beringensis,284.65,8.75,1.0,1.0,heterotroph_aerobic,2.5,158534,Bacteria,alkaliphiles; psychrophiles,0.0,25.0,11.5,6.0,10.5,8.75,1.0,6.0,2.5,2.5,aerobe,bacdive
+Paraliobacillus_zengyii,301.15,7.5,1.0,0.0,heterotroph_anaerobic,10.0,158503,Bacteria,halophiles,4.0,37.0,28.0,6.5,9.0,7.5,3.0,17.0,,10.0,facultative anaerobe,bacdive
+Granulicella_sibirica,289.15,4.75,1.0,1.0,heterotroph_aerobic,,158483,Bacteria,acidophiles,2.0,30.0,,3.5,7.0,4.75,,,,,aerobe,bacdive
+Staphylospora_marina,330.65,7.0,1.0,1.0,heterotroph_aerobic,1.5,158479,Bacteria,thermophiles,37.0,60.0,57.5,6.0,8.0,7.0,0.0,3.0,,1.5,aerobe,bacdive
+Kyrpidia_spormannii,328.15,5.5,1.0,1.0,heterotroph_aerobic,0.5,158437,Bacteria,thermophiles,45.0,65.0,55.0,4.5,7.0,5.5,0.0,1.0,,0.5,aerobe,bacdive
+Apilactobacillus_micheneri,305.65,6.0,1.0,1.0,heterotroph_aerobic,,158413,Bacteria,acidophiles,15.0,35.0,32.5,2.0,6.0,6.0,,,,,aerobe,bacdive
+Apilactobacillus_timberlakei,305.65,5.0,1.0,1.0,heterotroph_aerobic,,158412,Bacteria,acidophiles,15.0,35.0,32.5,2.0,6.0,5.0,,,,,aerobe,bacdive
+Apilactobacillus_quenuiae,305.65,5.5,1.0,1.0,heterotroph_aerobic,,158411,Bacteria,acidophiles,15.0,35.0,32.5,2.0,7.0,5.5,,,,,aerobe,bacdive
+Lactobacillus_panisapium,310.15,6.5,1.0,0.0,heterotroph_anaerobic,0.5,158390,Bacteria,acidophiles,15.0,55.0,37.0,3.5,9.0,6.5,0.0,8.5,0.5,0.5,facultative anaerobe,bacdive
+Desulfothermobacter_acidiphilus,328.15,4.5,1.0,0.0,heterotroph_anaerobic,1.0,158353,Bacteria,acidophiles; thermophiles,42.0,70.0,55.0,2.9,6.5,4.5,0.0,2.0,,1.0,anaerobe; microaerophile,bacdive
+Methanonatronarchaeum_thermophilum,323.15,9.6,1.0,0.0,methanogen,23.376,158342,Archaea,alkaliphiles; methanogens; thermophiles,30.0,60.0,50.0,8.2,10.2,9.6,17.532,28.0512,23.376,23.376,anaerobe,bacdive
+Halomonas_radicis,303.15,7.0,1.0,1.0,heterotroph_aerobic,2.5,168332,Bacteria,halophiles,15.0,37.0,30.0,6.0,9.0,7.0,0.0,25.0,2.5,2.5,aerobe,bacdive
+Arthrospiribacter_ruber,303.15,10.0,1.0,1.0,heterotroph_aerobic,,168166,Bacteria,alkaliphiles,20.0,40.0,,7.0,10.0,10.0,,,,,aerobe,bacdive
+Psychrobacter_pygoscelis,290.15,6.0,1.0,1.0,heterotroph_aerobic,5.5,168046,Bacteria,psychrophiles,4.0,37.0,17.0,5.5,6.5,,1.0,10.0,,5.5,aerobe,bacdive
+Azospirillum_thermophilum,323.15,7.0,1.0,1.0,heterotroph_aerobic,0.0,167820,Bacteria,thermophiles,15.0,50.0,50.0,5.0,7.0,7.0,0.0,3.0,0.0,0.0,aerobe,bacdive
+Flavobacterium_cellulosilyticum,285.65,7.5,1.0,1.0,heterotroph_aerobic,0.0,167772,Bacteria,psychrophiles,0.0,25.0,12.5,6.0,9.0,7.5,0.0,1.0,0.0,0.0,aerobe,bacdive
+Fodinibius_saliphilus,310.15,8.0,1.0,1.0,heterotroph_aerobic,10.0,167731,Bacteria,halophiles,15.0,45.0,37.0,6.0,10.0,8.0,3.0,25.0,10.0,10.0,aerobe,bacdive
+Roseovarius_spongiae,310.15,7.0,1.0,0.0,heterotroph_anaerobic,2.5,167665,Bacteria,halophiles,15.0,42.0,37.0,6.0,11.0,7.0,0.0,14.0,2.5,2.5,anaerobe,bacdive
+Thermogemmatispora_aurantia,335.65,6.5,1.0,1.0,heterotroph_aerobic,0.5,166502,Bacteria,acidophiles; thermophiles,45.0,69.0,62.5,3.5,9.0,6.5,0.0,1.0,,0.5,aerobe,bacdive
+Thermogemmatispora_argillosa,335.65,6.5,1.0,1.0,heterotroph_aerobic,0.5,166501,Bacteria,acidophiles; thermophiles,40.0,78.0,62.5,3.5,9.5,6.5,0.0,1.0,,0.5,aerobe,bacdive
+Saccharopolyspora_rhizosphaerae,302.15,7.0,1.0,1.0,heterotroph_aerobic,2.5,166478,Bacteria,halophiles,18.0,37.0,29.0,6.0,11.0,7.0,1.0,14.0,2.5,2.5,aerobe,bacdive
+Dyella_monticola,301.15,4.5,1.0,1.0,heterotroph_aerobic,0.0,166465,Bacteria,acidophiles,10.0,37.0,28.0,3.5,7.5,4.5,0.0,3.5,0.0,0.0,aerobe,bacdive
+Dyella_psychrodurans,301.15,5.0,1.0,1.0,heterotroph_aerobic,0.5,166464,Bacteria,acidophiles,4.0,42.0,28.0,3.5,7.5,5.0,0.0,2.5,0.5,0.5,aerobe,bacdive
+Marinimicrobium_alkaliphilum,303.15,9.0,1.0,1.0,heterotroph_aerobic,2.5,166430,Bacteria,halophiles,6.0,42.0,30.0,5.5,11.0,9.0,0.0,15.0,2.5,2.5,aerobe,bacdive
+Mannheimia_pernigra,310.15,9.0,1.0,0.0,heterotroph_anaerobic,1.0,166412,Bacteria,acidophiles,12.0,45.0,37.0,3.0,11.0,9.0,0.5,8.0,1.0,1.0,facultative anaerobe,bacdive
+Bacillus_rugosus,308.15,8.0,1.0,1.0,heterotroph_aerobic,2.0,166351,Bacteria,halophiles,20.0,45.0,35.0,6.0,10.0,8.0,0.0,12.0,2.0,2.0,aerobe,bacdive
+Fodinibius_salipaludis,308.15,7.25,1.0,1.0,heterotroph_aerobic,12.5,166301,Bacteria,halophiles,15.0,45.0,35.0,6.5,11.0,7.25,5.0,25.0,12.5,12.5,facultative aerobe,bacdive
+Paraburkholderia_pallida,303.65,4.75,1.0,1.0,heterotroph_aerobic,0.75,166291,Bacteria,acidophiles,4.0,37.0,30.5,3.5,9.0,4.75,0.0,1.5,0.75,0.75,aerobe,bacdive
+Paraburkholderia_silviterrae,299.65,5.25,1.0,1.0,heterotroph_aerobic,0.75,166290,Bacteria,acidophiles,4.0,42.0,26.5,3.5,8.5,5.25,0.0,1.5,0.75,0.75,aerobe,bacdive
+Thalassotalea_mangrovi,310.15,7.0,1.0,1.0,heterotroph_aerobic,3.5,166266,Bacteria,acidophiles,4.0,45.0,37.0,3.0,10.0,7.0,0.0,8.0,3.5,3.5,aerobe,bacdive
+Marinomonas_flavescens,293.65,6.75,1.0,1.0,heterotroph_aerobic,4.0,166251,Bacteria,acidophiles,4.0,37.0,,3.5,10.0,,1.0,7.0,,4.0,aerobe,bacdive
+Acidibrevibacterium_fodinaquatile,310.15,4.0,1.0,1.0,heterotroph_aerobic,,166226,Bacteria,acidophiles,20.0,45.0,37.0,2.5,5.0,4.0,,1.0,,,aerobe,bacdive
+Cryobacterium_melibiosiphilum,285.65,8.5,1.0,1.0,heterotroph_aerobic,1.25,166224,Bacteria,psychrophiles,0.0,18.0,12.5,6.0,11.0,,0.0,2.5,,1.25,aerobe,bacdive
+Arcobacter_antarcticus,285.65,7.5,1.0,1.0,heterotroph_aerobic,2.5,166203,Bacteria,psychrophiles,0.0,30.0,12.5,5.5,8.0,7.5,0.5,5.0,2.5,2.5,aerobe,bacdive
+Marinicauda_salina,311.65,7.25,1.0,1.0,heterotroph_aerobic,5.0,166179,Bacteria,halophiles,15.0,45.0,38.5,6.0,9.5,7.25,1.0,16.0,5.0,5.0,aerobe,bacdive
+Acidimangrovimonas_sediminis,307.15,6.0,1.0,1.0,heterotroph_aerobic,4.0,166169,Bacteria,acidophiles,16.0,41.0,34.0,3.6,7.5,6.0,0.5,10.0,4.0,4.0,aerobe,bacdive
+Amycolatopsis_suaedae,305.65,8.0,1.0,1.0,heterotroph_aerobic,5.5,166143,Bacteria,halophiles,15.0,45.0,32.5,6.0,10.0,,0.0,11.0,,5.5,aerobe,bacdive
+Jejuibacter_calystegiae,298.15,7.0,1.0,0.0,heterotroph_anaerobic,3.5,166138,Bacteria,halophiles,4.0,45.0,25.0,5.0,12.0,7.0,0.0,11.0,3.5,3.5,facultative anaerobe,bacdive
+Halomonas_sambharensis,310.15,7.75,1.0,1.0,heterotroph_aerobic,17.5,166135,Bacteria,halophiles,15.0,60.0,37.0,6.0,12.0,7.75,5.0,30.0,,17.5,aerobe,bacdive
+Glutamicibacter_mishrai,305.65,8.0,1.0,1.0,heterotroph_aerobic,6.0,166134,Bacteria,halophiles,10.0,37.0,32.5,5.0,11.0,8.0,0.0,12.0,,6.0,aerobe,bacdive
+Pseudomonas_khazarica,303.15,6.5,1.0,1.0,heterotroph_aerobic,2.0,166132,Bacteria,acidophiles,10.0,45.0,30.0,3.0,10.0,6.5,0.0,8.5,2.0,2.0,aerobe,bacdive
+Lichenibacterium_minus,296.15,4.75,1.0,1.0,heterotroph_aerobic,1.75,166128,Bacteria,acidophiles,10.0,30.0,23.0,3.5,8.0,4.75,0.0,3.5,,1.75,aerobe,bacdive
+Pelomicrobium_methylotrophicum,323.15,8.5,1.0,0.0,heterotroph_anaerobic,1.25,166113,Bacteria,thermophiles,30.0,63.0,50.0,6.5,10.5,8.5,0.0,4.5,1.25,1.25,facultative anaerobe,bacdive
+Roseovarius_dicentrarchi,302.15,7.5,1.0,1.0,heterotroph_aerobic,3.5,166109,Bacteria,halophiles,4.0,37.0,29.0,6.0,9.0,7.5,0.0,11.0,3.5,3.5,aerobe,bacdive
+Acetilactobacillus_jinshanensis,308.15,4.0,1.0,0.0,heterotroph_anaerobic,0.0,164491,Bacteria,acidophiles,20.0,40.0,35.0,3.0,5.0,4.0,0.0,5.0,0.0,0.0,facultative anaerobe,bacdive
+Biomaibacter_acetigenes,328.15,7.25,1.0,0.0,heterotroph_anaerobic,0.0,164467,Bacteria,thermophiles,35.0,65.0,55.0,6.0,8.5,7.25,0.0,3.0,0.0,0.0,anaerobe,bacdive
+Gemmobacter_lutimaris,306.65,10.5,1.0,1.0,heterotroph_aerobic,2.0,164373,Bacteria,alkaliphiles,4.0,45.0,33.5,5.0,12.0,10.5,0.0,7.0,2.0,2.0,aerobe,bacdive
+Glaciimonas_soli,285.65,7.0,1.0,1.0,heterotroph_aerobic,0.25,164247,Bacteria,psychrophiles,4.0,25.0,12.5,5.0,9.0,,0.0,2.0,0.25,0.25,aerobe,bacdive
+Alteribacter_natronophilus,300.65,9.75,1.0,1.0,heterotroph_aerobic,5.0,164197,Bacteria,alkaliphiles; halophiles,12.0,43.0,27.5,8.0,12.0,9.75,0.5,15.0,5.0,5.0,aerobe,bacdive
+Nesterenkonia_natronophila,303.15,10.0,1.0,1.0,heterotroph_aerobic,5.0,164194,Bacteria,alkaliphiles; halophiles,10.0,38.0,30.0,7.5,12.0,10.0,1.0,15.0,5.0,5.0,aerobe,bacdive
+Shewanella_psychromarinicola,285.65,6.5,1.0,0.0,heterotroph_anaerobic,,164190,Bacteria,psychrophiles,4.0,20.0,12.5,5.5,8.5,6.5,,,,,facultative anaerobe,bacdive
+Indiicoccus_explosivorum,305.65,7.5,1.0,1.0,heterotroph_aerobic,7.5,164124,Bacteria,halophiles,28.0,35.0,32.5,7.0,8.0,7.5,0.0,15.0,,7.5,aerobe,bacdive
+Acinetobacter_lwoffii,300.65,8.25,1.0,1.0,heterotroph_aerobic,1.5,163942,Bacteria,alkaliphiles,10.0,35.0,27.5,6.0,11.0,8.25,0.0,3.0,,1.5,aerobe,bacdive
+Haloplanus_rubicundus,310.65,7.0,1.0,1.0,heterotroph_aerobic,20.0,163805,Archaea,halophiles,25.0,50.0,37.5,6.0,8.0,7.0,15.0,35.0,20.0,20.0,aerobe,bacdive
+Flavobacterium_psychrotolerans,289.15,7.0,1.0,1.0,heterotroph_aerobic,0.25,168505,Bacteria,psychrophiles,4.0,25.0,16.0,7.0,8.0,7.0,0.0,0.5,,0.25,aerobe,bacdive
+Limnobacter_thiooxidans,293.65,8.0,1.0,1.0,chemo_aerobic,0.0,2055,Bacteria,chemolithotrophs,4.0,37.0,,5.5,10.5,,0.0,0.0,,0.0,aerobe,bacdive
+Rhodoplanes_tepidamans,313.15,7.15,1.0,0.0,photosynthetic,,1825,Bacteria,phototrophs,25.0,46.0,40.0,6.4,8.5,7.15,,1.0,,,anaerobe,bacdive
+Rhodoblastus_sphagnicola,300.65,5.35,1.0,0.0,photosynthetic,,1801,Bacteria,phototrophs,20.0,30.0,27.5,5.2,5.5,5.35,,,,,anaerobe; microaerophile,bacdive
+Thermocrinis_minervae,348.15,5.9,1.0,1.0,chemo_aerobic,0.2,525,Bacteria,chemolithotrophs,65.0,85.0,75.0,4.8,7.8,5.9,0.0,0.4,,0.2,microaerophile,bacdive
+Sulfurihydrogenibium_kristjanssonii,341.15,6.6,1.0,1.0,chemo_aerobic,0.25,521,Bacteria,chemolithotrophs,40.0,73.0,68.0,5.3,7.8,6.6,0.0,0.5,,0.25,aerobe; microaerophile,bacdive
+Sulfurihydrogenibium_rodmanii,348.15,6.0,1.0,1.0,chemo_aerobic,0.45,520,Bacteria,chemolithotrophs,55.0,80.0,75.0,5.0,7.2,6.0,0.0,0.9,,0.45,microaerophile,bacdive
+Alishewanella_agri,303.15,7.0,1.0,1.0,heterotroph_aerobic,2.0,443,Bacteria,phototrophs,10.0,44.0,30.0,5.5,12.0,7.0,0.0,6.0,2.0,2.0,aerobe,bacdive
+Alishewanella_jeotgali,310.15,8.0,1.0,1.0,heterotroph_aerobic,1.0,442,Bacteria,phototrophs,4.0,40.0,37.0,6.5,9.5,8.0,1.0,2.0,1.0,1.0,aerobe; facultative anaerobe,bacdive
+Annwoodia_aquaesulis,318.15,7.6,1.0,0.0,chemo_anaerobic,,6140,Bacteria,chemolithotrophs,30.0,55.0,45.0,7.0,9.0,7.6,,,,,anaerobe,bacdive
+Ignicoccus_hospitalis,363.15,5.5,11.0,0.0,chemo_anaerobic,1.4,4191,Archaea,chemolithotrophs,73.0,98.0,90.0,4.5,7.0,5.5,0.5,5.5,1.4,1.4,anaerobe,bacdive
+Polaromonas_hydrogenivorans,290.65,6.5,1.0,1.0,chemo_aerobic,,2983,Bacteria,chemolithotrophs,0.0,25.0,17.5,6.0,7.0,6.5,,,,,aerobe,bacdive
+Thiophaeococcus_mangrovi,303.15,7.2,1.0,0.0,photosynthetic,1.0,2494,Bacteria,phototrophs,20.0,35.0,30.0,6.5,7.5,7.2,0.5,4.0,1.0,1.0,anaerobe,bacdive
+Thiocapsa_marina,305.65,7.3,1.0,0.2,photosynthetic,1.5,2481,Bacteria,phototrophs,28.0,32.5,32.5,7.3,7.3,7.3,0.0,8.0,1.5,1.5,aerobe; anaerobe,bacdive
+Thiorhodococcus_kakinadensis,303.15,7.2,1.0,0.0,photosynthetic,1.5,2474,Bacteria,phototrophs,28.0,30.0,30.0,6.5,7.2,7.2,0.5,5.0,1.5,1.5,anaerobe,bacdive
+Thiohalocapsa_marina,303.15,7.5,1.0,0.0,photosynthetic,2.0,2468,Bacteria,phototrophs,25.0,30.0,30.0,6.5,8.5,7.5,1.0,6.0,2.0,2.0,anaerobe,bacdive
+Rheinheimera_tangshanensis,303.15,7.0,1.0,1.0,heterotroph_aerobic,1.0,2462,Bacteria,phototrophs,10.0,37.0,30.0,6.0,8.5,7.0,0.0,3.0,1.0,1.0,aerobe,bacdive
+Rheinheimera_aquimaris,306.65,7.5,1.0,1.0,heterotroph_aerobic,2.0,2460,Bacteria,phototrophs,4.0,43.0,33.5,5.5,8.0,7.5,0.0,8.0,2.0,2.0,aerobe,bacdive
+Rheinheimera_texasensis,306.65,7.75,1.0,0.0,heterotroph_anaerobic,0.5,2456,Bacteria,phototrophs,25.0,37.0,33.5,6.5,9.6,7.75,0.0,1.0,,0.5,anaerobe,bacdive
+Methanococcus_aeolicus,318.15,7.0,1.0,0.0,methanogen,3.045,7001,Archaea,methanogens,20.0,55.0,45.0,5.5,7.5,7.0,0.29,5.8,3.045,3.045,anaerobe,bacdive
+Methanobacterium_petrolearium,308.15,6.5,1.0,0.0,methanogen,1.972,6952,Archaea,methanogens,20.0,40.0,35.0,5.5,9.0,6.5,0.0,6.96,1.972,1.972,anaerobe,bacdive
+Methanobacterium_ferruginis,313.15,7.0,1.0,0.0,methanogen,1.972,6951,Archaea,methanogens,20.0,45.0,40.0,5.5,9.0,7.0,0.0,6.96,1.972,1.972,anaerobe,bacdive
+Hydrogenovibrio_halophilus,303.15,7.65,1.0,1.0,chemo_aerobic,8.766,11933,Bacteria,chemolithotrophs,20.0,43.0,30.0,6.5,8.5,7.65,2.922,20.454,8.766,8.766,microaerophile,bacdive
+Thiomicrospira_microaerophila,299.65,9.0,1.0,1.0,chemo_aerobic,3.5064,11913,Bacteria,chemolithotrophs,25.0,28.0,26.5,8.0,10.0,9.0,1.1688,7.0128,3.5064,3.5064,aerobe; microaerophile,bacdive
+Rubidibacter_lacunae,303.15,7.0,1.0,1.0,photosynthetic,4.5,134365,Bacteria,phototrophs,25.0,35.0,30.0,7.0,7.0,7.0,2.0,7.0,4.5,4.5,,bacdive
+Formosimonas_limnophila,293.15,6.0,1.0,1.0,chemo_aerobic,0.0,133320,Bacteria,chemolithotrophs,10.0,37.0,20.0,5.0,9.0,6.0,0.0,1.0,0.0,0.0,aerobe,bacdive
+Chloroflexus_islandicus,328.15,7.6,1.0,0.2,photosynthetic,,133098,Bacteria,phototrophs,46.0,59.0,55.0,7.5,7.7,7.6,,,,,aerobe; anaerobe,bacdive
+Thermodesulfitimonas_autotrophica,338.15,6.25,1.0,0.0,chemo_anaerobic,0.0,133068,Bacteria,chemolithotrophs,45.0,72.0,65.0,5.5,8.5,6.25,0.0,0.5,0.0,0.0,anaerobe,bacdive
+Desulforamulus_profundi,318.15,7.2,1.0,0.0,chemo_anaerobic,0.0,132677,Bacteria,chemolithotrophs,30.0,60.0,45.0,6.3,7.8,7.2,0.0,0.5,0.0,0.0,anaerobe,bacdive
+Desulforamulus_aquiferis,315.15,7.4,1.0,0.0,chemo_anaerobic,2.0,132676,Bacteria,chemolithotrophs,30.0,45.0,42.0,6.2,8.0,7.4,0.0,2.5,2.0,2.0,anaerobe,bacdive
+Methanoeremita_antiquus,308.15,7.25,1.0,0.0,methanogen,2.0,132665,Archaea,methanogens,15.0,40.0,35.0,5.9,7.9,7.25,0.0,5.8,2.0,2.0,anaerobe,bacdive
+Thermodesulfatator_autotrophicus,340.65,6.75,1.0,0.0,chemo_anaerobic,2.75,132647,Bacteria,chemolithotrophs,50.0,80.0,67.5,5.5,8.0,6.75,1.5,4.5,2.75,2.75,anaerobe,bacdive
+Thiomicrorhabdus_hydrogeniphila,303.15,6.0,1.0,1.0,chemo_aerobic,1.5778800000000002,132628,Bacteria,chemolithotrophs,2.0,40.0,30.0,5.0,8.0,6.0,1.5778800000000002,8.06472,1.5778800000000002,1.5778800000000002,aerobe,bacdive
+Sulfuriflexus_mobilis,304.15,7.550000000000001,1.0,0.0,chemo_anaerobic,3.0,132623,Bacteria,chemolithotrophs,5.0,34.0,31.0,6.4,8.7,7.550000000000001,1.0,4.0,3.0,3.0,anaerobe,bacdive
+Caldimicrobium_thiodismutans,348.15,8.15,1.0,0.0,chemo_anaerobic,0.5,132490,Bacteria,chemolithotrophs,40.0,77.0,75.0,5.9,9.5,8.15,0.0,1.0,,0.5,anaerobe,bacdive
+Methanosarcina_flavescens,318.15,7.0,1.0,0.0,methanogen,0.2922,132429,Archaea,methanogens,20.0,55.0,45.0,5.0,8.5,7.0,0.2922,0.2922,0.2922,0.2922,anaerobe,bacdive
+Inmirania_thermothiophila,338.15,6.5,1.0,0.0,chemo_anaerobic,1.75,132414,Bacteria,chemolithotrophs,35.0,68.0,65.0,5.5,8.8,6.5,0.5,3.5,1.75,1.75,facultative anaerobe,bacdive
+Acidithiobacillus_ferriphilus,303.15,2.0,1.0,0.0,chemo_anaerobic,,132357,Bacteria,chemolithotrophs,30.0,30.0,30.0,2.0,2.0,2.0,,,,,facultative anaerobe,bacdive
+Sulfurovum_denitrificans,303.15,7.0,1.0,0.0,chemo_anaerobic,3.0,132090,Bacteria,chemolithotrophs,10.0,35.0,30.0,6.5,7.5,7.0,2.0,5.0,3.0,3.0,facultative anaerobe,bacdive
+Venenivibrio_stagnispumantis,343.15,5.4,1.0,1.0,chemo_aerobic,0.4,132082,Bacteria,chemolithotrophs,45.0,75.0,70.0,4.8,5.8,5.4,0.0,0.8,0.4,0.4,microaerophile,bacdive
+Acidithiobacillus_ferridurans,302.15,2.1,1.0,0.0,chemo_anaerobic,,130138,Bacteria,chemolithotrophs,29.0,30.0,29.0,2.1,2.1,2.1,,,,,facultative anaerobe,bacdive
+Methanoregula_formicica,304.65,7.4,1.0,0.0,methanogen,0.5,17857,Archaea,methanogens,10.0,40.0,31.5,7.0,7.6,7.4,0.0,1.0,,0.5,anaerobe,bacdive
+Methanoregula_boonei,309.15,5.1,1.0,0.0,methanogen,0.0735,17856,Archaea,methanogens,10.0,40.0,36.0,4.5,5.5,5.1,0.002,0.145,,0.0735,anaerobe,bacdive
+Methanolinea_tarda,323.15,7.0,1.0,0.0,methanogen,0.75,17853,Archaea,methanogens,35.0,55.0,50.0,6.7,8.0,7.0,0.0,1.5,,0.75,anaerobe,bacdive
+Nitrosopumilus_maritimus,305.15,7.3,1.0,1.0,chemo_aerobic,34.5,141102,Archaea,chemolithotrophs,15.0,35.0,32.0,6.8,8.1,7.3,32.0,37.0,34.5,34.5,aerobe,bacdive
+Dissulfurimicrobium_hydrothermale,324.15,6.1,1.0,0.0,chemo_anaerobic,1.15,140917,Bacteria,chemolithotrophs,30.0,65.0,51.0,5.2,7.5,6.1,0.0,2.3,,1.15,anaerobe,bacdive
+Variovorax_humicola,300.65,7.5,1.0,1.0,chemo_aerobic,0.5,140831,Bacteria,chemolithotrophs,4.0,35.0,27.5,4.0,9.0,7.5,0.0,1.0,,0.5,aerobe,bacdive
+Amylibacter_cionae,300.65,7.5,1.0,1.0,chemo_aerobic,3.5,140730,Bacteria,chemolithotrophs,10.0,35.0,27.5,6.0,9.0,7.5,1.0,6.0,3.5,3.5,aerobe,bacdive
+Rhodobacter_azollae,303.15,7.0,1.0,1.0,photosynthetic,0.5,140725,Bacteria,phototrophs,25.0,35.0,30.0,6.0,8.0,7.0,0.0,2.0,0.5,0.5,microaerophile,bacdive
+Endothiovibrio_diazotrophicus,301.15,6.6,1.0,1.0,chemo_aerobic,,140464,Bacteria,chemolithotrophs,5.0,37.0,28.0,5.2,8.0,,,0.0,,,microaerophile,bacdive
+Sulfuritortus_calidifontis,318.15,7.05,1.0,0.0,chemo_anaerobic,,140281,Bacteria,chemolithotrophs,15.0,48.0,45.0,6.2,8.7,7.05,,1.0,,,facultative anaerobe,bacdive
+Persephonella_atlantica,335.65,6.5,1.0,1.0,chemo_aerobic,2.5,164712,Bacteria,chemolithotrophs,45.0,80.0,,5.3,7.0,6.5,1.5,3.5,2.5,2.5,microaerophile,bacdive
+Acidithiobacillus_ferrianus,302.15,2.0,1.0,0.0,chemo_anaerobic,,160797,Bacteria,chemolithotrophs,28.0,30.0,29.0,2.0,2.0,2.0,,,,,facultative anaerobe,bacdive
+Methanohalophilus_profundi,303.15,7.5,1.0,0.0,methanogen,13.5,160492,Archaea,methanogens,12.0,37.0,30.0,6.5,8.2,7.5,4.5,24.0,13.5,13.5,anaerobe,bacdive
+Nitrosarchaeum_koreense,298.15,7.0,1.0,1.0,chemo_aerobic,0.30000000000000004,159828,Archaea,chemolithotrophs,15.0,30.0,25.0,6.0,8.0,7.0,0.1,0.6,0.30000000000000004,0.30000000000000004,aerobe,bacdive
+Rheinheimera_marina,300.65,8.0,1.0,1.0,heterotroph_aerobic,2.5,158590,Bacteria,phototrophs,4.0,37.0,27.5,6.0,10.0,8.0,0.0,4.0,2.5,2.5,aerobe,bacdive
+Rhodovulum_aestuarii,303.15,7.5,1.0,0.0,photosynthetic,3.0,158529,Bacteria,phototrophs,25.0,35.0,30.0,6.0,10.0,7.5,0.0,8.0,3.0,3.0,anaerobe,bacdive
+Salidesulfovibrio_onnuriiensis,310.15,7.0,1.0,0.0,chemo_anaerobic,3.0,170899,Bacteria,chemolithotrophs,23.0,42.0,37.0,5.0,8.0,7.0,0.5,6.5,3.0,3.0,anaerobe,bacdive
+Thiomicrorhabdus_aquaedulcis,295.15,7.0,1.0,1.0,chemo_aerobic,1.3149000000000002,166194,Bacteria,chemolithotrophs,0.0,25.0,22.0,6.2,8.8,7.0,0.0,2.6298000000000004,,1.3149000000000002,aerobe,bacdive
+Imhoffiella_bheemlica,300.65,7.1,1.0,0.0,photosynthetic,2.0,2473,Bacteria,phototrophs,27.5,30.0,27.5,6.5,8.0,7.1,0.5,6.0,2.0,2.0,anaerobe,bacdive
+Thiorhodococcus_mannitoliphagus,300.65,7.25,1.0,0.0,photosynthetic,1.25,2472,Bacteria,phototrophs,25.0,30.0,27.5,7.0,7.5,7.25,0.5,2.0,1.25,1.25,anaerobe,bacdive
+Rheinheimera_soli,300.65,7.25,1.0,1.0,heterotroph_aerobic,0.5,2461,Bacteria,phototrophs,15.0,35.0,27.5,6.5,8.0,7.25,0.0,4.0,0.5,0.5,aerobe; facultative aerobe,bacdive
+Halochromatium_roseum,300.15,7.5,1.0,0.0,photosynthetic,2.0,2441,Bacteria,phototrophs,20.0,35.0,27.0,7.0,8.0,7.5,1.5,2.5,2.0,2.0,anaerobe,bacdive
+Allochromatium_renukae,303.15,7.6,1.0,0.0,photosynthetic,4.0,2438,Bacteria,phototrophs,28.0,32.0,30.0,6.8,8.5,7.6,4.0,4.0,,4.0,anaerobe,bacdive
+Allochromatium_phaeobacterium,303.15,7.5,1.0,0.0,photosynthetic,3.0,2437,Bacteria,phototrophs,25.0,35.0,30.0,7.0,8.0,7.5,3.0,3.0,,3.0,anaerobe,bacdive
+Pandoraea_thiooxydans,303.15,7.0,1.0,1.0,chemo_aerobic,5.0,2061,Bacteria,chemolithotrophs,4.0,42.0,30.0,4.0,10.0,7.0,5.0,5.0,,5.0,aerobe,bacdive
+Methanobacterium_lacus,303.15,6.5,1.0,0.0,methanogen,0.58,6956,Archaea,methanogens,14.0,40.0,30.0,5.0,8.6,6.5,0.58,0.58,0.58,0.58,anaerobe,bacdive
+Methanobacterium_arcticum,310.15,7.0,1.0,0.0,methanogen,0.58,6950,Archaea,methanogens,15.0,45.0,37.0,5.5,8.5,7.0,0.0,1.74,0.58,0.58,anaerobe,bacdive
+Methanobacterium_veterum,301.15,7.3,1.0,0.0,methanogen,0.15,6949,Archaea,methanogens,10.0,46.0,28.0,5.2,9.4,7.3,0.0,0.3,,0.15,anaerobe,bacdive
+Methanocella_arvoryzae,318.15,7.0,1.0,0.0,methanogen,,17668,Archaea,methanogens,37.0,55.0,45.0,6.0,7.8,7.0,,,,,anaerobe,bacdive
+Methanocella_paludicola,309.15,7.0,1.0,0.0,methanogen,,17667,Archaea,methanogens,25.0,40.0,36.0,6.5,7.8,7.0,,,,,anaerobe,bacdive
+Methanospirillum_lacunae,303.15,7.5,1.0,0.0,methanogen,0.5,7136,Archaea,methanogens,5.0,37.0,30.0,6.0,9.5,7.5,0.0,1.0,0.5,0.5,anaerobe,bacdive
+Rheinheimera_nanhaiensis,310.15,8.0,1.0,1.0,heterotroph_aerobic,1.5,140034,Bacteria,phototrophs,10.0,48.0,37.0,5.5,10.0,8.0,0.0,8.0,1.5,1.5,facultative aerobe,bacdive
+Rheinheimera_tilapiae,298.15,8.5,1.0,1.0,heterotroph_aerobic,1.0,133885,Bacteria,phototrophs,4.0,30.0,25.0,7.0,9.0,8.5,0.0,2.0,,1.0,aerobe,bacdive
+Rheinheimera_longhuensis,303.15,8.3,1.0,1.0,heterotroph_aerobic,1.0,133764,Bacteria,phototrophs,0.0,36.0,30.0,6.5,11.0,8.3,0.0,2.0,1.0,1.0,aerobe,bacdive
+Phaeochromatium_fluminis,305.65,8.25,1.0,0.0,photosynthetic,2.25,133546,Bacteria,phototrophs,20.0,35.0,32.5,8.0,8.5,8.25,0.5,6.5,2.25,2.25,anaerobe,bacdive
+Methanoculleus_hydrogenitrophicus,310.15,6.6,1.0,0.0,methanogen,1.16,132893,Archaea,methanogens,18.0,45.0,37.0,5.0,8.5,6.6,0.29,3.0,1.16,1.16,anaerobe,bacdive
+Methanothrix_harundinacea,308.65,7.4,1.0,0.0,methanogen,,131756,Archaea,methanogens,25.0,45.0,35.5,6.5,9.0,7.4,,,,,anaerobe,bacdive
+Methanospirillum_stamsii,298.15,7.25,1.0,0.0,methanogen,0.15,24171,Archaea,methanogens,5.0,37.0,25.0,6.0,10.0,7.25,0.0,0.3,,0.15,anaerobe,bacdive
+Methanoculleus_horonobensis,312.65,6.75,1.0,0.0,methanogen,0.87,24159,Archaea,methanogens,25.0,45.0,39.5,5.8,8.2,6.75,0.0,7.54,0.87,0.87,anaerobe,bacdive
+Methanobrevibacter_boviskoreani,311.65,6.75,1.0,0.0,methanogen,1.74,24156,Archaea,methanogens,37.0,38.5,38.5,6.75,6.75,6.75,0.58,2.9,,1.74,anaerobe,bacdive
+Alishewanella_tabrizica,303.15,7.0,1.0,1.0,heterotroph_aerobic,0.25,22907,Bacteria,phototrophs,10.0,40.0,30.0,6.0,10.0,7.0,0.25,3.0,0.25,0.25,aerobe,bacdive
+Methanomassiliicoccus_luminyensis,310.15,7.6,1.0,0.0,methanogen,1.0,18149,Archaea,methanogens,25.0,45.0,37.0,7.6,7.6,7.6,0.1,1.0,1.0,1.0,anaerobe,bacdive
+Methanolinea_mesophila,310.15,7.0,1.0,0.0,methanogen,,17854,Archaea,methanogens,20.0,40.0,37.0,6.5,7.4,7.0,,,,,anaerobe,bacdive
+Rheinheimera_pleomorphica,306.65,7.5,1.0,1.0,heterotroph_aerobic,1.5,163799,Bacteria,phototrophs,4.0,45.0,33.5,6.0,12.0,7.5,0.0,8.0,1.5,1.5,aerobe,bacdive
+Rheinheimera_coerulea,300.65,7.0,1.0,1.0,heterotroph_aerobic,0.5,159783,Bacteria,phototrophs,15.0,37.0,27.5,6.5,8.0,7.0,0.0,1.0,0.5,0.5,aerobe,bacdive
+Rheinheimera_salexigens,307.65,7.0,1.0,1.0,heterotroph_aerobic,3.0,158757,Bacteria,phototrophs,4.0,39.0,34.5,6.5,7.5,7.0,0.5,5.0,3.0,3.0,aerobe,bacdive
+Methanofervidicoccus_abyssi,343.15,6.25,1.0,0.0,methanogen,2.25,158497,Archaea,methanogens,60.0,80.0,70.0,5.0,7.4,6.25,1.0,4.0,2.25,2.25,anaerobe,bacdive
+Methanolobus_psychrotolerans,306.65,7.2,1.0,0.0,methanogen,0.9934800000000001,158352,Archaea,methanogens,0.0,37.0,33.5,6.0,8.9,7.2,0.0,4.9674000000000005,0.9934800000000001,0.9934800000000001,anaerobe,bacdive
+Fragilariopsis_cylindrus,275.0,8.0,1.0,1.0,photosynthetic,,,,,,,,,,,,,,,,v1_literature
+Chlamydomonas_nivalis,275.0,6.0,1.0,1.0,photosynthetic,,,,,,,,,,,,,,,,v1_literature
+Rhodoferax_antarcticus,288.0,7.0,1.0,0.0,photosynthetic,,,,,,,,,,,,,,,,v1_literature
+Chlamydomonas_acidophila,293.0,2.0,1.0,1.0,photosynthetic,,,,,,,,,,,,,,,,v1_literature
+Prochlorococcus_marinus,297.0,8.1,1.0,1.0,photosynthetic,,,,,,,,,,,,,,,,v1_literature
+Chroococcidiopsis_thermalis,298.0,7.0,1.0,1.0,photosynthetic,,,,,,,,,,,,,,,,v1_literature
+Euglena_mutabilis,298.0,3.0,1.0,1.0,photosynthetic,,,,,,,,,,,,,,,,v1_literature
+Dunaliella_acidophila,298.0,1.0,1.0,1.0,photosynthetic,,,,,,,,,,,,,,,,v1_literature
+Synechocystis_sp_PCC_6803,303.0,7.5,1.0,1.0,photosynthetic,,,,,,,,,,,,,,,,v1_literature
+Arthrospira_platensis,308.0,10.0,1.0,1.0,photosynthetic,,,,,,,,,,,,,,,,v1_literature
+Galdieria_sulphuraria,315.0,2.0,1.0,1.0,photosynthetic,,,,,,,,,,,,,,,,v1_literature
+Halorhodospira_halophila,317.0,8.5,1.0,0.0,photosynthetic,,,,,,,,,,,,,,,,v1_literature
+Cyanidium_caldarium,318.0,2.5,1.0,1.0,photosynthetic,,,,,,,,,,,,,,,,v1_literature
+Chlorobaculum_tepidum,321.0,7.0,1.0,0.0,photosynthetic,,,,,,,,,,,,,,,,v1_literature
+Thermosynechococcus_elongatus,328.0,7.5,1.0,1.0,photosynthetic,,,,,,,,,,,,,,,,v1_literature
+Chloroflexus_aurantiacus,328.0,8.0,1.0,0.2,photosynthetic,,,,,,,,,,,,,,,,v1_literature
+Synechococcus_lividus,338.0,8.0,1.0,1.0,photosynthetic,,,,,,,,,,,,,,,,v1_literature
+Acetobacterium_woodii,303.0,7.0,1.0,0.0,chemo_anaerobic,,,,,,,,,,,,,,,,v1_literature
+Thiobacillus_denitrificans,303.0,7.0,1.0,0.0,chemo_anaerobic,,,,,,,,,,,,,,,,v1_literature
+Alkalilimnicola_ehrlichii,308.0,9.8,1.0,0.0,chemo_anaerobic,,,,,,,,,,,,,,,,v1_literature
+Candidatus_Kuenenia_stuttgartiensis,310.0,8.0,1.0,0.0,chemo_anaerobic,,,,,,,,,,,,,,,,v1_literature
+Moorella_thermoacetica,330.0,6.5,1.0,0.0,chemo_anaerobic,,,,,,,,,,,,,,,,v1_literature
+Desulforudis_audaxviator,333.0,9.3,300.0,0.0,chemo_anaerobic,,,,,,,,,,,,,,,,v1_literature
+Thermovibrio_ammonificans,348.0,5.5,250.0,0.0,chemo_anaerobic,,,,,,,,,,,,,,,,v1_literature
+Archaeoglobus_fulgidus,356.0,6.5,1.0,0.0,chemo_anaerobic,,,,,,,,,,,,,,,,v1_literature
+Ferroglobus_placidus,358.0,7.0,1.0,0.0,chemo_anaerobic,,,,,,,,,,,,,,,,v1_literature
+Geoglobus_ahangari,361.0,7.0,200.0,0.0,chemo_anaerobic,,,,,,,,,,,,,,,,v1_literature
+Geothermobacterium_ferrireducens,361.0,7.0,1.0,0.0,chemo_anaerobic,,,,,,,,,,,,,,,,v1_literature
+Pyrodictium_occultum,378.0,5.5,1.0,0.0,chemo_anaerobic,,,,,,,,,,,,,,,,v1_literature
+Pyrolobus_fumarii,379.0,5.5,250.0,0.0,chemo_anaerobic,,,,,,,,,,,,,,,,v1_literature
+Geogemma_barossii,376.0,6.5,220.0,0.0,chemo_anaerobic,,,,,,,,,,,,,,,,v1_literature
+Methylobacter_psychrophilus,281.0,6.5,1.0,1.0,chemo_aerobic,,,,,,,,,,,,,,,,v1_literature
+Acidithiobacillus_thiooxidans,301.0,2.5,1.0,1.0,chemo_aerobic,,,,,,,,,,,,,,,,v1_literature
+Nitrobacter_winogradskyi,301.0,7.6,1.0,1.0,chemo_aerobic,,,,,,,,,,,,,,,,v1_literature
+Acidithiobacillus_ferrooxidans,303.0,2.0,1.0,1.0,chemo_aerobic,,,,,,,,,,,,,,,,v1_literature
+Leptospirillum_ferrooxidans,303.0,1.8,1.0,1.0,chemo_aerobic,,,,,,,,,,,,,,,,v1_literature
+Nitrosomonas_europaea,303.0,7.8,1.0,1.0,chemo_aerobic,,,,,,,,,,,,,,,,v1_literature
+Thiobacillus_thioparus,303.0,7.0,1.0,1.0,chemo_aerobic,,,,,,,,,,,,,,,,v1_literature
+Thioalkalivibrio_versutus,303.0,10.0,1.0,1.0,chemo_aerobic,,,,,,,,,,,,,,,,v1_literature
+Serpentinimonas_maccroryi,303.0,11.0,1.0,0.1,chemo_aerobic,,,,,,,,,,,,,,,,v1_literature
+Thiomicrospira_crunogena,303.0,7.5,250.0,0.3,chemo_aerobic,,,,,,,,,,,,,,,,v1_literature
+Ferroplasma_acidiphilum,308.0,1.7,1.0,1.0,chemo_aerobic,,,,,,,,,,,,,,,,v1_literature
+Ferroplasma_acidarmanus,315.0,1.2,1.0,1.0,chemo_aerobic,,,,,,,,,,,,,,,,v1_literature
+Acidithiobacillus_caldus,318.0,2.5,1.0,1.0,chemo_aerobic,,,,,,,,,,,,,,,,v1_literature
+Methylococcus_capsulatus,318.0,6.8,1.0,1.0,chemo_aerobic,,,,,,,,,,,,,,,,v1_literature
+Aquifex_aeolicus,358.0,6.8,1.0,0.05,chemo_aerobic,,,,,,,,,,,,,,,,v1_literature
+Thermocrinis_ruber,353.0,7.5,1.0,0.05,chemo_aerobic,,,,,,,,,,,,,,,,v1_literature
+Metallosphaera_sedula,348.0,2.0,1.0,1.0,chemo_aerobic,,,,,,,,,,,,,,,,v1_literature
+Planococcus_halocryophilus,258.0,7.5,1.0,1.0,heterotroph_aerobic,,,,,,,,,,,,,,,,v1_literature
+Psychrobacter_arcticus,263.0,7.5,1.0,1.0,heterotroph_aerobic,,,,,,,,,,,,,,,,v1_literature
+Polaromonas_vacuolata,277.0,7.0,1.0,1.0,heterotroph_aerobic,,,,,,,,,,,,,,,,v1_literature
+Colwellia_marinimaniae,279.0,7.5,1180.0,0.3,heterotroph_aerobic,,,,,,,,,,,,,,,,v1_literature
+Colwellia_psychrerythraea,281.0,7.5,1.0,1.0,heterotroph_aerobic,,,,,,,,,,,,,,,,v1_literature
+Cryobacterium_psychrophilum,283.0,7.0,1.0,1.0,heterotroph_aerobic,,,,,,,,,,,,,,,,v1_literature
+Colwellia_piezophila,283.0,7.5,590.0,0.3,heterotroph_aerobic,,,,,,,,,,,,,,,,v1_literature
+Moritella_yayanosii,283.0,7.5,790.0,0.3,heterotroph_aerobic,,,,,,,,,,,,,,,,v1_literature
+Shewanella_benthica,283.0,7.5,490.0,0.3,heterotroph_aerobic,,,,,,,,,,,,,,,,v1_literature
+Photobacterium_profundum,288.0,7.5,280.0,0.5,heterotroph_aerobic,,,,,,,,,,,,,,,,v1_literature
+Deinococcus_radiodurans,303.0,7.0,1.0,1.0,heterotroph_aerobic,,,,,,,,,,,,,,,,v1_literature
+Saccharomyces_cerevisiae,303.0,5.0,1.0,1.0,heterotroph_aerobic,,,,,,,,,,,,,,,,v1_literature
+Bacillus_pseudofirmus,303.0,10.5,1.0,1.0,heterotroph_aerobic,,,,,,,,,,,,,,,,v1_literature
+Escherichia_coli,310.0,7.0,1.0,1.0,heterotroph_aerobic,,,,,,,,,,,,,,,,v1_literature
+Bacillus_subtilis,310.0,7.0,1.0,1.0,heterotroph_aerobic,,,,,,,,,,,,,,,,v1_literature
+Bacillus_halodurans,310.0,10.0,1.0,1.0,heterotroph_aerobic,,,,,,,,,,,,,,,,v1_literature
+Natrialba_magadii,310.0,9.5,1.0,1.0,heterotroph_aerobic,,,,,,,,,,,,,,,,v1_literature
+Natronomonas_pharaonis,318.0,9.0,1.0,1.0,heterotroph_aerobic,,,,,,,,,,,,,,,,v1_literature
+Haloferax_volcanii,318.0,7.0,1.0,1.0,heterotroph_aerobic,,,,,,,,,,,,,,,,v1_literature
+Thermoplasma_acidophilum,332.0,2.0,1.0,1.0,heterotroph_aerobic,,,,,,,,,,,,,,,,v1_literature
+Picrophilus_oshimae,333.0,0.7,1.0,1.0,heterotroph_aerobic,,,,,,,,,,,,,,,,v1_literature
+Picrophilus_torridus,333.0,0.7,1.0,1.0,heterotroph_aerobic,,,,,,,,,,,,,,,,v1_literature
+Geobacillus_stearothermophilus,333.0,7.0,1.0,1.0,heterotroph_aerobic,,,,,,,,,,,,,,,,v1_literature
+Thermus_aquaticus,343.0,8.0,1.0,1.0,heterotroph_aerobic,,,,,,,,,,,,,,,,v1_literature
+Sulfolobus_acidocaldarius,348.0,2.5,1.0,1.0,heterotroph_aerobic,,,,,,,,,,,,,,,,v1_literature
+Sulfolobus_solfataricus,353.0,3.5,1.0,1.0,heterotroph_aerobic,,,,,,,,,,,,,,,,v1_literature
+Psychromonas_ingrahamii,278.0,7.0,1.0,0.0,heterotroph_anaerobic,,,,,,,,,,,,,,,,v1_literature
+Geobacter_sulfurreducens,303.0,6.8,1.0,0.0,heterotroph_anaerobic,,,,,,,,,,,,,,,,v1_literature
+Desulfovibrio_vulgaris,308.0,7.0,1.0,0.0,heterotroph_anaerobic,,,,,,,,,,,,,,,,v1_literature
+Clostridium_acetobutylicum,310.0,6.5,1.0,0.0,heterotroph_anaerobic,,,,,,,,,,,,,,,,v1_literature
+Bacteroides_thetaiotaomicron,310.0,7.0,1.0,0.0,heterotroph_anaerobic,,,,,,,,,,,,,,,,v1_literature
+Lactobacillus_acidophilus,310.0,5.5,1.0,0.0,heterotroph_anaerobic,,,,,,,,,,,,,,,,v1_literature
+Alkaliphilus_transvaalensis,313.0,10.0,300.0,0.0,heterotroph_anaerobic,,,,,,,,,,,,,,,,v1_literature
+Natranaerobius_thermophilus,326.0,9.5,1.0,0.0,heterotroph_anaerobic,,,,,,,,,,,,,,,,v1_literature
+Clostridium_paradoxum,328.0,10.0,1.0,0.0,heterotroph_anaerobic,,,,,,,,,,,,,,,,v1_literature
+Aciduliprofundum_boonei,343.0,4.5,190.0,0.0,heterotroph_anaerobic,,,,,,,,,,,,,,,,v1_literature
+Thermococcus_piezophilus,348.0,6.0,490.0,0.0,heterotroph_anaerobic,,,,,,,,,,,,,,,,v1_literature
+Thermotoga_maritima,353.0,6.5,1.0,0.0,heterotroph_anaerobic,,,,,,,,,,,,,,,,v1_literature
+Thermococcus_henrietii,356.0,6.8,300.0,0.0,heterotroph_anaerobic,,,,,,,,,,,,,,,,v1_literature
+Thermococcus_kodakarensis,358.0,6.5,1.0,0.0,heterotroph_anaerobic,,,,,,,,,,,,,,,,v1_literature
+Staphylothermus_marinus,365.0,6.5,1.0,0.0,heterotroph_anaerobic,,,,,,,,,,,,,,,,v1_literature
+Pyrococcus_yayanosii,371.0,7.5,520.0,0.0,heterotroph_anaerobic,,,,,,,,,,,,,,,,v1_literature
+Pyrococcus_horikoshii,371.0,7.0,140.0,0.0,heterotroph_anaerobic,,,,,,,,,,,,,,,,v1_literature
+Pyrococcus_furiosus,373.0,7.0,1.0,0.0,heterotroph_anaerobic,,,,,,,,,,,,,,,,v1_literature
+Methanogenium_frigidum,288.0,7.5,1.0,0.0,methanogen,,,,,,,,,,,,,,,,v1_literature
+Methanococcoides_burtonii,296.0,7.7,1.0,0.0,methanogen,,,,,,,,,,,,,,,,v1_literature
+Methanosarcina_soligelidi,301.0,7.8,1.0,0.0,methanogen,,,,,,,,,,,,,,,,v1_literature
+Methanosarcina_barkeri,310.0,7.0,1.0,0.0,methanogen,,,,,,,,,,,,,,,,v1_literature
+Methanococcus_maripaludis,310.0,7.0,1.0,0.0,methanogen,,,,,,,,,,,,,,,,v1_literature
+Methanospirillum_hungatei,310.0,7.2,1.0,0.0,methanogen,,,,,,,,,,,,,,,,v1_literature
+Methanobrevibacter_smithii,310.0,7.0,1.0,0.0,methanogen,,,,,,,,,,,,,,,,v1_literature
+Methanosalsum_zhilinae,318.0,9.2,1.0,0.0,methanogen,,,,,,,,,,,,,,,,v1_literature
+Methanothermobacter_thermautotrophicus,338.0,7.2,1.0,0.0,methanogen,,,,,,,,,,,,,,,,v1_literature
+Methanothermococcus_thermolithotrophicus,338.0,7.0,1.0,0.0,methanogen,,,,,,,,,,,,,,,,v1_literature
+Methanocaldococcus_jannaschii,358.0,6.0,260.0,0.0,methanogen,,,,,,,,,,,,,,,,v1_literature
+Methanopyrus_kandleri,371.0,6.5,200.0,0.0,methanogen,,,,,,,,,,,,,,,,v1_literature
+Methanolobus_psychrophilus,291.0,7.3,1.0,0.0,methanogen,,,,,,,,,,,,,,,,v1_literature
+Methanococcoides_alaskense,297.0,6.9,1.0,0.0,methanogen,,,,,,,,,,,,,,,,v1_literature
+Sulfurimonas_gotlandica,288.0,7.3,1.0,0.0,chemo_anaerobic,,,,,,,,,,,,,,,,v1_literature

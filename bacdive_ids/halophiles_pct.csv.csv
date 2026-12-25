@@ -1,0 +1,550 @@
+"The number of entries per field is limited to 10 for this overview. If you want the whole information you can use the API or the ""Download selection"" menu on the Webpage."
+"When using BacDive for research please cite our paper https://doi.org/10.1093/nar/gkae959"
+
+ID,designation_header,strain_number_header,is_type_strain_header,species,Salt,"Salt concentration","Salt concentration unit","Salt relation","Salt test result"
+140460,S31,"CCUG 69858, KCTC 33611, MCC 3027, CIP 111652",1,"Abyssicoccus albus",NaCl,1-20,%,growth,positive
+24729,,"DSM 46731, CCTCC AA 2012020, KCTC 19657, TRM 40139, JCM 31477",1,"Actinopolyspora lacussalsi",NaCl,10-20,%,growth,positive
+6086,,"DSM 19219, CCTCC AB 207002, KCTC 12885, YIM 90637",1,"Aidingimonas halophila",NaCl,01-25,%,growth,positive
+13844,DS2,"DSM 17890, KCTC 12586",1,"Albimonas donghaensis",NaCl,0-14,%,growth,positive
+133988,P-50-3,"KACC 16527, CGMCC 1.11030",1,"Albimonas pacifica",NaCl,0-12,%,growth,positive
+395,MACL04,"DSM 23776, CECT 5683, LMG 22508, CIP 109716",1,"Alcanivorax balearicus",NaCl,0-15,%,growth,positive
+394,B-5,"DSM 16502, CGMCC 1.3690",1,"Alcanivorax dieselolei",NaCl,1-15,%,growth,positive
+133431,A-11-3,"CGMCC 1.7084, LMG 24624, MCCC 1A01496",1,"Alcanivorax hongdengensis",NaCl,0.5-15,%,growth,positive
+133994,R8-12,"MCCC 1A00382, LMG 24621, CCTCC AB 208234",1,"Alcanivorax marinus",NaCl,0.5-15,%,growth,positive
+158801,MT13131,"MCCC 1A11581, KCTC 52985",1,"Alcanivorax mobilis",NaCl,1-12,%,growth,positive
+18152,DG1253,"DSM 24793, ATCC BAA-2243",1,"Algiphilus aromaticivorans",NaCl,0-12,%,growth,positive
+133817,,"KCTC 23759, CCUG 61890, CAU 1002",1,"Algoriphagus chungangensis",NaCl,0-15,%,growth,positive
+6238,CF12-14,"DSM 22154, CCTCC AB 208166, KACC 13974",1,"Aliidiomarina maris",NaCl,0.1-15.0,%,growth,positive
+140532,GBSy1,"CECT 8340, IBRC-M 10764",1,"Aliidiomarina sedimenti",NaCl,1-15,%,growth,positive
+549,ISL-17,"DSM 23520, CCUG 56753, KCTC 13258",1,"Alkalibacillus flavidus",NaCl,04-26,%,growth,positive
+547,BM2,"DSM 18495, JCM 14193, CIP 109569",1,"Alkalibacillus silvisoli",NaCl,05-25,%,growth,positive
+22946,3AD-1,"DSM 25751, JCM 18271",1,"Alkalibacterium gilvum",NaCl,0-17.5,%,growth,positive
+134116,M3,"JCM 12662, NCIMB 14024, CIP 108873, BCRC 17791",1,"Alkalibacterium iburiense",NaCl,0-14,%,growth,positive
+134250,A11,"JCM 14232, NCIMB 14253",1,"Alkalibacterium indicireducens",NaCl,0-15,%,growth,positive
+2243,T22-1-2,"DSM 19180, NBRC 103247, NRIC 0724",1,"Alkalibacterium kapii",NaCl,0-21,%,growth,positive
+2246,T143-1-1,"DSM 19183, NBRC 103242, NRIC 0719",1,"Alkalibacterium pelagium",NaCl,0-17,%,growth,positive
+2245,T129-2-1,"DSM 19182, NBRC 103243, NRIC 0720",1,"Alkalibacterium putridalgicola",NaCl,0-20,%,growth,positive
+2244,T117-1-2,"DSM 19181, NBRC 103241, NRIC 0718",1,"Alkalibacterium thalassium",NaCl,0-11,%,growth,positive
+1277,CG-15,"DSM 18086, CCM 7371, CECT 7153, CGMCC 1.6292, CIP 109712",1,"Alkalicoccus chagannorensis",NaCl,3-20,%,growth,positive
+4159,RT2,"DSM 16529, JCM 12612",1,"Alkalidesulfovibrio alkalitolerans",NaCl,0-13,%,growth,positive
+1241,C-11,"DSM 16731, JCM 9152, CIP 109021, FERM 3071",1,"Alkalihalobacillus hemicellulosilyticus",NaCl,0-13,%,growth,positive
+1300,GMBAE72,"DSM 21297, JCM 15719, GMBE 72",1,"Alkalihalophilus marmarensis",NaCl,0-12,%,growth,positive
+133913,JC133,"KCTC 15220, NBRC 109056",1,"Alkalispirochaeta alkalica",NaCl,0-12,%,growth,positive
+24495,22DY03,"DSM 29329, CGMCC 1.12410, JCM 18866",1,"Allosediminivita pacifica",NaCl,0.5-15,%,growth,positive
+1573,P4B,"DSM 25260, CCM 7963, CECT 7998, IBRC-M 10614, KCTC 13821",1,"Alteribacillus bidgolensis",NaCl,0.5-12.5,%,growth,positive
+1317,X5B,"DSM 23995, IBRC 10446",1,"Alteribacillus iranensis",NaCl,2.5-15,%,growth,positive
+1572,HS136,"DSM 21632, CCM 7595, JCM 15720, LMG 25222",1,"Alteribacillus persepolensis",NaCl,05-20,%,growth,positive
+158381,FJAT-45347,"DSM 104632, CCTCC AB 2016257",1,"Alteribacter populi",NaCl,0-20,%,growth,positive
+5397,MSSRF26,"DSM 18604, LMG 23789",1,"Altericroceibacterium indicum",NaCl,0-12,%,growth,positive
+471,"BH030046, 25.101","DSM 16280, KCTC 12239",1,"Alteromonas chungwhensis",NaCl,1.0-15,%,growth,positive
+159352,"1, 1T","DSM 106819, ATCC 43554, RCC 5933, CIP 111645",1,"Alteromonas fortis",NaCl,2.0-12.0,%,growth,positive
+450,,"DSM 23844, CCUG 55340, LMG 24078",1,"Alteromonas genovensis",NaCl,2-15,%,growth,positive
+134153,F-32,"CECT 7067, LMG 22958, CIP 109083",1,"Alteromonas hispanica",NaCl,7.5-15,%,growth,positive
+134088,TF-22,"KCCM 41775, JCM 12188, LMG 23846, CIP 108505",1,"Alteromonas litorea",NaCl,0.0-14,%,growth,positive
+134230,,"BCRC 17572, JCM 13896, AS 1",1,"Alteromonas simiduii",NaCl,0.5-13,%,growth,positive
+134229,AT1,"BCRC 17571, JCM 13895",1,"Alteromonas tagae",NaCl,0.5-14,%,growth,positive
+17874,,"DSM 21202, CCTCC AA 208035, YIM D10",1,"Amorphus orientalis",NaCl,0.5-12,%,growth,positive
+23742,J1,"DSM 27991, CGMCC 1.10434, JCM 17099",1,"Amphibacillus marinus",NaCl,0-12,%,growth,positive
+13267,Ms392A,"DSM 45569, CGMCC 4.3568, NBRC 104263, JCM 16121",1,"Amycolatopsis marina",NaCl,0.5-12,%,growth,positive
+1547,SH4s,"DSM 18090, CCM 7366, CECT 7149",1,"Aquisalibacillus elongatus",NaCl,03-20,%,growth,positive
+4301,,"DSM 18102, CCM 7368, CECT 7151, CGMCC 1.6291, CG 12, CIP 109713",1,"Aquisalimonas asiatica",NaCl,01-20,%,growth,positive
+7606,R-5344,"DSM 16405, LMG 19502, IAM 15321, JCM 21770, CIP 108897",1,"Arthrobacter monumenti",NaCl,05-15,%,growth,positive
+7604,R-5303,"DSM 16404, LMG 22281, VTT E-052087, CIP 108898, JCM 14917",1,"Arthrobacter parietis",NaCl,05-15,%,growth,positive
+7605,R-5117,"DSM 16403, LMG 22284, IAM 15322, CIP 108899, JCM 21771",1,"Arthrobacter pigmenti",NaCl,05-15,%,growth,positive
+7608,R-5369,"DSM 16407, LMG 22282, IAM 15323, JCM 21772",1,"Arthrobacter tecti",NaCl,05-15,%,growth,positive
+7792,,"DSM 45359, CCUG 57943, JCM 19109, IMMIB L-1656",1,"Auritidibacter ignavus",NaCl,0-12,%,growth,positive
+133510,,"ATCC BAA-1493, MTCC 8908, KSC SF8b",1,"Bacillus canaveralius",NaCl,0.5-15,%,growth,positive
+1299,,"DSM 23837, CCUG 57835, KCTC 13566, CAU 348",1,"Bacillus chungangensis",NaCl,0-15,%,growth,positive
+1095,"Béjar CR-119, CR-119, CR-119T","DSM 18911, BCRC 17501, BCRC 17653, CCRC 17501, CCRC 17653, CECT 5688, CIP 108772, LMG 22476, NRRL B-41617",0,"Bacillus halotolerans",NaCl,0-12,%,growth,positive
+134137,"CR-95, CR-95T","CECT 5687, LMG 22477, CIP 108773",0,"Bacillus halotolerans",NaCl,0-12,%,growth,positive
+1154,"K 13, K13","DSM 12751, JCM 9943, ATCC 700778, CGMCC 1.3650, CIP 105746, KCTC 3838, LMG 18497",1,"Bacillus horti",NaCl,11,%,growth,positive
+1302,PD-A10,"DSM 25261, BCC 22614, KACC 16244, KCTC 13613, CIP 110217",1,"Bacillus siamensis",NaCl,0-14,%,growth,positive
+133276,sw100,"JCM 30597, MCCC 1K00501, KCTC 42424",1,"Bacterioplanoides pacificum",NaCl,0.0-11.0,%,growth,positive
+3935,39,"DSM 24617, CGMCC 4.6864, JCM 19663",1,"Barrientosiimonas humi",NaCl,0-14,%,growth,positive
+11297,RED65,"DSM 23232, CCUG 52064, CECT 7074",1,"Bermanella marisrubri",NaCl,01-12,%,growth,positive
+133819,"KEMC41-098, A1","JCM 17537, KACC 15558, KEMC 41-098",1,"Brevibacterium ammoniilyticum",NaCl,0-11,%,growth,positive
+130226,SJ5-8,"DSM 29217, JCM 18571, KACC 16911",1,"Brevibacterium jeotgali",NaCl,0-14,%,growth,positive
+1860,R-5391,"DSM 16132, CIP 108823, LMG 22061, JCM 13319",1,"Brevibacterium picturae",NaCl,05-15,%,growth,positive
+1872,,"DSM 24775, CCTCC AB 208328, JCM 15900, KCTC 19616, TRM 415",1,"Brevibacterium salitolerans",NaCl,0-18,%,growth,positive
+1865,SST-8,"DSM 19451, KCCM 42316, NRRL B-41420, JCM 14546",1,"Brevibacterium samyangense",NaCl,0-15,%,growth,positive
+1861,F-77,"DSM 15453, CIP 108809, JCM 13521, KMM 3637, LMG 21950, ATCC BAA-809",1,"Brevibacterium sanguinis",NaCl,0-15,%,growth,positive
+22937,MB18,"DSM 23676, LMG 25772, JCM 30994",1,"Brevibacterium siliguriense",NaCl,0-15,%,growth,positive
+22938,MN-6-a,"DSM 24850, JCM 17779",1,"Brevibacterium yomogidense",NaCl,0-17,%,growth,positive
+24651,KKC1,"DSM 26464, NBRC 109353",1,"Calderihabitans maritimus",NaCl,0.8-14,%,growth,positive
+164552,SCR17,"MCCC 1K03732, JCM 33426",1,"Carideicomes alvinocaridis",NaCl,0-14,%,growth,positive
+23239,L-6,"DSM 27375, CCUG 60799, KCTC 23497",1,"Celeribacter baekdonensis",NaCl,0-13,%,growth,positive
+13861,ZXM137,"DSM 26270, CGMCC 1.8891, LMG 24854",1,"Celeribacter halophilus",NaCl,0.5-11,%,growth,positive
+24746,C7,"DSM 21888, VKM B-2511",1,"Celerinatantimonas yamalensis",NaCl,2.0-12.0,%,growth,positive
+133966,BS12,"KACC 16188, JCM 17790",1,"Christiangramia aestuarii",NaCl,1.0-11.0,%,growth,positive
+133548,,"KCTC 12366, LMG 25418, KMM 6048, KCTC 22019",1,"Christiangramia marina",NaCl,01-15,%,growth,positive
+134283,43,"CECT 7219, CCM 7416",1,"Chromohalobacter japonicus",NaCl,05-25,%,growth,positive
+6001,"4N, LTS-4N","DSM 14323, CECT 5315",1,"Chromohalobacter nigrandesensis",NaCl,0.5-25,%,growth,positive
+6000,LV4,"DSM 15547, ATCC BAA-761, CCUG 47987, CIP 108589",1,"Chromohalobacter sarecensis",NaCl,0-25,%,growth,positive
+7632,,"DSM 15665, CCUG 51943, CCTCC AA 203008, CCTCC AA 20308, KCTC 19012, YIM 70010, CIP 107968, JCM 13012",1,"Citricoccus alkalitolerans",NaCl,0-15,%,growth,positive
+7634,FS24,"DSM 23847, CGMCC 1.7064, JCM 15136",1,"Citricoccus zhacaiensis",NaCl,0-15,%,growth,positive
+2851,A121,"DSM 17763, KCTC 15160, VKM B-2369",1,"Clostridium tagluense",NaCl,0-14,%,growth,positive
+133778,,"KMM 3880, NRIC 0814, CCUG 49563",1,"Cobetia amphilecti",NaCl,0-20,%,growth,positive
+133779,,"NRIC 0815, CCUG 49560, KMM 1561",1,"Cobetia amphilecti",NaCl,0-20,%,growth,positive
+133504,JO1,"KCTC 22486, JCM 15644, NRIC 0824",1,"Cobetia crustatorum",NaCl,3.5-11.5,%,growth,positive
+133777,,"NRIC 0813, CCUG 49562, KMM 3879",1,"Cobetia marina",NaCl,0-20,%,growth,positive
+134000,JC131,"KCTC 32038, NBRC 109022",1,"Cohaesibacter haloalkalitolerans",NaCl,01-20,%,growth,positive
+133627,,"CGMCC 1.9157, NCCB 100300, DQHS 21",1,"Cohaesibacter marisflavi",NaCl,0.5-15,%,growth,positive
+6674,"IZ4B, iz4b-1","DSM 19682, CIP 109958, JCM 14932, NBRC 107160",1,"Companilactobacillus nodensis",NaCl,0-15,%,growth,positive
+3240,"MFC-5, CGMCC-2452","DSM 45392, CCUG 59866, CGMCC 2452, NBRC 106098",1,"Corynebacterium humireducens",NaCl,0-13,%,growth,positive
+,,,,,NaCl,<13,%,growth,positive
+134186,,"KCCM 42265, JCM 13411, KOPRI 13342",1,"Costertonia aggregata",NaCl,1.5-12,%,growth,positive
+1303,H2,"DSM 24771, CGMCC 1.10115, JCM 16506, BCRC 80336, CIP 110262",1,"Cytobacillus oceanisediminis",NaCl,0-13,%,growth,positive
+4043,"HR100, HR<SUB>100</SUB>","DSM 5692, JCM 16813, ATCC 49708",1,"Desulfohalobium retbaense",NaCl,5-24,%,growth,positive
+11828,CO-1-SRB,"DSM 14880, VKM B-2319",0,"Desulfotomaculum nigrificans",NaCl,0-16,%,growth,positive
+4261,,"DSM 45139, CCTCC AA 207015, JCM 16003, YIM 65001",1,"Dietzia kunjamensis subsp. schimae",NaCl,0-15,%,growth,positive
+24510,SW-277,"DSM 29127, JCM 13604, KCTC 12735, CIP 109518",1,"Donghicola eburneus",NaCl,01-12,%,growth,positive
+17719,,"DSM 19836, KCTC 12368, KMM 6172, LMG 23350",1,"Echinicola pacifica",NaCl,0-12,%,growth,positive
+17718,,"DSM 17526, CIP 109902, LMG 23754, KMM 6221",1,"Echinicola vietnamensis",NaCl,0-15,%,growth,positive
+4279,WN22,"DSM 21381, VKM B-2479",1,"Ectothiorhodospira variabilis",NaCl,02-20,%,growth,positive
+7793,"G-5, G5","DSM 22966, MTCC 9846, JCM 17931",1,"Enteractinococcus fodinae",NaCl,0-15,%,growth,positive
+133572,F10,"NBRC 105439, KCTC 19736",1,"Euzebya tangerina",NaCl,0.5-12,%,growth,positive
+1242,N-4,"DSM 2522, ATCC 21833, FERM P-1141, JCM 9156, CIP 109017, FERM 1141",1,"Evansella cellulosilytica",NaCl,0-13,%,growth,positive
+134281,YN-1,"JCM 14604, NCIMB 14282, LMG 24733",1,"Evansella polygoni",NaCl,03-14,%,growth,positive
+18115,T-2-2,"DSM 17272, JCM 12280, NCIMB 13980, CCUG 51936, CIP 108684, CIP 108634",1,"Exiguobacterium oxidotolerans",NaCl,0-12,%,growth,positive
+18119,10c,"DSM 17289, CCUG 50949, CNCM I-2962",1,"Exiguobacterium profundum",NaCl,0-11,%,growth,positive
+1304,,"DSM 23009, KCTC 13712, JSM 082006",1,"Fictibacillus nanhaiensis",NaCl,0-18,%,growth,positive
+1285,YC1,"DSM 25243, CGMCC 1.6854, KCTC 13181, BCRC 80435, JCM 14863",1,"Fictibacillus solisalsi",NaCl,0-15,%,growth,positive
+24787,,"DSM 21986, ACCC 10715, KCTC 23442, YIM D15",1,"Fodinibius roseus",NaCl,04-20,%,growth,positive
+133644,,"DSM 21935, ACCC 10716, YIM D17",1,"Fodinibius salinus",NaCl,4-23,%,growth,positive
+24788,,"DSM 21194, ACCC 10714, YIM J21, CECT 30753",1,"Fodinibius sediminis",NaCl,04-16,%,growth,positive
+14023,,"DSM 21160, CCTCC AA 208037, YIM D812",1,"Fodinicurvata fenggangensis",NaCl,1.5-20,%,growth,positive
+14024,,"DSM 21159, KCTC 22351, YIM D82",1,"Fodinicurvata sediminis",NaCl,1.5-20,%,growth,positive
+5993,"Z-7100, Z7100","DSM 24880, VKM B-2667",1,"Fuchsiella alkaliacetigena",NaCl,0-14,%,growth,positive
+133772,AK7,"MTCC 11053, JCM 17390",1,"Fulvivirga imtechensis",NaCl,0-15,%,growth,positive
+130813,3-C-1,"DSM 100312, CCTCC AB 209060, LMG 25226, MCCC 1A01354",1,"Gallaecimonas xiamenensis",NaCl,0-12,%,growth,positive
+18133,BH1,"DSM 21769, JCM 15647",1,"Geomicrobium halophilum",NaCl,05-25,%,growth,positive
+1775,,"DSM 21365, CCTCC AB 208144, JCM 17810, YIM 93316, NBRC 107839",1,"Georgenia halophila",NaCl,01-15,%,growth,positive
+159724,,"CCTCC AA 2017005, KCTC 39932, TRM 41368",1,"Glycomyces xiaoerkulensis",NaCl,3-17,%,growth,positive
+1469,"BH 097","DSM 19028, KCTC 13130",1,"Gracilibacillus bigeumensis",NaCl,20.0,%,growth,positive
+23743,XH-63,"DSM 28158, AS 1.4250, CCM 7326, CECT 7097, CIP 109259",1,"Gracilibacillus orientalis",NaCl,01-20,%,growth,positive
+24739,,"DSM 21985, ACCC 10717, YIM J14",1,"Gracilimonas mengyeensis",NaCl,02-15,%,growth,positive
+134035,CL-KR2,"KCCM 90206, JCM 18898",1,"Gracilimonas rosea",NaCl,01-20,%,growth,positive
+17764,CL-CB462,"DSM 19535, KCCM 90063",1,"Gracilimonas tropica",NaCl,1-20,%,growth,positive
+5972,D43,"DSM 19505, JCM 15962, KCTC 4055",1,"Haladaptatus cibarius",NaCl,10-30,%,growth,positive
+133566,ROI-28,"CGMCC 1.7737, JCM 15771",1,"Haladaptatus litoreus",NaCl,9.86-29.58,%,growth,positive
+1516,BH2,"DSM 18494, JCM 14192, CIP 109651, BCRC 80128",1,"Halalkalibacillus halophilus",NaCl,05-25,%,growth,positive
+23707,NH3,"DSM 27953, CGMCC 1.10116, JCM 16507",1,"Halalkalibacter nanhaiisediminis",NaCl,0-11,%,growth,positive
+5982,CEJFG43,"DSM 23230, JCM 16696",1,"Halanaerobacter jeridensis",NaCl,6-30,%,growth,positive
+24065,"1Sehel, 1Sehl","DSM 25582, JCM 18213",1,"Halanaerobium sehlinense",NaCl,05-30,%,growth,positive
+5977,MH1-52-1,"DSM 22442, CECT 7534, JCM 16109",1,"Halarchaeum acidiphilum",NaCl,18-30,%,growth,positive
+134070,MH1-136-2,"JCM 16331, CECT 7573",1,"Halarchaeum nitratireducens",NaCl,09-30,%,growth,positive
+24088,MH1-16-3,"DSM 22443, CECT 7535, JCM 16108",1,"Halarchaeum rubridurum",NaCl,09-30,%,growth,positive
+24087,MH1-34-1,"DSM 27207, CECT 7574, JCM 16330",1,"Halarchaeum salinum",NaCl,12-30,%,growth,positive
+133110,,"DSM 45977, CGMCC 4.7115, AFM 10258",1,"Haloactinomyces albus",NaCl,10-35,%,growth,positive
+17826,,"DSM 45211, KCTC 19409, YIM 93246",1,"Haloactinopolyspora alba",NaCl,07-23,%,growth,positive
+11262,,"DSM 45015, CCTCC AA 206008, JCM 16004, YIM 90648",1,"Haloactinospora alba",NaCl,09-21,%,growth,positive
+133728,EB21,"IBRC-M 10013, KCTC 4048",1,"Haloarchaeobius iranensis",NaCl,12-30,%,growth,positive
+133995,BNERC31,"JCM 17820, CECT 7537",1,"Haloarcula pellucida",NaCl,20-30,%,growth,positive
+133624,HST01-2R,"BCC 40029, JCM 15759, PCU 313",1,"Haloarcula salaria",NaCl,15-30,%,growth,positive
+133623,HST03,"BCC 40030, JCM 15760, PCU 314",1,"Haloarcula tradensis",NaCl,15-30,%,growth,positive
+134280,ASL-17,"KCTC 13144, CCUG 54360, CIP 109718",1,"Halobacillus campisalis",NaCl,0-22,%,growth,positive
+1351,"HSL-3, SL-3","DSM 18897, CIP 108052, JCM 11546, KCCM 41590, KCTC 3842, CGMCC 1.3705",1,"Halobacillus salinus",NaCl,23.0,%,growth,positive
+134335,HPC1-2,"BCC 24372, JCM 14661, PCU 302",0,"Halobacterium salinarum",NaCl,15.08-24.94,%,growth,positive
+133787,MGY-184,"JCM 17821, KCTC 4100, NBRC 109044",1,"Halobaculum magnesiiphilum",NaCl,06-30,%,growth,positive
+134047,YC20,"CGMCC 1.12120, JCM 18361",1,"Halobellus inordinatus",NaCl,10-28,%,growth,positive
+133720,TBN53,"CGMCC 1.10331, JCM 16811",1,"Halobellus limi",NaCl,8.12-29.58,%,growth,positive
+23056,"CSW2.24.4, 2.24.4","DSM 18730, CGMCC 1.10710, JCM 14359",1,"Halobellus salinus",NaCl,15.08-29.58,%,growth,positive
+134189,100A6,"JCM 12892, ACM 5227, CIP 109336",1,"Halococcus hamelinensis",NaCl,12.5-30,%,growth,positive
+13515,,"DSM 45207, CCTCC AB 208140, YIM 93221",1,"Haloechinothrix alba",NaCl,09-23,%,growth,positive
+13270,,"DSM 45216, KCTC 19403, YIM 93223, JCM 18118",1,"Haloechinothrix halophila",NaCl,01-15,%,growth,positive
+13275,,"DSM 45783, CCTCC AB 208326, JCM 15899, TRM F103",1,"Haloechinothrix salitolerans",NaCl,0-13,%,growth,positive
+24080,SA5,"DSM 27209, ATCC BAA-1513, JCM 14791, UNSW 104100",1,"Haloferax elongans",NaCl,9.86-29.58,%,growth,positive
+24077,ZJ206,"DSM 27190, CGMCC 1.5347, JCM 13917",1,"Haloferax larsenii",NaCl,5.8-27.84,%,growth,positive
+24081,PA12,"DSM 27191, ATCC BAA-1512, JCM 14792, UNSW 104200, CGMCC 1.8488",1,"Haloferax mucosum",NaCl,9.86-29.58,%,growth,positive
+133813,"JE 22-4M","KCTC 23578, CCUG 61920, CAU 1074",1,"Haloferula chungangensis",NaCl,0-15,%,growth,positive
+133594,RO1-6,"CGMCC 1.8711, JCM 16054",1,"Halogeometricum limi",NaCl,12.18-30,%,growth,positive
+134312,BZ256,"KCTC 4017, JCM 14848",1,"Halogeometricum pallidum",NaCl,9.86-24.94,%,growth,positive
+133607,RO1-4,"CGMCC 1.7736, JCM 15770",1,"Halogeometricum rufum",NaCl,11-27,%,growth,positive
+5850,,"DSM 45210, JCM 16899, KCTC 19481, YIM 92370",1,"Haloglycomyces albus",NaCl,03-18,%,growth,positive
+133561,RO2-11,"CGMCC 1.7738, JCM 15772",1,"Halogranum rubrum",NaCl,15.08-24.94,%,growth,positive
+134325,H-5,"CGMCC AS1.6843, NBRC 103919",1,"Halolactibacillus alkaliphilus",NaCl,0.5-30,%,growth,positive
+1357,M2-2,"DSM 17073, IAM 15242, NBRC 100868, NRIC 0628, JCM 21694",1,"Halolactibacillus halophilus",NaCl,0.0-24.0,%,growth,positive
+1358,M23-1,"DSM 17074, IAM 15247, NBRC 100873, NRIC 0633",1,"Halolactibacillus miurensis",NaCl,0.0-25.5,%,growth,positive
+24089,WSY15-H1,"DSM 26232, CGMCC 1.12371, JCM 18548",1,"Halolamina salifodinae",NaCl,9.28-31.32,%,growth,positive
+134012,"GCMCC1.12285, WSY15-H3","JCM 18549, CGMCC 1.12285",1,"Halolamina salina",NaCl,11.02-31.32,%,growth,positive
+5875,AL-5,"DSM 19301, CECT 7257",1,"Halomicrobium mukohataei",NaCl,20-30,%,growth,positive
+133717,TBN51,"CGMCC 1.10457, JCM 17095",1,"Halomicrobium zhouii",NaCl,8.12-29.58,%,growth,positive
+6048,M8,"DSM 23775, CECT 7050, LMG 22904, CIP 108960",1,"Halomonas almeriensis",NaCl,05-25,%,growth,positive
+6056,LC6,"DSM 19434, CCUG 54844, LMG 24243",1,"Halomonas andesensis",NaCl,0.5-20,%,growth,positive
+6043,FP35,"DSM 16096",1,"Halomonas anticariensis",NaCl,0.5-15,%,growth,positive
+6040,"1723a, Althf1","DSM 15723, ATCC BAA-802, CECT 5812, KCTC 22194, CCM 7103, CIP 108042",1,"Halomonas aquamarina",NaCl,0.5-24,%,growth,positive
+6058,,"DSM 23549, CGMCC 1.6494, JCM 14607, LMG 23978, AJ 282, CIP 109669",1,"Halomonas arcis",NaCl,0.0-20,%,growth,positive
+133780,NTU-107,"BCRC 17999, KCTC 22876, JCM 16084",1,"Halomonas beimenensis",NaCl,0-15,%,growth,positive
+6036,LC1,"DSM 15516, ATCC BAA-759, CIP 108425",1,"Halomonas boliviensis",NaCl,0-25,%,growth,positive
+6069,,"DSM 23509, CGMCC 1.6773, JCM 14802, AJ 261",1,"Halomonas caseinilytica",NaCl,0.5-15,%,growth,positive
+6067,SP4,"DSM 23438, CECT 7282, LMG 24145",1,"Halomonas cerina",NaCl,03-25,%,growth,positive
+6049,M29,"DSM 18045, CIP 109894, KCTC 12665",1,"Halomonas denitrificans",NaCl,02-20,%,growth,positive
+134359,DQD2-30,"CGMCC 1.6443, LMG 23896",1,"Halomonas desiderata",NaCl,01-15,%,growth,positive
+133446,5CR,"CECT 7341, LMG 24455",1,"Halomonas fontilapidosi",NaCl,03-20,%,growth,positive
+6051,M12,"DSM 18042, CIP 109897, KCTC 12662",1,"Halomonas gomseomensis",NaCl,01-20,%,growth,positive
+6054,SL014B-69,"DSM 23417, CGMCC 1.6133, LMG 23610",1,"Halomonas gudaonensis",NaCl,01-20,%,growth,positive
+6073,W1025,"DSM 21196, KCTC 22154",1,"Halomonas hamiltonii",NaCl,0-20,%,growth,positive
+6074,T68687,"DSM 21197, KCTC 22157",1,"Halomonas hamiltonii",NaCl,0-20,%,growth,positive
+6063,Sp8,"DSM 19980, CCM 7522, CECT 7331",1,"Halomonas ilicicola",NaCl,2-17.5,%,growth,positive
+6050,M24,"DSM 18043, CIP 109896, KCTC 12663",1,"Halomonas janggokensis",NaCl,01-20,%,growth,positive
+6047,SS20,"DSM 23530, JCM 12237, KCTC 12127, CIP 108635",1,"Halomonas koreensis",NaCl,01-20,%,growth,positive
+6060,XK1,"DSM 19633, CGMCC 1.6981",1,"Halomonas korlensis",NaCl,0.5-25,%,growth,positive
+6062,BH843,"DSM 17892, KCTC 12584",1,"Halomonas kribbensis",NaCl,01-14,%,growth,positive
+6070,,"DSM 23508, CCTCC AB 206093, KCTC 12847, YIM 91125",1,"Halomonas lutea",NaCl,01-20,%,growth,positive
+6038,"A1, BAA-805, Eplume 1","DSM 15720, CIP 108039, ATCC BAA-805, CECT 5815, CCM 7107",1,"Halomonas neptunia",NaCl,0.5-27,%,growth,positive
+6068,11S,"DSM 23437, CECT 7281, LMG 24185",1,"Halomonas nitroreducens",NaCl,03-20,%,growth,positive
+6044,G-16.1,"DSM 16226, CCM 7142, CECT 5995, CIP 108269",1,"Halomonas organivorans",NaCl,1.5-30,%,growth,positive
+133820,RS-16,"CECT 7896, LMG 26647",1,"Halomonas ramblicola",NaCl,01-30,%,growth,positive
+6064,5-3,"DSM 19122, CECT 7246, LMG 24084",1,"Halomonas sabkhae",NaCl,05-25,%,growth,positive
+6057,,"DSM 23548, CGMCC 1.6493, JCM 14606, LMG 23976, AJ 275, CIP 109670",1,"Halomonas saccharevitans",NaCl,0.5-15,%,growth,positive
+134084,,"CGMCC 1.6774, JCM 14803, BC 7",1,"Halomonas salifodinae",NaCl,0.5-20,%,growth,positive
+6055,SL014B-85,"DSM 23416, CGMCC 1.6444, LMG 23897",1,"Halomonas shengliensis",NaCl,0-15,%,growth,positive
+23064,AAD6,"DSM 21644, JCM 15723",1,"Halomonas smyrnensis",NaCl,3-25,%,growth,positive
+6075,S18214,"DSM 21198, KCTC 22148",1,"Halomonas stevensii",NaCl,0-20,%,growth,positive
+6059,ZG16,"DSM 23550, CGMCC 1.6495, JCM 14608, LMG 23977, CIP 109673",1,"Halomonas subterranea",NaCl,0.0-15,%,growth,positive
+6039,"Esulfide1, NZp","DSM 15722, CIP 108041, ATCC BAA-803, CECT 5817",1,"Halomonas sulfidaeris",NaCl,0.5-24,%,growth,positive
+6045,"BH539, 29.101","DSM 16463, CIP 109003, KCTC 12284",1,"Halomonas taeanensis",NaCl,01-25,%,growth,positive
+6076,BH1,"DSM 22872, ATCC BAA-1257, CECT 7585, JCM 16411, LMG 25388",1,"Halomonas titanicae",NaCl,0.5-25,%,growth,positive
+6042,Al12,"DSM 15911, CECT 5797, CIP 108433",1,"Halomonas ventosae",NaCl,01-15,%,growth,positive
+6041,"1878c, Slthf2","DSM 15725, ATCC BAA-800, CECT 5814, CIP 108044",1,"Halomonas venusta",NaCl,0.5-22,%,growth,positive
+6077,SV325,"DSM 21020, LMG 24332",1,"Halomonas vilamensis",NaCl,01-25,%,growth,positive
+133533,,"CCTCC AB 208329, KCTC 22608, TRM 0175",1,"Halomonas xinjiangensis",NaCl,0-20,%,growth,positive
+6072,,"DSM 21076, CCTCC AB 208031, KCTC 22279, JSM 078169",1,"Halomonas zhanjiangensis",NaCl,01-20,%,growth,positive
+134028,B6,"CGMCC 1.12450, JCM 18472",1,"Halomonas zincidurans",NaCl,0.5-15,%,growth,positive
+5975,"1.15.5, CSW1.15.5","DSM 18729, CECT 7525, JCM 14355",1,"Halonotius pteroides",NaCl,16-36,%,growth,positive
+133906,,"CCTCC AB 2010456, JCM 17506, YIM 94188",1,"Halopelagius fulvigenes",NaCl,10-30,%,growth,positive
+133592,RO5-2,"CGMCC 1.7739, JCM 15773",1,"Halopelagius inordinatus",NaCl,15-28,%,growth,positive
+134022,BC12-B1,"CGMCC 1.12397, JCM 18758",1,"Halopelagius longus",NaCl,10.44-34.8,%,growth,positive
+133781,DC30,"IBRC 10041, KCTC 4046",1,"Halopenitus persicus",NaCl,10-25,%,growth,positive
+5876,RE-101,"DSM 17983, JCM 14081, CGMCC 1.8972",1,"Haloplanus natans",NaCl,15.08-24.94,%,growth,positive
+133591,RO5-8,"CGMCC 1.8712, JCM 16055",1,"Haloplanus vescus",NaCl,15.08-24.94,%,growth,positive
+5882,SARL4B,"DSM 18392, JCM 14471",1,"Halorhabdus tiamatea",NaCl,10-30,%,growth,positive
+158600,SAH-A6,"KCCM 43215, JCM 31519",1,"Halorubrum aethiopicum",NaCl,15-30,%,growth,positive
+5952,31-hong,"DSM 23496, CGMCC 1.2670, JCM 13560, KCTC 4073",1,"Halorubrum aidingense",NaCl,9.86-24.94,%,growth,positive
+5953,SF3-213,"DSM 19288, CECT 7256, JCM 14715",1,"Halorubrum californiense",NaCl,14.5-29,%,growth,positive
+5947,"5'1, 5.1","DSM 17463, CECT 7099",1,"Halorubrum ezzemoulense",NaCl,15-25,%,growth,positive
+23052,BG-1,"DSM 19804, KCTC 4068, CGMCC 1.7018, CECT 7322, JCM 14978",1,"Halorubrum kocurii",NaCl,14.5-19.72,%,growth,positive
+5951,9-3,"DSM 21995, CGMCC 1.5332, JCM 13559, KCTC 4069",1,"Halorubrum lipolyticum",NaCl,9.86-27.84,%,growth,positive
+5958,CGSA15,"DSM 23812, CECT 7303, CGMCC 1.6783, JCM 18237",1,"Halorubrum luteum",NaCl,14.5-30.16,%,growth,positive
+5852,,"DSM 15505, UNIQEM U233, HGD 1-3",1,"Halospina denitrificans",NaCl,11.8-29,%,growth,positive
+5970,194-10,"DSM 22427, CECT 7536, JCM 16110",1,"Halostagnicola kamekurae",NaCl,10-30,%,growth,positive
+5969,XH-48,"DSM 17691, CECT 7116, CGMCC 1.5338, JCM 13463",1,"Halostagnicola larsenii",NaCl,15-30,%,growth,positive
+5887,XH-65,"DSM 18196, CGMCC 1.6203, JCM 13891",1,"Haloterrigena salina",NaCl,14.5-29,%,growth,positive
+133710,EB27,"IBRC-M 10015, CGMCC 1.11001",1,"Halovenus aranensis",NaCl,14.5-29,%,growth,positive
+6007,,"DSM 15503, UNIQEM U232, HGD 3",1,"Halovibrio denitrificans",NaCl,11.8-29,%,growth,positive
+134166,EJ-46,"CGMCC 1.4248, CECT 7098, JCM 14624",1,"Halovivax asiaticus",NaCl,15-25,%,growth,positive
+133491,P38,"CCTCC AB 208227, LMG 24711, MCCC 1A01086",1,"Henriciella aquimarina",NaCl,02-12,%,growth,positive
+11868,AM1V30,"DSM 16655, CECT 5682",1,"Hoeflea alexandrii",NaCl,0-11.8,%,growth,positive
+8593,DQS3-9A1,"DSM 45089, CGMCC 4.3532, JCM 17490, NBRC 109087",1,"Hoyosella subflava",NaCl,01-12,%,growth,positive
+6231,F23,"DSM 16139",1,"Idiomarina fontislapidosi",NaCl,0.5-20,%,growth,positive
+6232,R22,"DSM 16140",1,"Idiomarina ramblicola",NaCl,0.5-15,%,growth,positive
+5746,K1,"DSM 24931, JCM 17677, MTCC 11055",1,"Imtechella halotolerans",NaCl,0-12,%,growth,positive
+166522,12N15,"MCCC 1H00325, KCTC 62582",1,"Jannaschia formosa",NaCl,1.0-12.0,%,growth,positive
+1511,YKJ-13,"DSM 18867, CIP 107405, JCM 10872, KCCM 80002, KCTC 13914, CCM 7134",1,"Jeotgalibacillus alimentarius",NaCl,19.0,%,growth,positive
+,,,,,NaCl,20.0,%,growth,positive
+1512,SF-57,"DSM 18983, CIP 108511, JCM 11810, KCCM 41644",1,"Jeotgalibacillus campisalis",NaCl,0.5-15,%,growth,positive
+1513,ASL-1,"DSM 23492, CCUG 56751, KCTC 13257, ASL -1",1,"Jeotgalibacillus salarius",NaCl,0-18,%,growth,positive
+14415,"MPA-33, MP 33","DSM 22420, CCM 7679, CCUG 57953, MPA 33, CIP 111750",1,"Jeotgalicoccus aerolatus",NaCl,0-14,%,growth,positive
+14416,"MK-7, MK7","DSM 22419, CCM 7682, CCUG 57956, CIP 111751",1,"Jeotgalicoccus coquinae",NaCl,0-14,%,growth,positive
+14414,NY-2,"DSM 23851, CCTCC AB 208288, JCM 15687",1,"Jeotgalicoccus huakuii",NaCl,0-23,%,growth,positive
+14413,,"DSM 19772, CCTCC AA 207028, KCTC 13189, JSM 076033",1,"Jeotgalicoccus marinus",NaCl,0.5-25.0,%,growth,positive
+5732,EN5,"DSM 19592, CGMCC 1.6973, KCTC 12518",1,"Joostella marina",NaCl,0-15,%,growth,positive
+397,SW-154,"DSM 16071, KCTC 12183, JCM 12318",1,"Kangiella aquimarina",NaCl,01-12,%,growth,positive
+133675,YCS-5,"KCTC 23420, CCUG 60526",1,"Kangiella geojedonensis",NaCl,0.5-16,%,growth,positive
+133576,,"NRIC 0764, JCM 16211, KMM 3899",1,"Kangiella japonica",NaCl,0.5-13,%,growth,positive
+396,SW-125,"DSM 16069, KCTC 12182, JCM 12317",1,"Kangiella koreensis",NaCl,01-12,%,growth,positive
+398,A79,"DSM 23219, ATCC BAA-2076",1,"Kangiella spongicola",NaCl,2.0-15,%,growth,positive
+133783,KT1,"BCRC 80330, JCM 17727",1,"Kangiella taiwanensis",NaCl,0.5-12,%,growth,positive
+159437,,"DSM 27811, SCSIO 13007, NBRC 109942",1,"Kocuria coralli",NaCl,0-15.0,%,growth,positive
+7657,,"DSM 16420, KCTC 9943, KMM 3905, CCUG 51442, NBRC 110801, JCM 13363",1,"Kocuria marina",NaCl,0-15,%,growth,positive
+7663,HO-9042,"DSM 22143, CCTCC AB 206107, KCTC 19307, NBRC 107627, JCM 15622",1,"Kocuria turfanensis",NaCl,0-15,%,growth,positive
+133810,,"KCCM 42940, JCM 16665, MEBiC 06554",1,"Kordiimonas aquimaris",NaCl,0-13,%,growth,positive
+6084,A10,"DSM 21353, CCM 7415, CECT 7220, JCM 18992, JCM 15469",1,"Kushneria aurantia",NaCl,5-17.5,%,growth,positive
+6083,Mw2a,"DSM 23439, CECT 7193, CIP 109711, JCM 18993, CCM 7396",1,"Kushneria avicenniae",NaCl,0-25,%,growth,positive
+132885,CG2.1,"DSM 14324, CECT 5902, CIP 109528, LMG 23625, JCM 19369",1,"Kushneria indalinina",NaCl,3-25,%,growth,positive
+6085,Z35,"DSM 23229, CCTCC AB 209027, NRRL B-59197",1,"Kushneria sinocarnis",NaCl,01-20,%,growth,positive
+134192,,"CECT 7118, CCUG 51940, MED 217",1,"Leeuwenhoekiella blandensis",NaCl,0-17,%,growth,positive
+5603,,"DSM 19859, KCTC 22020, KMM 6264, LMG 24856",1,"Leeuwenhoekiella palythoae",NaCl,0-12,%,growth,positive
+134103,IS40-3,"DSM 16577, JCM 12147, PCU 229, TISTR 1535, CIP 108664, CGMCC 1.6153",1,"Lentibacillus juripiscarius",NaCl,03-30,%,growth,positive
+1363,PN7-6,"DSM 19124, JCM 12580, PCU 259, TISTR 1551, CIP 109544",1,"Lentibacillus kapialis",NaCl,5.0-30.0,%,growth,positive
+1368,Amb31,"DSM 22530, CCM 7683, CECT 7524, LMG 25304",1,"Lentibacillus persicus",NaCl,3.0-25.0,%,growth,positive
+1359,SF-20,"DSM 16425, CIP 107807, JCM 11462, KCCM 41560, CGMCC 1.6154, CGMCC 1.3447, ATCC BAA-719",1,"Lentibacillus salicampi",NaCl,23.0,%,growth,positive
+133917,,"KCTC 23780, NBRC 108776, IMCC 11369",1,"Lentisphaera marina",NaCl,01-15,%,growth,positive
+13675,UST950701-009P,"DSM 17492, JCM 12479, NRRL B-41039, CIP 108639",1,"Limimaricola hongkongensis",NaCl,02-14,%,growth,positive
+13678,JJM85,"DSM 21424, KCTC 22372",1,"Limimaricola pyoseonensis",NaCl,01-12,%,growth,positive
+24534,Ia16,"DSM 25584, IBRC-M 10018",1,"Limimonas halophila",NaCl,14.5-30.16,%,growth,positive
+158422,"88L, ILCC801","DSM 29886, KCTC 33909, MCC 3285, LCC 801",1,"Listeria goaensis",NaCl,0-12.5,%,growth,positive
+133877,BB-MW24,"KCTC 32139, CCUG 62953",1,"Litorisediminicola beolgyonensis",NaCl,0.5-14,%,growth,positive
+133084,"KM 45013","DSM 101690, CCOS 969, CCUG 68920, CIP 111363",1,"Macrococcus canis",NaCl,12,%,growth,positive
+2451,JA100,"DSM 15907, ATCC BAA-741, JCM 12653",1,"Marichromatium indicum",NaCl,0.05-13,%,growth,positive
+133923,"P-1 km-3","KACC 16526, CGMCC 1.11031",1,"Marinicauda pacifica",NaCl,0.5-12,%,growth,positive
+2278,LT20,"DSM 16108, CIP 108666, JCM 12337",1,"Marinilactibacillus piezotolerans",NaCl,0-11.91,%,growth,positive
+456,"M18, 27.101","DSM 16975, KCTC 12357, CIP 109192",1,"Marinimicrobium agarilyticum",NaCl,0-13,%,growth,positive
+455,M9,"DSM 16974, KCTC 12356, CIP 109193",1,"Marinimicrobium koreense",NaCl,0-15,%,growth,positive
+133497,ISL-43,"KCTC 22484, CCUG 56757",1,"Marinimicrobium locisalis",NaCl,01-18,%,growth,positive
+482,DG893,"DSM 16394, CIP 109780, NCIMB 14009",1,"Marinobacter algicola",NaCl,01-12,%,growth,positive
+133761,ZS2-30,"CGMCC 1.10835, KCTC 23684",1,"Marinobacter antarcticus",NaCl,0-25,%,growth,positive
+480,114-50-11,"DSM 15401, KMM 3840",1,"Marinobacter bryozoorum",NaCl,1-18,%,growth,positive
+483,SW-156,"DSM 16072, KCTC 12184, JCM 12324, CIP 108614",1,"Marinobacter daepoensis",NaCl,18,%,growth,positive
+481,SW145,"DSM 16070, KCTC 12185, CGMCC 1.8487, JCM 12323, CIP 108615",1,"Marinobacter flavimaris",NaCl,20,%,growth,positive
+490,En6,"DSM 19471, KCTC 12515",1,"Marinobacter goseongensis",NaCl,01-25,%,growth,positive
+488,SLO14B-61A,"DSM 18066, CGMCC 1.6294, CIP 109534, LMG 23509",1,"Marinobacter gudaonensis",NaCl,0-15,%,growth,positive
+134296,M3B,"LMG 24048, CECT 7243",1,"Marinobacter guineae",NaCl,01-15,%,growth,positive
+133482,FP2.5,"CECT 7297, LMG 24237",1,"Marinobacter lacisalsi",NaCl,03-15,%,growth,positive
+478,SM19,"DSM 15157, CCM 7048, CIP 107627, NCIMB 13907",1,"Marinobacter lipolyticus",NaCl,1-15,%,growth,positive
+486,CK47,"DSM 16561, JCM 12521, MTCC 6519, LMG 23847, CIP 108870, CGMCC 1.6490",1,"Marinobacter maritimus",NaCl,01-13,%,growth,positive
+134311,HS225,"CGMCC 1.6775, JCM 14804",1,"Marinobacter pelagius",NaCl,0.5-15,%,growth,positive
+134282,ISL-40,"KCTC 129725, CCUG 54357, KCTC 12972, CIP 109719",1,"Marinobacter salicampi",NaCl,0-16,%,growth,positive
+489,SD-14B,"DSM 18347, CIP 109893, LMG 23697",1,"Marinobacter salsuginis",NaCl,01-20,%,growth,positive
+491,NKSG1,"DSM 21262",1,"Marinobacter santoriniensis",NaCl,<16,%,growth,positive
+479,"R 65","DSM 15400, KMM 3657",1,"Marinobacter sediminum",NaCl,0.5-18.0,%,growth,positive
+134254,SS011B1-4T,"LMG 23928, CGMCC 1.6489",1,"Marinobacter segnicrescens",NaCl,01-15,%,growth,positive
+133506,NTU-104,"BCRC 17809, CGMCC 1.7011, JCM 15751",1,"Marinobacter szutsaonensis",NaCl,0-20,%,growth,positive
+460,"mano11, 30.101","DSM 17586, KCTC 12240",1,"Marinobacterium halophilum",NaCl,3-12,%,growth,positive
+1370,,"DSM 16375, CIP 108945, KCTC 19045, YIM 70157, NBRC 106070",1,"Marinococcus halotolerans",NaCl,0.0-25.0,%,growth,positive
+134354,328,"CGMCC 1.6498, JCM 14976",1,"Marinomonas arctica",NaCl,0-12,%,growth,positive
+133771,HDW-15,"KCTC 23661, CCUG 61321",1,"Marinomonas hwangdonensis",NaCl,0-13,%,growth,positive
+11272,CK13,"DSM 16579, JCM 12522, MTCC 6645, CIP 109165, CGMCC 1.6484",1,"Marinomonas polaris",NaCl,0-11,%,growth,positive
+11277,v1c_Sn-red,"DSM 18438, LMG 24610, VKM 2416, VKM B-2416",1,"Marinospirillum celere",NaCl,0.5-12,%,growth,positive
+133443,B142,"CCTCC AB 208225, LMG 24627, MCCC 1A01235",1,"Marispirillum indicum",NaCl,0.5-12,%,growth,positive
+134220,,"NRIC 0684, JCM 14121, KMM 3046, CIP 109555",1,"Marixanthomonas ophiurae",NaCl,1.0-12,%,growth,positive
+16788,"EX, NariEX","DSM 45474, CCUG 59620",1,"Melghirimyces algeriensis",NaCl,0-21,%,growth,positive
+23327,,"DSM 45787, CCTCC AA 2012007, NBRC 109068, SCSIO 11153",1,"Melghirimyces profundicolus",NaCl,0-12,%,growth,positive
+24645,"11A, Nari11A","DSM 45514, CCUG 60050",1,"Melghirimyces thermohalophilus",NaCl,05-20,%,growth,positive
+1250,YKJ-10,"DSM 18226, CIP 107104, JCM 10885, KCCM 41040, KCTC 3839, CGMCC 1.3651, CCM 7133, BCRC 20126",1,"Mesobacillus jeotgali",NaCl,13,%,growth,positive
+5616,"M-2Alg 33-2","DSM 15361, CCUG 47092, KCTC 12089, KMM 3909, CIP 108200",1,"Mesonia algae",NaCl,1-15,%,growth,positive
+5617,,"DSM 19841, KCTC 12708, KMM 6059, LMG 23670",1,"Mesonia mobilis",NaCl,1-12,%,growth,positive
+133729,T-y2,"KCTC 23500, CCUG 60802",1,"Mesonia ostreae",NaCl,0-12,%,growth,positive
+5618,MDSW-25,"DSM 21425, KCTC 22373",1,"Mesonia phycicola",NaCl,01-12,%,growth,positive
+23710,E33,"DSM 25387, IBRC-M 10095",1,"Metabacillus halosaccharovorans",NaCl,0.5-25,%,growth,positive
+1223,JG-30,"DSM 16189, KCTC 3880, CIP 108730, BCRC 80033",0,"Metabacillus indicus",NaCl,0-12,%,growth,positive
+1228,SW-211,"DSM 16303, KCTC 3898, CIP 108971",1,"Metabacillus litoralis",NaCl,01-11,%,growth,positive
+24327,ISL-41,"DSM 27642, CCUG 56756, KCTC 13261",1,"Metaplanococcus flavidus",NaCl,0-14,%,growth,positive
+17901,,"DSM 15733, NCCB 100208, UNIQEM U237, HMT 1",1,"Methylohalomonas lacus",NaCl,2.9-23.2,%,growth,positive
+17902,,"DSM 15732, NCCB 100209, UNIQEM U238, AMT 1",1,"Methylonatrum kenyense",NaCl,1.74-23.2,%,growth,positive
+7423,,"DSM 15855, CIP 108071, KCTC 19017, YIM 70130, JCM 13013, NRRL B-24569",1,"Microbacterium halotolerans",NaCl,0-15,%,growth,positive
+134326,,"CCTCC AB 206094, KCTC 12848, YIM 91118",1,"Microbulbifer halophilus",NaCl,01-20,%,growth,positive
+7760,,"DSM 21948, CCTCC AA 208060, JCM 16547, YIM 65004, CCUG 59864",1,"Micrococcus luteus",NaCl,0-15,%,growth,positive
+134260,"LIT2, LIT 2","CCUG 52917, CIP 109206",1,"Modicisalibacter tunisiensis",NaCl,01-25,%,growth,positive
+12588,"XLG910.2, XLG9A10.2","DSM 15700, CGMCC 1.3458, NBRC 106321, JCM 14112, CGMCC1.3458, HKI 0336, STH00336",1,"Myceligenerans xiligouense",NaCl,2.0-17.5,%,growth,positive
+1570,HN30,"DSM 21771, JCM 15649",1,"Natribacillus halophilus",NaCl,7-23,%,growth,positive
+134340,HIS40-3,"BCC 24370, JCM 14663, PCU 303",1,"Natrinema gari",NaCl,9.86-19.72,%,growth,positive
+24085,KCY07-B2,"DSM 26231, CGMCC 1.12284, JCM 18547",1,"Natrinema salifodinae",NaCl,11.02-31.32,%,growth,positive
+133573,YSM-123,"JCM 16328, CECT 7565",1,"Natronoarchaeum mannanilyticum",NaCl,11-27,%,growth,positive
+131258,294-194-5,"DSM 27208, CECT 7630, JCM 16593",1,"Natronoarchaeum philippinense",NaCl,14-30,%,growth,positive
+24083,B23,"DSM 24767, CECT 8068, JCM 17655",1,"Natronobacterium texcoconense",NaCl,9.9-24.9,%,growth,positive
+24068,CG-1,"DSM 25473, CECT 7984, IBRC-M 10656, JCM 17958",1,"Natronococcus roseus",NaCl,15-30,%,growth,positive
+134191,7-3,"CGMCC 1.4299, JCM 13488",1,"Natronorubrum aibiense",NaCl,11.6-25,%,growth,positive
+133563,CG-6,"CECT 7487, CGMCC 1.8981, JCM 15982",1,"Natronorubrum sediminis",NaCl,14.5-29,%,growth,positive
+134219,AD2,"CGMCC 1.6307, JCM 14089",1,"Natronorubrum sulfidifaciens",NaCl,12-28,%,growth,positive
+158718,S27-2,"KCTC 52335, MCCC 1A02149",1,"Neptunicella marina",NaCl,0-12,%,growth,positive
+7768,20,"DSM 17733, CCUG 48939, CIP 109276, JCM 14309",1,"Nesterenkonia aethiopica",NaCl,03-12,%,growth,positive
+140586,10C,"LMG 29100, KCTC 39636, CGMCC 1.15388",1,"Nesterenkonia cremea",NaCl,2-11,%,growth,positive
+7772,,"DSM 16378, JCM 19556, KCTC 19048, YIM 70179, JCM 16019",1,"Nesterenkonia halophila",NaCl,0.5-30,%,growth,positive
+7764,,"DSM 15474, CCTCC AA 001022, YIM 70084, KCTC 19014, JCM 13018",1,"Nesterenkonia halotolerans",NaCl,0-25,%,growth,positive
+7766,,"DSM 15666, CCTCC AA 203010, CIP 108679, KCTC 19013, YIM 70081, JCM 13019, JCM 19019, CIP 107970",1,"Nesterenkonia lutea",NaCl,0-20,%,growth,positive
+164194,M8,"MCC 3367, CGMCC 1.16706, JCM 32100",1,"Nesterenkonia natronophila",NaCl,1-15,%,growth,positive
+7767,,"DSM 15664, CCTCC AA 203007, CIP 108680, KCTC 19011, YIM 70009, JCM 13020",1,"Nesterenkonia sandarakina",NaCl,01-15,%,growth,positive
+7765,,"DSM 15475, CCTCC AA 001025, YIM 70097, KCTC 19016, JCM 13021",1,"Nesterenkonia xinjiangensis",NaCl,0-25,%,growth,positive
+17693,ANL-iso2,"DSM 45188, NBRC 105792, NCCB 100119, UNIQEM U239",1,"Nitriliruptor alkaliphilus",NaCl,0.38-11.6,%,growth,positive
+24722,LW7,"DSM 46695, CCUG 57665, JCM 15946, NCCB 100279",1,"Nitritalea halalkaliphila",NaCl,01-22,%,growth,positive
+157948,NF5,"DSM 106890, JCM 32270, NCIMB 15114",1,"Nitrosopumilus adriaticus",NaCl,10-55,%,growth,positive
+10825,,"DSM 45353, ACM 5287, JCM 18298, CAP 290",1,"Nocardia callitridis",NaCl,0-15,%,growth,positive
+11231,S186,"DSM 45083, CGMCC 4.2057, JCM 16007",1,"Nocardiopsis arabica",NaCl,0-15,%,growth,positive
+11222,,"DSM 44844, CCTCC AA 2040015, CIP 109297, KCTC 19008, NBRC 104398, YIM 90109, JCM 15311",1,"Nocardiopsis chromatogenes",NaCl,0-18,%,growth,positive
+24258,GW9-2,"DSM 45699, CGMCC 4.7023, NRRL B-24873, JCM 30781",1,"Nocardiopsis fildesensis",NaCl,0-12,%,growth,positive
+11218,,"DSM 44841, CCTCC AA 2040012, CIP 109294, KCTC 19006, NBRC 104397, YIM 90087, JCM 15312",1,"Nocardiopsis gilva",NaCl,0-18,%,growth,positive
+11220,,"DSM 44845, CCTCC AA 2040016, CIP 109298, KCTC 19009, NBRC 104399, YIM 90130, JCM 15310",0,"Nocardiopsis halophila",NaCl,0-18,%,growth,positive
+11236,,"DSM 45168, KCTC 19473, JSM 073097, JCM 16954",1,"Nocardiopsis kunsanensis",NaCl,01-15,%,growth,positive
+11239,"YU 1183-22","DSM 45662, KCTC 19666, NBRC 102170",1,"Nocardiopsis nikkonensis",NaCl,0-20,%,growth,positive
+11221,,"DSM 44843, CCTCC AA 2040014, CIP 109295, KCTC 19049, YIM 90096, JCM 15313",1,"Nocardiopsis rhodophaea",NaCl,0-18,%,growth,positive
+11219,,"DSM 44842, CCTCC AA 2040013, CIP 109296, KCTC 19007, YIM 90094, JCM 15314",1,"Nocardiopsis rosea",NaCl,0-18,%,growth,positive
+11217,,"DSM 44839, CCTCC AA 204009, KCTC 19003, YIM 90010, CIP 108478, JCM 13364",1,"Nocardiopsis salina",NaCl,03-20,%,growth,positive
+11238,HM6,"DSM 45277, CCUG 57624, UTMC 00102",1,"Nocardiopsis sinuspersici",NaCl,0-15,%,growth,positive
+4160,E-2,"DSM 18311, JCM 14040",1,"Oceanidesulfovibrio marinus",NaCl,0.5-11,%,growth,positive
+1375,"T3944 D, T3944D","DSM 18262, CIP 109536, KCTC 13626, LMG 23627",1,"Oceanobacillus chironomi",NaCl,0.0-11.0,%,growth,positive
+23736,CHL-21,"DSM 27649, CCUG 56608, KCTC 13253, CIP 110275",1,"Oceanobacillus locisalsi",NaCl,0-25,%,growth,positive
+133964,SA9,"DSM 107338, JCM 17252, NCIMB 14684, BCRC 80661",1,"Oceanobacillus polygoni",NaCl,03-12,%,growth,positive
+18136,OCT74,"DSM 24906, JCM 15580, LMG 24865",1,"Oceanotoga teriensis",NaCl,0-12,%,growth,positive
+133980,,"KACC 16840, JCM 18423, KBL 009, CIP 110818",1,"Paenalcaligenes hermetiae",NaCl,0-15,%,growth,positive
+24282,"CUA 9038","DSM 28440, CCUG 59129, KCTC 13717, CAU 9038",1,"Paenibacillus chungangensis",NaCl,0-15,%,growth,positive
+24283,,"DSM 27603, CCUG 59189, KCTC 13718, CAU 9324, CIP 110606",1,"Paenibacillus puldeungensis",NaCl,0-15,%,growth,positive
+13826,B33,"DSM 26347, CECT 7066, LMG 22959",1,"Palleronia marisminoris",NaCl,0.5-15,%,growth,positive
+23234,B5-6,"DSM 26893, JCM 14009, KCCM 42336, CIP 109553, CECT 7801",1,"Palleronia pelagia",NaCl,02-15,%,growth,positive
+132033,SMBg3,"DSM 102817, CCUG 68698",1,"Paludifilum halophilum",NaCl,5.0-20.0,%,growth,positive
+133625,22-May,"KCTC 22803, CCUG 58401",1,"Paracoccus fistulariae",NaCl,0-14,%,growth,positive
+13729,SW-3,"DSM 22220, BCRC 17967, LMG 25205",1,"Paracoccus isoporae",NaCl,0-12,%,growth,positive
+13728,,"DSM 18447, CCTCC AB 206074, KCTC 22163, YIM 90738",1,"Paracoccus saliphilus",NaCl,1.0-15,%,growth,positive
+132152,SH25,"DSM 102850, CCTCC AB 2010355, LMG 26158, MCCC 1A06534",1,"Parvularcula dongshanensis",NaCl,0-12,%,growth,positive
+17048,,"DSM 14811, CIP 107371, MET met12, MET 12",1,"Petrotoga mexicana",NaCl,0-20,%,growth,positive
+1544,RBU1-1,"DSM 21622, JCM 13188, PCU 270, TISTR 1571, CIP 109653",1,"Piscibacillus salipiscarius",NaCl,2.0-30,%,growth,positive
+11961,PgEx11,"DSM 17517, MTCC 7251",1,"Planococcus columbae",NaCl,0-14,%,growth,positive
+11974,0423,"DSM 24857, CGMCC 1.6846, JCM 15088",1,"Planococcus glaciei",NaCl,0-11,%,growth,positive
+11967,Or1,"DSM 24743, JCM 17719",1,"Planococcus halocryophilus",NaCl,0-19,%,growth,positive
+11960,ISL-16,"DSM 23820, CCUG 57753, KCTC 13584",1,"Planococcus salinarum",NaCl,0-13,%,growth,positive
+158688,LCB217,"CGMCC 1.15685, KCTC 33861",1,"Planococcus salinus",NaCl,3-15,%,growth,positive
+13846,CL-GR66,"DSM 18986, KCCM 90028",1,"Ponticoccus litoralis",NaCl,01-15,%,growth,positive
+13320,,"DSM 45266, CCTCC AA 208053, YIM 90636, JCM 33234",1,"Prauserella aidingensis",NaCl,05-15,%,growth,positive
+13318,,"DSM 45264, CCTCC AA 208051, YIM 90625, JCM 33232",1,"Prauserella salsuginis",NaCl,05-15,%,growth,positive
+13321,,"DSM 45267, CCTCC AA 208054, YIM 90694, JCM 33235",1,"Prauserella salsuginis",NaCl,05-20,%,growth,positive
+13319,,"DSM 45265, CCTCC AA 208052, YIM 90630, JCM 33233",0,"Prauserella salsuginis",NaCl,05-15,%,growth,positive
+1226,SW-72,"DSM 16206, JCM 11807, KCCM 41641, LMG 24749, CIP 108441",1,"Pseudalkalibacillus hwajinpoensis",NaCl,0.1-19,%,growth,positive
+1229,JMM-4,"DSM 16346, CIP 108766, JCM 12340",1,"Pseudalkalibacillus hwajinpoensis",NaCl,1.2-30,%,growth,positive
+133757,SW15,"LMG 25374, BCRC 80083",1,"Pseudidiomarina aquimaris",NaCl,0.5-15,%,growth,positive
+133427,PIM1,"BCRC 17749, JCM 15083",1,"Pseudidiomarina marina",NaCl,0.5-15,%,growth,positive
+6236,ISL-52,"DSM 21900, CCUG 54359, KCTC 12971",1,"Pseudidiomarina salinarum",NaCl,0.5-14,%,growth,positive
+6237,c121,"DSM 21906, CICC 10319, LMG 24046",1,"Pseudidiomarina sediminum",NaCl,0.5-15,%,growth,positive
+133426,PIN1,"BCRC 17750, JCM 15084",1,"Pseudidiomarina tainanensis",NaCl,0.5-15,%,growth,positive
+133466,908087,"CGMCC 1.7285, JCM 15534",1,"Pseudidiomarina tainanensis",NaCl,0.5-15,%,growth,positive
+6235,PIT1,"DSM 19709, BCRC 17465, JCM 13360",1,"Pseudidiomarina taiwanensis",NaCl,0.5-11,%,growth,positive
+12702,,"DSM 22356, CGMCC 1.8499, JCM 15903, LMEB 39",1,"Pseudoalteromonas lipolytica",NaCl,0.5-15,%,growth,positive
+7480,,"DSM 23821, CCUG 58142, KCTC 22691, CAU 59",1,"Pseudoclavibacter chungangensis",NaCl,0-15,%,growth,positive
+13832,Y-2,"DSM 18339, CGMCC 1.7081, LMG 24574, MCCC 1A00107",1,"Pseudodonghicola xiamenensis",NaCl,0-12,%,growth,positive
+13405,,"DSM 45352, ACM 5286, JCM 18302, EUM 221, EUM 211 (erroneously)",1,"Pseudonocardia adelaidensis",NaCl,10-15,%,growth,positive
+13382,,"DSM 45322, CCTCC M2011255, SCSIO 01299",1,"Pseudonocardia antitumoralis",NaCl,0-15,%,growth,positive
+133680,HDW-19,"KCTC 23043, CCUG 58879",1,"Pseudorhodobacter aquimaris",NaCl,2-12,%,growth,positive
+13683,"LA33B, BAA-994","DSM 16456, ATCC BAA-994, CIP 108449",1,"Pseudovibrio exalbescens",NaCl,0.5-17.5,%,growth,positive
+8189,JG100,"DSM 16065, KCTC 12186, JCM 12315, CIP 110989",1,"Psychrobacter alimentarius",NaCl,0.0-12,%,growth,positive
+8196,SW-210,"DSM 16329, KCTC 12254, CIP 108795",1,"Psychrobacter aquimaris",NaCl,0-12,%,growth,positive
+8207,"SW-238, JG-238","DSM 23510, JCM 12601, KCTC 12313, CIP 109014",1,"Psychrobacter celer",NaCl,0-16,%,growth,positive
+133480,KC40,"KMM 3954, NRIC 0746, JCM 15525, CIP 110075",1,"Psychrobacter fulvigenes",NaCl,0-12,%,growth,positive
+8201,SW-242,"DSM 16330, KCTC 12255, CIP 108796",1,"Psychrobacter namhaensis",NaCl,0-13,%,growth,positive
+133525,T-3-2,"JCM 15603, NCIMB 14510, CIP 110995",1,"Psychrobacter piscatorii",NaCl,0-12,%,growth,positive
+5630,"WS 4520, G 5209","DSM 23581, CCUG 59705, LMG 25857, WCC 4520",1,"Psychroflexus halocasei",NaCl,2.5-16,%,growth,positive
+141091,X15M-8,"CGMCC 1.12931, JCM 30616",1,"Psychroflexus planctonicus",NaCl,0.5-14.0,%,growth,positive
+141092,X15M-6,"CGMCC 1.12925, JCM 30615",1,"Psychroflexus salis",NaCl,0.5-14.0,%,growth,positive
+5629,"LA1, LA1T","DSM 15496, ATCC BAA-734, CIP 108448",1,"Psychroflexus tropicus",NaCl,01-20,%,growth,positive
+13522,174,"DSM 17665, CCM 7498",1,"Psychromonas boydii",NaCl,02-18,%,growth,positive
+13519,37,"DSM 17664, CCUG 51855, CIP 108865",1,"Psychromonas ingrahamii",NaCl,01-20,%,growth,positive
+133122,JZ3C29,"MCCC 1H00131, KCTC 52046, JCM 31413",1,"Rhodohalobacter halophilus",NaCl,2.0-16.0,%,growth,positive
+134177,UST030701-097,"DSM 113472, NRRL B-41220, JCM 13334, CIP 109252",1,"Roseivirga halotolerans",NaCl,0-12,%,growth,positive
+131264,DY53,"DSM 100771, CGMCC 1.12402, JCM 18885",1,"Roseivirga pacifica",NaCl,0.5-15,%,growth,positive
+134178,,"DSM 109152, NRRL B-41219, JCM 13337, CIP 109327",1,"Roseivirga spongicola",NaCl,0-16,%,growth,positive
+13759,sw-2,"DSM 22223, BCRC 17966, LMG 25204",1,"Roseivivax isoporae",NaCl,0-15,%,growth,positive
+130619,S5-5,"DSM 29430, CCUG 57755, KCTC 22708",1,"Roseivivax lentus",NaCl,02-13,%,growth,positive
+13761,,"DSM 21977, ACCC 10710, KCTC 23444, YIM D21, YIM D21(T)",1,"Roseivivax sediminis",NaCl,1-15,%,growth,positive
+141127,R12B,"MCCC 1A09786, KCTC 42506",1,"Roseovarius atlanticus",NaCl,0.5-15,%,growth,positive
+130623,HJ50,"DSM 29507, KCTC 22224, LMG 24468",1,"Roseovarius halotolerans",NaCl,0.5-20,%,growth,positive
+130622,81-2,"DSM 29589, CGMCC 1.7083, LMG 24575, MCCC 1A00293",1,"Roseovarius pacificus",NaCl,01-15,%,growth,positive
+167665,HN-E21,"MCCC 1K03333, LMG 30456",1,"Roseovarius spongiae",NaCl,0-14,%,growth,positive
+1224,TF-11,"DSM 16204, JCM 11544, KCCM 41588, CIP 108135",1,"Rossellomorea marisflavi",NaCl,0-16,%,growth,positive
+1258,15-1,"DSM 18898, CIP 108672, HSCC 1663, JCM 11124, NRIC 0531, NRRL B-23890, NBRC 101237, LMG 24742, BCRC 80102",1,"Rossellomorea vietnamensis",NaCl,0-15,%,growth,positive
+13465,,"DSM 45019, CIP 109355, SPE 10-1, JCM 18116",1,"Saccharopolyspora cebuensis",NaCl,2.5-12.5,%,growth,positive
+13473,,"DSM 45582, CCTCC AA 207006, KCTC 19243, YIM 60513, BCRC 16909, JCM 30582",1,"Saccharopolyspora gloriosae",NaCl,0-11,%,growth,positive
+13460,,"DSM 45007, KCTC 19162, YIM 90500, JCM 16221",1,"Saccharopolyspora halophila",NaCl,10-15,%,growth,positive
+13466,,"DSM 45088, KCTC 19235, YIM 91168, CCTCC AB 206032",1,"Saccharopolyspora qijiaojingensis",NaCl,06-22,%,growth,positive
+13472,,"DSM 45269, CCTCC AA 208062, YIM 65359, JCM 32123",1,"Saccharopolyspora tripterygii",NaCl,0-12,%,growth,positive
+24542,YIM-Y25,"DSM 19800, KCTC 22169, CCTCC AA 207033, UCCCB26",1,"Saccharospirillum salsuginis",NaCl,01-15,%,growth,positive
+5643,,"DSM 23515, KCTC 12560, KMM 7019, LMG 23205",1,"Salegentibacter agarivorans",NaCl,01-18,%,growth,positive
+5644,ISL-6,"DSM 23401, CCUG 54355, KCTC 12974",1,"Salegentibacter salarius",NaCl,02-15,%,growth,positive
+5645,ISL-4,"DSM 23400, CCUG 54354, KCTC 12975",1,"Salegentibacter salinarum",NaCl,02-17,%,growth,positive
+1284,17-5,"DSM 18341, CGMCC 1.3227",1,"Salibacterium aidingense",NaCl,08-33,%,growth,positive
+1298,,"DSM 21373, LMG 24571, MSS 4",1,"Salibacterium halochares",NaCl,5.8-23.2,%,growth,positive
+1276,CM1,"DSM 21621, CGMCC 1.6134, JCM 14087, CIP 109642",1,"Salibacterium qingdaonense",NaCl,2.5-20,%,growth,positive
+1246,"BH 169","DSM 16461, DSM 28800, CIP 109218, KCTC 3912",1,"Salibacterium salarium",NaCl,03-20,%,growth,positive
+134190,7Sm5,"CECT 7107, CIP 108835",1,"Salicola marasensis",NaCl,10-30,%,growth,positive
+1551,ISL-25,"DSM 23127, CCUG 56755, KCTC 13260",1,"Salimicrobium flavidum",NaCl,01-26,%,growth,positive
+134252,BY-5,"KCTC 3989, CIP 108918",1,"Salimicrobium luteum",NaCl,02-27,%,growth,positive
+11266,CXB832,"DSM 45442, LMG 25567, JCM 17137",1,"Salinactinospora qingdaonensis",NaCl,1-23,%,growth,positive
+134051,J4,"CGMCC 1.12331, JCM 18732",1,"Salinibacillus xinjiangensis",NaCl,1-21,%,growth,positive
+7489,0543,"DSM 22272, CGMCC 1.5381, JCM 13926",1,"Salinibacterium xinjiangense",NaCl,0-14,%,growth,positive
+14437,YIM-Y21,"DSM 19776, CCTCC AA 207024, KCTC 13192",1,"Salinicoccus albus",NaCl,01-30,%,growth,positive
+14438,Crm,"DSM 23852, JCM 15796, KCTC 13301",1,"Salinicoccus carnicancri",NaCl,0-20,%,growth,positive
+14435,W24,"DSM 19336, CGMCC 1.6501",1,"Salinicoccus halodurans",NaCl,0-24,%,growth,positive
+14434,QW6,"DSM 18903, CCM 7448, JCM 19027, CCUG 56052",1,"Salinicoccus iranensis",NaCl,01-25,%,growth,positive
+14430,S2R53-5,"DSM 22324, KCTC 13030, LMG 23640, JCM 16981",1,"Salinicoccus jeotgali",NaCl,0.5-15,%,growth,positive
+14433,,"DSM 17847, CGMCC 1.6302, YIM Y15",1,"Salinicoccus kunmingensis",NaCl,0.5-25.0,%,growth,positive
+14431,,"DSM 17002, CGMCC 1.6511, JCM 19028, KCTC 3941, YIM 70202, CIP 109745",1,"Salinicoccus luteus",NaCl,01-25,%,growth,positive
+23290,ZXM223,"DSM 27102, CGMCC 1.8895, LMG 24855",1,"Salinicoccus qingdaonensis",NaCl,0-25,%,growth,positive
+14432,PN1-2,"DSM 21576, JCM 12822, PCU 242, TISTR 1562, CIP 109726",1,"Salinicoccus siamensis",NaCl,1.4-25,%,growth,positive
+132891,CG4.1,"DSM 14325, CECT 5903, LMG 23626, UCCCB105, CG 4.1, CIP 109715",1,"Salinicola halophilus",NaCl,03-25,%,growth,positive
+6080,M27,"DSM 18044, CIP 109895, KCTC 12664, UCCCB106",1,"Salinicola salarius",NaCl,0-25,%,growth,positive
+141050,Miq-12,"IBRCM 11033, LMG 28390",1,"Salinifilum proteinilyticum",NaCl,12-25,%,growth,positive
+133600,,"KCTC 12719, LMG 25395, KMM 6270, KCTC 23286",1,"Salinimicrobium marinum",NaCl,0.5-15,%,growth,positive
+132265,,"DSM 103380, CCTCC AA 2013002, KACC 17683, NRRL B-24926, TRM 49201",0,"Salininema proteolyticum",NaCl,3-15,%,growth,positive
+167381,HMF8227,"KCTC 62462, NBRC 113230",1,"Saliniradius amylolyticus",NaCl,0.5-12,%,growth,positive
+17787,CL-ES53,"DSM 19549, KCCM 90064",1,"Salinisphaera dokdonensis",NaCl,04-21,%,growth,positive
+17788,,"DSM 21483, JCM 15514, EPR 70",1,"Salinisphaera hydrothermalis",NaCl,01-25,%,growth,positive
+133949,YTM-1,"JCM 18087, CECT 8012",1,"Salinisphaera japonica",NaCl,01-30,%,growth,positive
+17789,,"DSM 24264, CCTCC AB 2011132, JCM 17431, YIM 95161",1,"Salinisphaera orenii",NaCl,6-29,%,growth,positive
+133667,MK-B5,"KCTC 23198, JCM 17073",1,"Salinisphaera orenii",NaCl,5-25,%,growth,positive
+133715,"CB 7","IBRC-M 10036, CGMCC 1.11003",1,"Salinivenus iranica",NaCl,11.6-29,%,growth,positive
+133716,DGO,"IBRC-M 10423, CGMCC 1.11002",1,"Salinivenus lutea",NaCl,11.6-29,%,growth,positive
+17245,AF-2004,"DSM 19052, CIP 109598",1,"Salinivibrio proteolyticus",NaCl,01-17,%,growth,positive
+17246,ND1-1,"DSM 26187, JCM 14472, PCU 301, TISTR 1810",1,"Salinivibrio siamensis",NaCl,01-22,%,growth,positive
+23230,,"DSM 26914, JCM 13377, KCTC 12554, HTCC 2601, CIP 109257",1,"Salipiger bermudensis",NaCl,0.25-15,%,growth,positive
+13660,CK-I3-6,"DSM 26424, CCTCC AB 209064, LMG 25230, MCCC 1A03060",1,"Salipiger marinus",NaCl,01-12,%,growth,positive
+1546,CVS-14,"DSM 19612, CIP 108577, LMG 22839",1,"Salirhabdus euzebyi",NaCl,0.0-16,%,growth,positive
+17797,S4-4,"DSM 21114, CECT 7354",1,"Salisaeta longa",NaCl,05-20,%,growth,positive
+1571,halo-2,"DSM 26530, CGMCC 1.7654, NBRC 104935",1,"Salisediminibacterium halotolerans",NaCl,3-30,%,growth,positive
+23763,halo-1,"DSM 28389, CGMCC 1.7653, NBRC 104934",1,"Salsuginibacillus halophilus",NaCl,09-30,%,growth,positive
+1548,CH9d,"DSM 18087, CCM 7365, CECT 7154, CGMCC 1.6287",1,"Salsuginibacillus kocurii",NaCl,03-20,%,growth,positive
+13510,,"DSM 45152, CCTCC AA 208009, KCTC 19433, SCSIO 00231, NBRC 106527, JCM 16222",1,"Sciscionella marina",NaCl,0-13,%,growth,positive
+1556,"NHBX-5, NHBX5","DSM 19340, CGMCC 1.6502, CIP 110033",1,"Sediminibacillus albus",NaCl,0-22,%,growth,positive
+1555,EN8d,"DSM 18088, CCM 7364, CECT 7148, CGMCC 1.6199",1,"Sediminibacillus halophilus",NaCl,0-20,%,growth,positive
+13849,,"DSM 21189, CCTCC AA 208033, KCTC 22349, YIM B024",1,"Sediminimonas qiaohouensis",NaCl,0.25-20,%,growth,positive
+6283,JC1078,"DSM 15273, IMSNU 14026, KCTC 9980, CCUG 51944, JCM 13024, CIP 108477",1,"Serinicoccus marinus",NaCl,0-14,%,growth,positive
+6284,0714S6-1,"DSM 21363, CGMCC 4.5582, NBRC 110789, MCCC 1A05965, JCM 17740",1,"Serinicoccus profundi",NaCl,0-14,%,growth,positive
+1259,K11,"DSM 18940, CIP 108751, JCM 12663, NCIMB 14023",1,"Shouchella oshimensis",NaCl,0-20,%,growth,positive
+1273,,"DSM 19099, JCM 13820, MLB 2, MTCC 7633, LMG 24751, CIP 109550",1,"Shouchella oshimensis",NaCl,0-12,%,growth,positive
+14409,,"DSM 17008, KCTC 3943, YIM 70212",1,"Sinobaca qinghaiensis",NaCl,01-25,%,growth,positive
+11265,"CXB 654","DSM 45414, LMG 25485, JCM 16559",1,"Spinactinospora alkalitolerans",NaCl,01-15,%,growth,positive
+2873,SOL3f37,"DSM 21485, JCM 15487, KCTC 15135",1,"Sporosalibacterium faouarense",NaCl,0-15,%,growth,positive
+12006,6062,"DSM 23544, CCUG 59649, LMG 26022",1,"Sporosarcina newyorkensis",NaCl,2-13,%,growth,positive
+158594,,"KEMB 9005-324, JCM 31498, Yeonmyeong 1-13",1,"Stakelama algicida",NaCl,0-11,%,growth,positive
+14677,"6 VT, 6-4","DSM 23656, CCUG 59809",1,"Staphylococcus agnetis",NaCl,2-19,%,growth,positive
+14673,5402776,"DSM 23764, CCUG 55927, CSUR P23, CCM 7895",1,"Staphylococcus massiliensis",NaCl,0-15,%,growth,positive
+14674,,"DSM 21968, CCUG 57266, ARI 262",1,"Staphylococcus rostri",NaCl,09-12,%,growth,positive
+133547,B106,"CCTCC AB 208228, LMG 24625, MCCC 1A01226",1,"Stappia indica",NaCl,0.5-11,%,growth,positive
+1569,H96B60,"DSM 22440, CGMCC 1.7733",1,"Streptohalobacillus salinus",NaCl,0-20,%,growth,positive
+11251,,"DSM 45171, CCTCC AA 208048, YIM 91353",1,"Streptomonospora amylolytica",NaCl,05-20,%,growth,positive
+11252,,"DSM 45155, CCTCC AA 208047, YIM 91394, JCM 31753",1,"Streptomonospora flavalba",NaCl,05-25,%,growth,positive
+11250,,"DSM 45075, KCTC 19236, YIM 91355, JCM 18123",1,"Streptomonospora halophila",NaCl,05-20,%,growth,positive
+24259,12A09,"DSM 45927, CCTCC AB 2013140, KCTC 29145",1,"Streptomonospora nanhaiensis",NaCl,0-20,%,growth,positive
+23167,,"DSM 45723, CCTCC AB 2012051, YIM M11335, JCM 31080",1,"Streptomonospora sediminis",NaCl,0-20,%,growth,positive
+23302,RC1830,"DSM 42072, JCM 18411",1,"Streptomyces chilikensis",NaCl,02-12,%,growth,positive
+16492,172205,"DSM 42035, CGMCC 4.6825, JCM 19680",1,"Streptomyces qinglanensis",NaCl,0-25,%,growth,positive
+16470,"FD 11369","DSM 40632, ETH 15973, NRRL B-1503",1,"Streptomyces wellingtoniae",NaCl,10-13,%,growth,positive
+13795,,"DSM 16472, ATCC BAA-320, KCTC 32184, KMM 3554, LMG 20555",1,"Sulfitobacter dubius",NaCl,01-12,%,growth,positive
+13798,SW-265,"DSM 23422, JCM 13602, KCTC 12738",1,"Sulfitobacter marinus",NaCl,0.1-12.0,%,growth,positive
+13845,,"DSM 17270, LMG 23018, SAM 4",1,"Tateyamaria pelophila",NaCl,0.3-10.2,%,growth,positive
+134095,28-1,"AS 1.3442, NBRC 100370",1,"Tenuibacillus multivorans",NaCl,01-20,%,growth,positive
+23755,YI7-61,"DSM 28352, CGMCC 1.8913, NBRC 105790",1,"Terribacillus aidingensis",NaCl,0.5-21,%,growth,positive
+1518,002-051,"DSM 21620, IAM 15310, JCM 21760, KCTC 13937, CGMCC 1.7684, CIP 109484",1,"Terribacillus halophilus",NaCl,0-19,%,growth,positive
+1517,CL-GR16,"DSM 18252, KCCM 42329",1,"Terribacillus saccharophilus",NaCl,0.0-14,%,growth,positive
+1519,002-048,"DSM 21619, IAM 15309, JCM 21759, KCTC 13936, CGMCC 1.7685, CIP 109483",1,"Terribacillus saccharophilus",NaCl,0-16,%,growth,positive
+12668,SL014B-20A1,"DSM 22955, CGMCC 1.9159",1,"Tessaracoccus oleiagri",NaCl,0-11,%,growth,positive
+5259,T1,"DSM 23765, LMG 26041, LMG 10702, JCM 31126",1,"Tetragenococcus osmophilus",NaCl,0-25,%,growth,positive
+1391,G-19.1,"DSM 16966, CCM 7282, CECT 7046, CIP 108959",1,"Thalassobacillus devorans",NaCl,0.5-20.0,%,growth,positive
+23740,AD-1,"DSM 27650, CCUG 56607, KCTC 13254",1,"Thalassobacillus hwangdonensis",NaCl,0-20,%,growth,positive
+23237,UST050418-052,"DSM 26915, JCM 13833, NRRL B-41465, KCTC 22637, CIP 109727",1,"Thalassococcus halodurans",NaCl,2.0-18,%,growth,positive
+159743,G27,"MCC 3411, CGMCC 1.15772, KCTC 33941, KCTC 43224",1,"Thalassorhabdus alkalitolerans",NaCl,0-11,%,growth,positive
+13968,1-1B,"DSM 18888, JCM 14578",1,"Thalassospira tepidiphila",NaCl,02-14,%,growth,positive
+133545,P-4,"CGMCC 1.6849, JCM 14850",1,"Thalassospira xianhensis",NaCl,0.1-17,%,growth,positive
+130630,DLFJ1-1,"DSM 29618, CGMCC 1.12325, LMG 27290, MCCC 1A03957",1,"Thioclava dalianensis",NaCl,0.5-15,%,growth,positive
+17911,HRh1,"DSM 21152, UNIQEM U249",1,"Thiohalobacter thiocyanaticus",NaCl,1.16-17.4,%,growth,positive
+17897,HL19,"DSM 15699, UNIQEM U223",1,"Thiohalorhabdus denitrificans",NaCl,11.6-29,%,growth,positive
+4298,,"DSM 17116, UNIQEM U372, ALgr 6sp",1,"Thiohalospira alkaliphila",NaCl,2.9-23.2,%,growth,positive
+4300,"HL 3","DSM 15071, UNIQEM U219",1,"Thiohalospira halophila",NaCl,14.5-17.4,%,growth,positive
+13840,A34,"DSM 19547, JCM 14836",1,"Tranquillimonas alkanivorans",NaCl,01-13,%,growth,positive
+13787,R-28751,"DSM 25328, CCUG 55858, LMG 24367",1,"Tritonibacter scottomollicae",NaCl,01-15,%,growth,positive
+13842,C02,"DSM 19561, CECT 7648, JCM 14838",1,"Tropicibacter naphthalenivorans",NaCl,01-15,%,growth,positive
+132596,SA2,"DSM 29824, NBRC 111146",1,"Vibrio algivorus",NaCl,1-14,%,growth,positive
+17312,"MANO22D, Mano22 deep","DSM 17657, CAIM 315, CIP 109585, KCTC 12520",1,"Vibrio litoralis",NaCl,01-12,%,growth,positive
+1496,IDS-20,"DSM 25790, CCUG 59308, KCTC 13727",1,"Virgibacillus alimentarius",NaCl,0.5-20,%,growth,positive
+22931,J18,"DSM 26676, JCM 16994, KACC 14624",1,"Virgibacillus alimentarius",NaCl,0.0-30.0,%,growth,positive
+1491,ISL-24,"DSM 23507, CCUG 56754, KCTC 13259",1,"Virgibacillus byunsanensis",NaCl,0-20,%,growth,positive
+134251,NTU-101,"BCRC 17637, CGMCC 1.6496",1,"Virgibacillus chiguensis",NaCl,0-30,%,growth,positive
+23745,"G 6065, WS 4627","DSM 25060, LMG 26644",1,"Virgibacillus halotolerans",NaCl,0.5-16.5,%,growth,positive
+1485,"E30 8, E<SUB>3</SUB><SUB>0</SUB> 8","DSM 18098, JCM 30551, LMG 23503, CECT 7163",1,"Virgibacillus olivae",NaCl,20.0,%,growth,positive
+1486,"SA-Vb 1","DSM 18441, JCM 12946",1,"Virgibacillus salarius",NaCl,0.5-25.0,%,growth,positive
+,,,,,NaCl,25.0,%,growth,positive
+1490,"XH 22, XH-22, XH22","DSM 21756, CCM 7562, CECT 7439",1,"Virgibacillus salinus",NaCl,03-20,%,growth,positive
+1493,H57B72,"DSM 22441, CGMCC 1.7734",1,"Virgibacillus subterraneus",NaCl,0-25,%,growth,positive
+7788,,"DSM 16377, KCTC 19047, YIM 70178, JCM 13595, CIP 108969",1,"Yaniella flava",NaCl,0.5-25,%,growth,positive
+7787,,"DSM 15476, CCTCC AA 001023, JCM 13527, YIM 70085, NBRC 107837",1,"Yaniella halotolerans",NaCl,0-25,%,growth,positive
+130606,Fg36,"DSM 29591, CIP 107851, KMM 6003, LMG 22534",1,"Yoonia rosea",NaCl,01-12,%,growth,positive
+7785,,"DSM 21143, KCTC 19375, YIM 90734, NBRC 109061, JCM 16961",1,"Zhihengliuella alba",NaCl,0.0-15,%,growth,positive
+296,ZD1,"DSM 19707, BCRC 17493, JCM 13380",1,"Zobellella denitrificans",NaCl,0-12,%,growth,positive
+134181,ZT1,"BCRC 17494, JCM 13381",1,"Zobellella taiwanensis",NaCl,0-14,%,growth,positive
+5731,SM-A87,"DSM 18752, CCTCC AB 206139, UCCCB18",1,"Zunongwangia profunda",NaCl,0-12,%,growth,positive

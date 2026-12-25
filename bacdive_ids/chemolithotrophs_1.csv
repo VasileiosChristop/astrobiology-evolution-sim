@@ -1,0 +1,62 @@
+"The number of entries per field is limited to 10 for this overview. If you want the whole information you can use the API or the ""Download selection"" menu on the Webpage."
+"When using BacDive for research please cite our paper https://doi.org/10.1093/nar/gkae959"
+
+ID,designation_header,strain_number_header,is_type_strain_header,species,"Nutrition type"
+6149,V6,"DSM 14174, JCM 32253",1,"Acidihalobacter aeolianus",chemolithoautotroph
+24820,V8,"DSM 14175, JCM 32254",1,"Acidihalobacter ferrooxydans",chemolithoautotroph
+160797,MG,"DSM 107098, JCM 33084",1,"Acidithiobacillus ferrianus",chemolithoautotroph
+132357,M20,"DSM 100412, JCM 30830",1,"Acidithiobacillus ferriphilus",chemolithotroph
+159192,CJ-2,"DSM 105150, KCTC 4683",1,"Acidithiobacillus sulfuriphilus",chemolithoautotroph
+140730,H-12,"DSM 108668, KCTC 52581, CGMCC 1.15880",1,"Amylibacter cionae",chemoautolithotroph
+6140,,"DSM 4255, ATCC 43788",1,"Annwoodia aquaesulis",chemolithoautotroph
+133124,D-402,"DSM 14946, UNIQEM U 779",1,"Beggiatoa leptomitoformis",chemolithoautotroph
+132490,TF1,"DSM 29380, NBRC 110713",1,"Caldimicrobium thiodismutans",chemoautolithotroph
+4032,JS_SRB250Lac,"DSM 19738, NBRC 103921",1,"Desulfopila inferna",chemolithoautotroph
+132676,Bs105,"DSM 24088, JCM 31386",1,"Desulforamulus aquiferis",chemolithoautotroph
+132677,Bs107,"DSM 24093, JCM 31387",1,"Desulforamulus profundi",chemolithoautotroph
+140298,K6013,"DSM 101677, MCCC 1A01868",1,"Desulfurobacterium indicum",chemolithoautotroph
+140917,Sh68,"JCM 19990, VKM B-2854",1,"Dissulfurimicrobium hydrothermale",chemoautolithotroph
+140464,S-1,"JCM 17961, ATCC BAA-1439",1,"Endothiovibrio diazotrophicus",chemolithoautotroph
+133320,AHQ-12,"DSM 109231, BCRC 80690, LMG 27847, KCTC 32501",1,"Formosimonas limnophila",chemolithotroph
+6091,204,"DSM 6132, ATCC 49870",1,"Guyparkeria halophila",chemoautolithotroph
+6092,R3,"DSM 7121, ATCC 51453",1,"Guyparkeria hydrothermalis",chemoautolithotroph
+6089,"c2, ParkerX, X, X (X44)","DSM 15147, NCIMB 8539, CIP 104769, ATCC 23641",1,"Halothiobacillus neapolitanus",chemoautolithotroph
+512,TK-6,"DSM 6534, IAM 12695, JCM 7687, NBRC 102181",1,"Hydrogenobacter thermophilus",chemolithotroph
+2965,362,"DSM 63, ATCC 17724, Stanier 362, VKM B-1328, NBRC 102513, LMG 2366, IAM 14930, CIP 103304, CFBP 2445, CECT 4107, CCUG 20334, CCUG 1780, CCM 4454, BCRC 13886, JCM 21412",1,"Hydrogenophaga palleronii",chemolithoautotroph
+2966,"GA3, GA 3","DSM 1034, ATCC 33668, CCUG 13799, LMG 5945, NBRC 102511, KACC 10200, IAM 14928, CIP 103270, CFBP 2439, CCM 4455, BCRC 13892, JCM 21410",1,"Hydrogenophaga pseudoflava",chemolithoautotroph
+2968,2K1,"DSM 2082, ATCC 49743, CCUG 15921, LMG 7170, NBRC 102512, KCTC 12153, IAM 14929, CIP 106727, JCM 21411, CCM 4458",1,"Hydrogenophaga taeniospiralis",chemolithoautotroph
+11933,"HL 5","DSM 15072, CIP 109407, UNIQEM U 221",1,"Hydrogenovibrio halophilus",chemolithoautotroph
+11923,JB-A1,"DSM 12350, ATCC 700877",1,"Hydrogenovibrio kuenenii",chemolithoautotroph
+4191,"KIN4/1, KIN4/I","DSM 18386, JCM 14125",1,"Ignicoccus hospitalis",chemolithoautotroph
+4189,,"DSM 13165, ATCC 700957, Kol 8",1,"Ignicoccus islandicus",chemolithoautotroph
+4190,"LPC 33","DSM 13166, ATCC 700958",1,"Ignicoccus pacificus",chemolithoautotroph
+132414,S2479,"DSM 100275, VKM B-2962",1,"Inmirania thermothiophila",chemolithoautotroph
+2055,CS-K2,"DSM 13612, CIP 107302, LMG 19593",1,"Limnobacter thiooxidans",chemolithoautotroph
+159828,MY1,"JCM 31640, KCTC 4249",1,"Nitrosarchaeum koreense",chemolithotroph
+141102,,"ATCC TSD-97, NCIMB 15022, SCM 1",1,"Nitrosopumilus maritimus",chemoautolithotroph
+14319,R1,"DSM 2029, ATCC 27000",1,"Oceanispirochaeta litoralis",chemolithoautotroph
+2061,ATSB16,"DSM 25325, KACC 12757, LMG 24779, CIP 110207",1,"Pandoraea thiooxydans",chemolithoautotroph
+164712,MO1340,"UBOCG M-3359, JCM 34026, UBOCC M-3359",1,"Persephonella atlantica",chemolithoautotroph
+515,Ex-H1T,"DSM 14350, OCM 794",1,"Persephonella marina",chemolithoautotroph
+2983,DQ094183,"DSM 17735, CIP 109586, NRRL B-41369, KCTC 42857",1,"Polaromonas hydrogenivorans",chemolithotroph
+170921,RBP-1,,1,"Ramlibacter lithotrophicus",chemolithoautotroph
+170899,IOR2,"KCTC 15845, MCCC 1K04559",1,"Salidesulfovibrio onnuriiensis",chemolithoautotroph
+132623,,"DSM 102939, NBRC 111889, aks 1",1,"Sulfuriflexus mobilis",chemolithoautotroph
+158817,KD-1,"JCM 32117, InaCC Ar81",1,"Sulfurisphaera javensis",chemolithoautotroph
+140281,J1A,"DSM 103923, NBRC 112474",1,"Sulfuritortus calidifontis",chemolithoautotroph
+132090,eps51,"DSM 19611, NBRC 102602",1,"Sulfurovum denitrificans",chemolithoautotroph
+525,CR11,"DSM 19557, ATCC BAA-1533",1,"Thermocrinis minervae",chemolithotroph
+132647,S606,"DSM 101864, MCCC 1A01871",1,"Thermodesulfatator autotrophicus",chemolithoautotroph
+133068,SF97,"DSM 102936, VKM B-2961",1,"Thermodesulfitimonas autotrophica",chemolithoautotroph
+140262,3127-1,"DSM 102892, VKM B-3043",1,"Thermodesulfobium acidiphilum",chemolithoautotroph
+11910,AL3,"DSM 13739, CBS 100465",1,"Thioalkalimicrobium aerophilum",chemolithoautotroph
+11912,,"DSM 14477, JCM 11371, ALM 1",1,"Thioalkalimicrobium cyclicum",chemolithoautotroph
+11911,AL7,"DSM 13740, NCCB 100000",1,"Thioalkalimicrobium sibiricum",chemolithoautotroph
+166194,HaS4,"NBRC 112315, BCRC 81110",1,"Thiomicrorhabdus aquaedulcis",chemolithoautotroph
+11931,SVAL-E,"DSM 13458, ATCC 700955",1,"Thiomicrorhabdus arctica",chemolithoautotroph
+11925,"Ch-1, Chile-1","DSM 12352, ATCC 700858",1,"Thiomicrorhabdus chilensis",chemolithoautotroph
+11924,JB-A2,"DSM 12351, ATCC 700878",1,"Thiomicrorhabdus frisia",chemolithoautotroph
+132628,,"DSM 100274, JCM 30760, MAS 2",1,"Thiomicrorhabdus hydrogeniphila",chemolithoautotroph
+11932,SVAL-D,"DSM 13453, ATCC 700954",1,"Thiomicrorhabdus psychrophila",chemolithoautotroph
+11913,ASL8-2,"DSM 17327, UNIQEM U242",1,"Thiomicrospira microaerophila",chemolithoautotroph
+140831,,"KACC 18501, NBRC 111520, UC 38",1,"Variovorax humicola",chemoautolithotroph
